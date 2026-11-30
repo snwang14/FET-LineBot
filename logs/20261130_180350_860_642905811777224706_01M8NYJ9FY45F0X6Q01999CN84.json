@@ -1,0 +1,46 @@
+{
+  "EventId": "01M8NYJ9FY45F0X6Q01999CN84",
+  "MessageId": "642905811777224706",
+  "Timestamp": "2026-11-30T10:03:49.505Z",
+  "ReceivedTime": "2026-11-30T10:03:50.860Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "Ub29a1d196821aa08fd5bf7fcc90c396d",
+  "DisplayName": "Nick Chiang",
+  "MessageType": "text",
+  "MessageText": "@All \nHi 夥伴好 同步資訊\n更新今日（11/30）PCM 會議後北區路燈智控器最新進度：\n第一批次廠驗（1,500 只）： 因機關備查廠驗計畫時間延宕至 11/27\n（時程歷程：遠傳 11/11 發文 → PCM 11/16 核定 → 機關 11/27 備查），\n加上機關初次辦理廠驗不了解相關程序且當日因故未出席，PCM 技師對驗收程序仍有疑慮。\n相關作業程序事前均已與 PCM 楊經理溝通並確認無誤，惟今日會議技師仍要求重新廠驗，經遠傳說明立場後仍無法達成協議，PCM 要求重新辦理第一批次室內廠驗。後續將重新協調機關、PCM 與廠商三方可配合之時段，擇期與第二批次同天辦理室內廠驗，以減少舟車往返及人力成本\n（檢附相關公文函文及與 PCM 溝通之 LINE 對話截圖供參）。\n再請同仁協助後續工作\n謝謝",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "642905811777224706",
+      "quoteToken": "ozp2GkQO4gsc1LbIa7ZEWycLaoOLVZoN_QrJcNxjLk64WIbPl9OdoXPF4oPxrRcCGFgL6g5x9cIJP3BaHq8Ywd1JTW_TOFoiAB0Dj8NVhmvdfcMqVom2FesuUuW9NV3r8l__DqD993BSv97AptRUvQ",
+      "markAsReadToken": "cmNJGwOf-D09iyS_Bl4jDBw7iwVFmMt_DruApbv-j04vzsvw-yCFZDCudMNmLux9UfyNelikY9XQwI_1U4uDuV4FXdeR-3VLh1MtwsRhL3KB1Auz6VsJFR1TN86MEq_4PWaF_gQx18K4dgXnCPHoyZubDITrLDalETQ5iiI2xKTPWC8X97bXA8heDPD9HbkLCelkGtqogI9tUm4jjua0PQ",
+      "text": "@All \nHi 夥伴好 同步資訊\n更新今日（11/30）PCM 會議後北區路燈智控器最新進度：\n第一批次廠驗（1,500 只）： 因機關備查廠驗計畫時間延宕至 11/27\n（時程歷程：遠傳 11/11 發文 → PCM 11/16 核定 → 機關 11/27 備查），\n加上機關初次辦理廠驗不了解相關程序且當日因故未出席，PCM 技師對驗收程序仍有疑慮。\n相關作業程序事前均已與 PCM 楊經理溝通並確認無誤，惟今日會議技師仍要求重新廠驗，經遠傳說明立場後仍無法達成協議，PCM 要求重新辦理第一批次室內廠驗。後續將重新協調機關、PCM 與廠商三方可配合之時段，擇期與第二批次同天辦理室內廠驗，以減少舟車往返及人力成本\n（檢附相關公文函文及與 PCM 溝通之 LINE 對話截圖供參）。\n再請同仁協助後續工作\n謝謝",
+      "mention": {
+        "mentionees": [
+          {
+            "index": 0,
+            "length": 4,
+            "type": "all"
+          }
+        ]
+      }
+    },
+    "webhookEventId": "01M8NYJ9FY45F0X6Q01999CN84",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796033029505,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "Ub29a1d196821aa08fd5bf7fcc90c396d"
+    },
+    "replyToken": "09ae3213490b474f89a0b94f43c28c74",
+    "mode": "active"
+  }
+}
