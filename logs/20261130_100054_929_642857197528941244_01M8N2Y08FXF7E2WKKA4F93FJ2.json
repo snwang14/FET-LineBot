@@ -1,0 +1,48 @@
+{
+  "EventId": "01M8N2Y08FXF7E2WKKA4F93FJ2",
+  "MessageId": "642857197528941244",
+  "Timestamp": "2026-11-30T02:00:53.060Z",
+  "ReceivedTime": "2026-11-30T02:00:54.929Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U78a0cf40555f507947049b092ac44b98",
+  "DisplayName": "王志偉-工務機",
+  "MessageType": "text",
+  "MessageText": "@林郁翔 Alan 請問一下,換裝管理作自主身審核時,點位是否可做排序(大至小,或小至大)",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "642857197528941244",
+      "quoteToken": "jHIEELGrFh8_jMTRLXq4Wg7i8j8DzmJ2VdH3_SfZxFQiB3p_SJfq3G8I2Y9V5bnUZ7PXbTCq6N8Fq5fpXnIM38hPpkRNCEia1AX59wTwvzq9-5AC3ojuUW-gbKQP9GXlrSQXoFTglfzBGXpNy9UrJQ",
+      "markAsReadToken": "FH45l_8Tl7sNyOa4cSbvcvLso2N0jhhnk3Xv5o0pSWyGNtxneCUF73TjU_5ZAJNOb9Nr04pax9mgjtZppRLfeutoz2CGRsIhqYZMPgQipQuTz9W__9y2Y-eNJs3wuPoecK3pWmla9TZQ9MvVlL7Sz9qvpFadsTWRA1uxHFdW8GKyFzte4rVFnz1hcnC32RUEyJuBa21AXVOf6KIuBa1a6w",
+      "text": "@林郁翔 Alan 請問一下,換裝管理作自主身審核時,點位是否可做排序(大至小,或小至大)",
+      "mention": {
+        "mentionees": [
+          {
+            "index": 0,
+            "length": 9,
+            "userId": "U4d9f54836b8d13fec6ac621b41794b6e",
+            "type": "user",
+            "isSelf": false
+          }
+        ]
+      }
+    },
+    "webhookEventId": "01M8N2Y08FXF7E2WKKA4F93FJ2",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796004053060,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U78a0cf40555f507947049b092ac44b98"
+    },
+    "replyToken": "b5365b8e27b149e4816127b36dd43984",
+    "mode": "active"
+  }
+}
