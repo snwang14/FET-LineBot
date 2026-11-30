@@ -1,0 +1,39 @@
+{
+  "EventId": "01M8N2Y8M4NQDCH057RYJD39E9",
+  "MessageId": "642857212057748094",
+  "Timestamp": "2026-11-30T02:01:01.816Z",
+  "ReceivedTime": "2026-11-30T02:01:02.435Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U78a0cf40555f507947049b092ac44b98",
+  "DisplayName": "王志偉-工務機",
+  "MessageType": "image",
+  "MessageText": "",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "image",
+      "id": "642857212057748094",
+      "quoteToken": "3agsm3nn_r00pNyeHAszmLORtwBlfrXoqmuNc0lsheqat84DyfNrtR2pHY9WAUxpYJys8fML2MWX1tOjyBcEnYfjkjLwXs4pCRc6Omu6R-i8_UJqoSO5ZkgS8p9fkNLv_4dN0iKjvwSmhYaIf01b-Q",
+      "markAsReadToken": "OZbPrMYz8wF5Sa9sYYpXYNttXtYSw9Oc0fAfRC-66H9D8IrbkMX3ivbaJlm1pxlWEFhSL5TiELMYa8c9FqgG8O3LKd-XUUNUfdn7QLFlrRYwMZOI2PNM5UdIwBBPJpSe6fgorOZtTK3IsB6U-3RRa81suhcPhpgNCb-WDF9CXVUn294iMoLCSL7zTMBarYP1Hk9IVypP6GgaA-d9XTjVKA",
+      "contentProvider": {
+        "type": "line"
+      }
+    },
+    "webhookEventId": "01M8N2Y8M4NQDCH057RYJD39E9",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796004061816,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U78a0cf40555f507947049b092ac44b98"
+    },
+    "replyToken": "ea3d50b218ca4beb8d97cc134c410e4b",
+    "mode": "active"
+  }
+}
