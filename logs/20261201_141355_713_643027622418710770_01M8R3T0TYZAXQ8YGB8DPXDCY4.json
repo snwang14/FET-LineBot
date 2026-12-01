@@ -1,0 +1,46 @@
+{
+  "EventId": "01M8R3T0TYZAXQ8YGB8DPXDCY4",
+  "MessageId": "643027622418710770",
+  "Timestamp": "2026-12-01T06:13:54.269Z",
+  "ReceivedTime": "2026-12-01T06:13:55.713Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "林郁翔 Alan",
+  "MessageType": "text",
+  "MessageText": "@All 今早接獲遠傳工班提出換裝單「燈具序號照」缺漏情況，經確認並非為系統異常問題\n這邊提醒工班師傅及內業同仁，「燈具序號照」為 115/11 中旬後才新增之欄位，若為此日期前填報之換裝單需加入序號照，需再自行新增，謝謝。",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "643027622418710770",
+      "quoteToken": "1aZ08lpQBm3h4VwA286uCCp6H8Kvo1_5b9thMx2yA8E1EirNXPhFUxYieThMDmxNG0swg_CGBLeRJPogt82sy8K-L5nHo1VBRNrjJ9ZjyYjCxpDAfQrxkSgSxf_fc05xBuhlDq1gIsgrGkhTPPGU0A",
+      "markAsReadToken": "WfC-qLaiWbpde1UJJkfMaJnKcaj9NLSgkV3oIjYUDpb1_I2WvL3cnTt8WAMOX1JoK2n9iBM3l9kYgXsG7P5b-6z6KtsnsFUfSPdjOrAZqjWq9oAORW3Bz9_spOWPxbf_izfYxfB7sOuGKGMUFkwIF551Q2_BOCfdOFbyt083Pa-HwvfKeOClaCS7JVJx4KUWobik11vnqsnDRi_A4zbNWg",
+      "text": "@All 今早接獲遠傳工班提出換裝單「燈具序號照」缺漏情況，經確認並非為系統異常問題\n這邊提醒工班師傅及內業同仁，「燈具序號照」為 115/11 中旬後才新增之欄位，若為此日期前填報之換裝單需加入序號照，需再自行新增，謝謝。",
+      "mention": {
+        "mentionees": [
+          {
+            "index": 0,
+            "length": 4,
+            "type": "all"
+          }
+        ]
+      }
+    },
+    "webhookEventId": "01M8R3T0TYZAXQ8YGB8DPXDCY4",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796105634269,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "e3f83d5976fe47a28502a712070f855a",
+    "mode": "active"
+  }
+}
