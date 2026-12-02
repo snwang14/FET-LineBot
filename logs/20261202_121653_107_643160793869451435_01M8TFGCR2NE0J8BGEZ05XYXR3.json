@@ -1,0 +1,55 @@
+{
+  "EventId": "01M8TFGCR2NE0J8BGEZ05XYXR3",
+  "MessageId": "643160793869451435",
+  "Timestamp": "2026-12-02T04:16:50.530Z",
+  "ReceivedTime": "2026-12-02T04:16:53.107Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "Ub29a1d196821aa08fd5bf7fcc90c396d",
+  "DisplayName": "Nick Chiang",
+  "MessageType": "text",
+  "MessageText": "@Julia Lee 佩玲 @陳禹任 \nHi\n更新「臺北市路燈換裝暨維護案（北區）」智能控制器廠驗最新時程安排：\n1.第一批次室內廠驗（1,500 pcs）重新辦理：\n經溝通，因配合機關及 PCM 雙方時程安排，考量承辦公務需求原則僅能配合半天作業，本次將先辦理第一批次 1,500 pcs 室內廠驗。\n1）實際廠驗時間： 12/11（五）10:00 開始\n2）第二批次廠驗（2,999 pcs）： \n尚待機關完成廠驗計畫書備查核對後，再行擇日安排辦理。\n以上說明 \n再請同仁&夥伴配合執行\n謝謝",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "643160793869451435",
+      "quoteToken": "y9s7fBuoPDK5vx6mGeyQoZSZryoafm3z55nLCEUgjKnu4ojWWUX8xYetQpoBJiR9_EHiFwCWIsCSliEopkImxb4qpjk8_Zn8kltKwwb_OM0rUoaBni-dLp46MFWUtXplv10OHkXGhR6YrTvdnTjUlA",
+      "markAsReadToken": "DzYOR37M0wg1TaqoOYfsT1ycQsDZEPoaDMYf8_WBQ9Yk_RJWxauHXafhrmuypQwQq1Ohk0qwEdKioS9bU2EZXOm4rFVyzG5f0QgBj8suOYj3sWfbOsFsRKWtkMui3WA1U3rKMpb7YLvXTgcObpGvMFP--8LJDzP2h_klOTTH2mCykBKbBX7IjKSSdJEBEMlCSVBuUsWRBrYkk_JcoB2Kvg",
+      "text": "@Julia Lee 佩玲 @陳禹任 \nHi\n更新「臺北市路燈換裝暨維護案（北區）」智能控制器廠驗最新時程安排：\n1.第一批次室內廠驗（1,500 pcs）重新辦理：\n經溝通，因配合機關及 PCM 雙方時程安排，考量承辦公務需求原則僅能配合半天作業，本次將先辦理第一批次 1,500 pcs 室內廠驗。\n1）實際廠驗時間： 12/11（五）10:00 開始\n2）第二批次廠驗（2,999 pcs）： \n尚待機關完成廠驗計畫書備查核對後，再行擇日安排辦理。\n以上說明 \n再請同仁&夥伴配合執行\n謝謝",
+      "mention": {
+        "mentionees": [
+          {
+            "index": 0,
+            "length": 13,
+            "userId": "U50057cf4d487cf366b7c7016f04c8e4d",
+            "type": "user",
+            "isSelf": false
+          },
+          {
+            "index": 14,
+            "length": 4,
+            "userId": "Uff84e2f22ada43f8145f2fd625a33ece",
+            "type": "user",
+            "isSelf": false
+          }
+        ]
+      }
+    },
+    "webhookEventId": "01M8TFGCR2NE0J8BGEZ05XYXR3",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796185010530,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "Ub29a1d196821aa08fd5bf7fcc90c396d"
+    },
+    "replyToken": "05dc37321f4f43df99aabc9170f87d6d",
+    "mode": "active"
+  }
+}
