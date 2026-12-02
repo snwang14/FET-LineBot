@@ -1,0 +1,46 @@
+{
+  "EventId": "01M8V1XDH0H14HKW1QWK9NNA3R",
+  "MessageId": "643193175824924826",
+  "Timestamp": "2026-12-02T09:38:31.681Z",
+  "ReceivedTime": "2026-12-02T09:38:33.051Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "林郁翔 Alan",
+  "MessageType": "text",
+  "MessageText": "@All 系統已重起恢復正常運作，再麻煩確認，感謝！",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "643193175824924826",
+      "quoteToken": "fj3q28X3lLT0xlQO0SGHPs6pP8qG04l1j2_apWUirdUnaaTOv7jfHD0OMgF5gDF1dIWXNvpKWNG9h8YKLLoabOtjgIJoPYQP-xQ54ta3MYENkX5bEhb1_q-o6RPira_hFiE_MCxEmHOoc06ur-qWzg",
+      "markAsReadToken": "H9CqyHMVQlTiHvZEVAbHF8F9SRWQLzihMvgaFZ9ix-seebBEVPpggLVyzEFYWQkZB-ClTjS5AI_OVGabKN_8bVwPiV1F3maGxlITeuVUPlkaNgx0im4-oAo5FHTct2KChCn1t6i_an7fHsXSYWCPGMgcEGoDudXUcVHx4L9mxLZXM4EIn3jQ1fs83DglqXFeZpsMnezegyD-ZMBYq6F5yA",
+      "text": "@All 系統已重起恢復正常運作，再麻煩確認，感謝！",
+      "mention": {
+        "mentionees": [
+          {
+            "index": 0,
+            "length": 4,
+            "type": "all"
+          }
+        ]
+      }
+    },
+    "webhookEventId": "01M8V1XDH0H14HKW1QWK9NNA3R",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796204311681,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "a1e9bf87a1c3487baffc68ed1b63b99e",
+    "mode": "active"
+  }
+}
