@@ -1,0 +1,37 @@
+{
+  "EventId": "01M8WYBQQWAXG3RR3F5FN3TB3M",
+  "MessageId": "643299516128428616",
+  "Timestamp": "2026-12-03T03:14:55.619Z",
+  "ReceivedTime": "2026-12-03T03:14:56.667Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "林郁翔 Alan",
+  "MessageType": "text",
+  "MessageText": "這個點位有兩筆工單在進行 另外一筆已經核准了",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "643299516128428616",
+      "quoteToken": "VVEKrMaKYPcidpy1G-GMJyXmrcuvxrVXBEM-Tc5rayaceR-v-I-0wUwwFnZSw4ZGHdGWY-1zXIlvHTgtSEzs9wh4a2N46gyOi_WocxA3JOJQOmSj0gFEXLU5aVVzbeNJSXXw6mfYgBBm9C5MzMd3Ig",
+      "markAsReadToken": "jN7ldLsa-P2GDw7k5hxyHnLMPZO-jywKGMFBfry59B7B3Llru8c6TVNK8dWyhnP5apHVdQvD1fxGDGbUXPPcMWLcUy_qVC7MlY4yK3WbgpRhusxAr3zQpl7zutx5QFvjxDurf76SE3puGITzETsyKXDX9R0FWmh185PUL7_GF2_8cqoprEXx4ywvHk9J5WTmT3u2wDkHj4m-f-vF5xfxrw",
+      "text": "這個點位有兩筆工單在進行 另外一筆已經核准了"
+    },
+    "webhookEventId": "01M8WYBQQWAXG3RR3F5FN3TB3M",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796267695619,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "46a9d8817d8f4928939c3a305b8b3271",
+    "mode": "active"
+  }
+}
