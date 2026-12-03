@@ -1,0 +1,62 @@
+{
+  "EventId": "01M8XJDHMJPMFNVEXN5S3D0SQW",
+  "MessageId": "643334800241591124",
+  "Timestamp": "2026-12-03T09:05:26.481Z",
+  "ReceivedTime": "2026-12-03T09:05:29.462Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "林郁翔 Alan",
+  "MessageType": "text",
+  "MessageText": "@Andy @Julia Lee 佩玲 @王志文 平台進度會議本週暫停~\n下週開始隔週召開一次，感謝！",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "643334800241591124",
+      "quoteToken": "Nyk6yUQknIpB-Y0d8Bmz10k8XTY8glmGlS_G-G3dR95gFPM_g9hyO2D2RRg8RZ8SHMrZnCabNzoT1b98EZSR34bjcU-efXD2MSIDhkkkaNgl_l7y8eW3d7a1n73NRY7H61Q2agmd7F_Yy1G3QDtr1w",
+      "markAsReadToken": "mAb3qLXZRt56Qk9o6rdNg1aK5MqdlMM8Zy-dsq4995-lMXnaL-UWNPd1pCFzxX6WqeWSqd-LxH-WSt4l6dauN2eZDwFp4bWUW0RZ37Bi9HOswRVVLO5hrAQJCrwQ8HztZZvn_TphmsGtZgPDDdaQGmFYl8Ndv_fwpg5yOalIziUztwn8I4x-ns6MlVKpzLkDzyCjKeOTXOQZMUGwBapZAg",
+      "text": "@Andy @Julia Lee 佩玲 @王志文 平台進度會議本週暫停~\n下週開始隔週召開一次，感謝！",
+      "mention": {
+        "mentionees": [
+          {
+            "index": 0,
+            "length": 5,
+            "userId": "Ueb641723e67562103c0ef055e5237fc4",
+            "type": "user",
+            "isSelf": false
+          },
+          {
+            "index": 6,
+            "length": 13,
+            "userId": "U50057cf4d487cf366b7c7016f04c8e4d",
+            "type": "user",
+            "isSelf": false
+          },
+          {
+            "index": 20,
+            "length": 4,
+            "userId": "U45bb65710085fd8da690900d4545a7f6",
+            "type": "user",
+            "isSelf": false
+          }
+        ]
+      }
+    },
+    "webhookEventId": "01M8XJDHMJPMFNVEXN5S3D0SQW",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796288726481,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "2942f9c6c6604578922c3a62728b5d5e",
+    "mode": "active"
+  }
+}
