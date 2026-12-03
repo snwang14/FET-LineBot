@@ -1,0 +1,37 @@
+{
+  "EventId": "01M8X6H9DST6KGQ5HY2MMAYGMJ",
+  "MessageId": "643313895578271883",
+  "Timestamp": "2026-12-03T05:37:46.282Z",
+  "ReceivedTime": "2026-12-03T05:37:47.233Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "林郁翔 Alan",
+  "MessageType": "text",
+  "MessageText": "可以的話再麻煩文山區的內業同仁和我聯繫 我釐清一下視系統狀態還是行政錯誤",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "643313895578271883",
+      "quoteToken": "JC4XpIW2l9zIHHiNsGYI5H6XJCSbaZkxEtaRh-8CRUkPmuJw0pJJ042FhDIxwIbA9XtodrCidyMiD9BW3vp0XCHy1nQTB0vDWxS2Jog_BnmU3tjn9hzDd2jif2iqheSjE6P8nRFJjGGva_ST_wrAQQ",
+      "markAsReadToken": "5vZX1s8I4Inje2pYJENxG9T5Psa2Rnpsibnj1AhQfU1RBewU_94uaSlz3sUp4VtjL8k-0afCuqle1kDevUGW2_eR9mPJtoz_imAbcrGq8MdXNxxD9pm1WkQMK-gK_BkALoPApVPx3gBBhqbgpbKbdXDjIlK13Vo3mdjfRn9VBeVfPrXzMVJNDFo38IGVWaDNpqtK56YIIjzQG0xrfZLSjw",
+      "text": "可以的話再麻煩文山區的內業同仁和我聯繫 我釐清一下視系統狀態還是行政錯誤"
+    },
+    "webhookEventId": "01M8X6H9DST6KGQ5HY2MMAYGMJ",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796276266282,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "75c01fec36ef4b4e96e43bf1b41d9277",
+    "mode": "active"
+  }
+}
