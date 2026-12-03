@@ -1,0 +1,37 @@
+{
+  "EventId": "01M8X6G3FTZ2RVVH6T1VPW8VG1",
+  "MessageId": "643313829593219765",
+  "Timestamp": "2026-12-03T05:37:07.070Z",
+  "ReceivedTime": "2026-12-03T05:37:08.377Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U2d0c972fe80e1c475e0664d66ccea46c",
+  "DisplayName": "Chiuan",
+  "MessageType": "text",
+  "MessageText": "我等等再問看看",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "643313829593219765",
+      "quoteToken": "L3Ka2E5Gz52fVBdX-AWumB0yfO5psORfuNw_y6_NXx-iyYCRIOgLRFkdV36J5Plca5LWnRX3CQTpuq8auRxtLhjRhxJcwnCL5EOSXrOGieizOFQbLeygCeDQGaUZz37hIEg2XtXtKOf-WpQpR4hMYQ",
+      "markAsReadToken": "pCHkPRVyLwSGHGrXb1ltjgneH3ek02HZj-OIwszftG5PKvb6JTFmA2rxGp9I_85TBnQf47ZWdX8i-7F-zbayQlQx1vLRozWTboy4nCmAiJ41_5Fc9BaLxCIHfjVIqwZDyJdjaSlFhw4sY4NLvg_LA-o84z5GNLYpoPLSXCVMeaP2c4qxr7CQNPoU6qFv-sp_6cCfPHosMr7bAhjmwSllKA",
+      "text": "我等等再問看看"
+    },
+    "webhookEventId": "01M8X6G3FTZ2RVVH6T1VPW8VG1",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796276227070,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U2d0c972fe80e1c475e0664d66ccea46c"
+    },
+    "replyToken": "298292d100fc468b96875ec18a0bb190",
+    "mode": "active"
+  }
+}
