@@ -1,0 +1,37 @@
+{
+  "EventId": "01M8WTTWWGFX5AT0TAYNEKDXFK",
+  "MessageId": "643293313139212614",
+  "Timestamp": "2026-12-03T02:13:18.273Z",
+  "ReceivedTime": "2026-12-03T02:13:19.326Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U2d0c972fe80e1c475e0664d66ccea46c",
+  "DisplayName": "Chiuan",
+  "MessageType": "text",
+  "MessageText": "這個可以幫我看一下嗎  忙碌中。就盞而已 其他的不忙",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "643293313139212614",
+      "quoteToken": "RSrWuZ9aDCtakFEIovmpOU3o42E4ExAAcRhE8l9YTkYq7XdlTnJMN5W9JE_kYB3QUXc-ILYgLAkwtPvZtJvcTooZF4pztT-avHGnQcENBdrnTGFodE-fz0y5nINVr7I8yW5Qu5kck1i2pqRn9Z-P6g",
+      "markAsReadToken": "QQIWhwU-0oQNxgyY5XvWuH7Rlu-kwEgcEm-FR4G1elCO0Lm7t2rZ-OIo8WH9yZA9qqdQrVW27rfhmvuy4cqVXHBiFAOWaMOX8BD2kCYwNAqYb8xWeLbTcVaHXxU_2tiaVurhdKvqiAu-Hta589yR6O31-qMcTdtks_wwkxx8-6rEpjdgcvLqFZCgoL0HrimDFx9M_bSwMJ1ax_UAdwhhdA",
+      "text": "這個可以幫我看一下嗎  忙碌中。就盞而已 其他的不忙"
+    },
+    "webhookEventId": "01M8WTTWWGFX5AT0TAYNEKDXFK",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796263998273,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U2d0c972fe80e1c475e0664d66ccea46c"
+    },
+    "replyToken": "7edd9bd2dc2a4c93b51da5f7455e9f00",
+    "mode": "active"
+  }
+}
