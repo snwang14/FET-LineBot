@@ -1,0 +1,37 @@
+{
+  "EventId": "01M8WWKWBQ92WD10J40TFHFHG3",
+  "MessageId": "643296445210558908",
+  "Timestamp": "2026-12-03T02:44:25.089Z",
+  "ReceivedTime": "2026-12-03T02:44:26.353Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "林郁翔 Alan",
+  "MessageType": "text",
+  "MessageText": "這樣我看不出來🥲",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "643296445210558908",
+      "quoteToken": "FP5H0-AuXksoijYmLmsffYs_ADWXTHBCJnJjwL522sy6HFjWpVTUpQc6pYs2Df8m8OYJeTeqbse3Ms02SWq2shbJFs5rEXuErn9BFrgSvLLtq45jrAiGVlhVgdB-c-3uSl7bOUEYpFF1Eb1f0h0W4w",
+      "markAsReadToken": "LjxrNptxAdvVEjkOT4SxNxy0ckO5fTjBFwtSg6DEpyZHTNgWq3pj8vvVYpu4KWczu-esjA3LQYZYUhUX3XsF3IN4VpFx6wvsVY2IIsfav0TpH0uGokEysIzddEjhKSS0pCfN3mlP36dIT5KgSE9hNcqWN3wDsbm9r3Xdqhn_S4_DmtKzHp3F9nH2uu5WdeBXnxchBWv7Gsle-OoP230zRg",
+      "text": "這樣我看不出來🥲"
+    },
+    "webhookEventId": "01M8WWKWBQ92WD10J40TFHFHG3",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796265865089,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "5001aa159126407da31355197fa8b50b",
+    "mode": "active"
+  }
+}
