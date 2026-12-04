@@ -1,0 +1,37 @@
+{
+  "EventId": "01M8Z9114YJAQGYK30CMDHGQGC",
+  "MessageId": "643430868844806426",
+  "Timestamp": "2026-12-04T00:59:47.815Z",
+  "ReceivedTime": "2026-12-04T00:59:49.641Z",
+  "SourceType": "group",
+  "GroupId": "Cea8cb45c6363653e649feeb7314a3726",
+  "GroupName": "遠傳PCM",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "林郁翔 Alan",
+  "MessageType": "text",
+  "MessageText": "這部分資訊室有跟聯陽拿過，能確認第一年這部分是只有既有平台，還是兩個平台都要提供嗎？",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "643430868844806426",
+      "quoteToken": "zLyH0sAiOIEQvW5CHfYDeO5O0cLJYzEsR2heqkYBSZyXUxerlq3wKcmgl71YOxovG4m7qogDslm68TzjwYAKnuRi_kO6tcmiD-5MFMvtfGHCVj0hQEMoQuHAK8xozJMMO_LxSeizsjQa6oVi6pP-3g",
+      "markAsReadToken": "n-N49dez4wdI4erScZgCaCcu2B2TfDYd_5ENNk9k8OA0OkhpNLQkaI2ir7bGsYRr8NkOxL96nAU02Y2KhAdxkF7FfVrpsJDQnwtlyeCujWYTcTzxBqMWY4QSrZ7cysyH3kBpjXiQaa8V1KdI3vgFZN_Q7oqbnO_5SUVIPDVe4nEMmboZ1m8DEhDVEI5Gfk1h0VxpFxrQAJfL_uBq6VaNDw",
+      "text": "這部分資訊室有跟聯陽拿過，能確認第一年這部分是只有既有平台，還是兩個平台都要提供嗎？"
+    },
+    "webhookEventId": "01M8Z9114YJAQGYK30CMDHGQGC",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796345987815,
+    "source": {
+      "type": "group",
+      "groupId": "Cea8cb45c6363653e649feeb7314a3726",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "c5ab6803340a4d0a9c8130a3bfab4a5f",
+    "mode": "active"
+  }
+}
