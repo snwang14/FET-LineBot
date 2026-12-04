@@ -1,0 +1,37 @@
+{
+  "EventId": "01M8Z9T5G8EC8GZ6X5H6TJ9ZTX",
+  "MessageId": "643432251203256747",
+  "Timestamp": "2026-12-04T01:13:31.736Z",
+  "ReceivedTime": "2026-12-04T01:13:33.151Z",
+  "SourceType": "group",
+  "GroupId": "Cea8cb45c6363653e649feeb7314a3726",
+  "GroupName": "遠傳PCM",
+  "RoomId": "",
+  "UserId": "U3f74dc8aeb3a341ac3dc888addad9bef",
+  "DisplayName": "Albert-yang楊",
+  "MessageType": "text",
+  "MessageText": "問資訊室！",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "643432251203256747",
+      "quoteToken": "Od-Cy7LiZG11lcyoS0BObGXpAjId1qcKFQBPKm4fZRUEATgFq6AzGvlRJx2F3OTC7KA4BE27DUDUr-kA6eb6sSW5gsha8jx5s7OLgKf2ueG6meE1dlkMkXxmD4cQOCTdCYCkttOsk9JvFT90YHi_hQ",
+      "markAsReadToken": "4meKGHeEgNRqeknRIotdHEqR1NIw9WOuN712Rpp2bVZZ_QnBAMC30pnTC3Tz060mW5GAkUIx_-K4FD7n85p6VuwKQH0NS3p3D5BkvnpZM4aNNQeckqi6nIlhl04gcmHE45WPpkga61KfBmPygNloM-TvA9Cgt2HLrojooZYWT7G-lC5nBX30Ex73DhbnYNEcHI8VliJDRlFlKj1nIU3opA",
+      "text": "問資訊室！"
+    },
+    "webhookEventId": "01M8Z9T5G8EC8GZ6X5H6TJ9ZTX",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796346811736,
+    "source": {
+      "type": "group",
+      "groupId": "Cea8cb45c6363653e649feeb7314a3726",
+      "userId": "U3f74dc8aeb3a341ac3dc888addad9bef"
+    },
+    "replyToken": "a47dc15566694c6c990b8717ce9a2989",
+    "mode": "active"
+  }
+}
