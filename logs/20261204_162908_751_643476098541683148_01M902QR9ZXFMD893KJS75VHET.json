@@ -1,0 +1,46 @@
+{
+  "EventId": "01M902QR9ZXFMD893KJS75VHET",
+  "MessageId": "643476098541683148",
+  "Timestamp": "2026-12-04T08:29:06.760Z",
+  "ReceivedTime": "2026-12-04T08:29:08.751Z",
+  "SourceType": "group",
+  "GroupId": "Cea8cb45c6363653e649feeb7314a3726",
+  "GroupName": "遠傳PCM",
+  "RoomId": "",
+  "UserId": "U50057cf4d487cf366b7c7016f04c8e4d",
+  "DisplayName": "Julia Lee 佩玲",
+  "MessageType": "text",
+  "MessageText": "@All 已跟資訊室賴先生確認，帳號清單先以舊平台為主。",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "643476098541683148",
+      "quoteToken": "JhnTayfpkHNfSy8lZ5kyfPoJ-pjeBxqIxE631RBG_iEJARKCvo9Rq3lFy3dMFD48a-bzRD9hz4AauCQJpU5HmRw3Zo6Tp2rwSLMkH1h0feMaGXIe6M68WxjsOqlzJD0X1Wi4E8Ts_VatW_C_eFw1_g",
+      "markAsReadToken": "XSNINvZ5IpYZmYKtWJpcNFVKrB8v-DeiSERr2usGc-G6pxtDFW_VZCAdrtdpYAvJ4WLbIscgfur9_57FUqJWHGqUMM9mtsLTo7njAyAf2miX-I0RmJ_Tex3JLpfcucC035vYr0n80mP_2XSDzyvXFXPvXIMHUPfxufIgLrJxUSBFm-CVKsu6MPY8IH6tBvpMpe9TlqkkzLFQQ7fOmaT42A",
+      "text": "@All 已跟資訊室賴先生確認，帳號清單先以舊平台為主。",
+      "mention": {
+        "mentionees": [
+          {
+            "index": 0,
+            "length": 4,
+            "type": "all"
+          }
+        ]
+      }
+    },
+    "webhookEventId": "01M902QR9ZXFMD893KJS75VHET",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796372946760,
+    "source": {
+      "type": "group",
+      "groupId": "Cea8cb45c6363653e649feeb7314a3726",
+      "userId": "U50057cf4d487cf366b7c7016f04c8e4d"
+    },
+    "replyToken": "7ed0bc4687ff4cbeb6c67a5f5b5353ca",
+    "mode": "active"
+  }
+}
