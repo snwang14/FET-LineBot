@@ -1,0 +1,48 @@
+{
+  "EventId": "01M8Z8Z3W28XE7XNF93PS1XJ88",
+  "MessageId": "643430763299864701",
+  "Timestamp": "2026-12-04T00:58:44.999Z",
+  "ReceivedTime": "2026-12-04T00:58:46.608Z",
+  "SourceType": "group",
+  "GroupId": "Cea8cb45c6363653e649feeb7314a3726",
+  "GroupName": "遠傳PCM",
+  "RoomId": "",
+  "UserId": "U031a5e5b45aef4f97c4f7e38e28ed6e7",
+  "DisplayName": "胖仙女",
+  "MessageType": "text",
+  "MessageText": "@林郁翔 Alan \n請更新這份，謝謝",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "643430763299864701",
+      "quoteToken": "nac_KeUY03Lt1f_7OwWy8Dgfwt2GgG1uyjJBmZq7PjLveXe5yu_5V3s7rCgaCjXekxhBJ-f9QCifpdiklCRpbET-gKiPikF5YZ8fYLsEfQYSoXtTwHGCgA5tL1gE190BWagLNBIzb8rBU0OHEsoY_A",
+      "markAsReadToken": "2GV7UPxq3HjRQ5LPWjcrdxdkfPfr3zV9fzl1a0mFyNIutjF_4Xu2TJLk8KynECkGYonhtefq8HC5tbF2zOYe2Cy8I5vmRTlKe4UM9RcNYD9V9wDZfHvEr6_3Cu_y0CwoZNQKEuGBZQUPyzjGXDLvjIVpEqcQ3D3EouVrGmreEnIr8nXeWzLi3lzdfMwodKfkioMcVioh19ZpFzBx9ybx3g",
+      "text": "@林郁翔 Alan \n請更新這份，謝謝",
+      "mention": {
+        "mentionees": [
+          {
+            "index": 0,
+            "length": 9,
+            "userId": "U4d9f54836b8d13fec6ac621b41794b6e",
+            "type": "user",
+            "isSelf": false
+          }
+        ]
+      }
+    },
+    "webhookEventId": "01M8Z8Z3W28XE7XNF93PS1XJ88",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796345924999,
+    "source": {
+      "type": "group",
+      "groupId": "Cea8cb45c6363653e649feeb7314a3726",
+      "userId": "U031a5e5b45aef4f97c4f7e38e28ed6e7"
+    },
+    "replyToken": "180932e94ba54ba09c2da5c0c8b3e23f",
+    "mode": "active"
+  }
+}
