@@ -1,0 +1,37 @@
+{
+  "EventId": "01M8Z8Y0DB8FB3AXH95AJYN58E",
+  "MessageId": "643430703086174413",
+  "Timestamp": "2026-12-04T00:58:08.956Z",
+  "ReceivedTime": "2026-12-04T00:58:10.419Z",
+  "SourceType": "group",
+  "GroupId": "Cea8cb45c6363653e649feeb7314a3726",
+  "GroupName": "遠傳PCM",
+  "RoomId": "",
+  "UserId": "U031a5e5b45aef4f97c4f7e38e28ed6e7",
+  "DisplayName": "胖仙女",
+  "MessageType": "text",
+  "MessageText": "今天下班前是否可提供?\n預計下週一發文",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "643430703086174413",
+      "quoteToken": "odJ3pSg22NyYn4bMzDuW4_nxRhsGGJXyOLPKj46m3J3GNjhtf09fRSNgcWpdmN1pVhr6JzsBh2DX68HQ7rzP-rPtTwP11r3vGDItTjX-Zoi9uZIRVvaYdTuGzJVLy-X542MqK077NgcJXJuiGWa9bg",
+      "markAsReadToken": "n8KwBlmdUGb9i-BTbStEq-3KZYnm7pFwHmOAL2tbMLJ0dnD34ZPDZv2NahY8ZPFys4ni9sJmylye15Pr71_iV0nUkhHFrajVn2FC8qtRlY40m-BVYLlVbwm6xlBrXlY2I0Xn1wtJnBLH5BIQ9baBtSuNpf2niuYVnyvm50IKdJUq9wKIoOfqgK9ZXohXAZMDTHx7y4q-ab0xtBWm9uWdAg",
+      "text": "今天下班前是否可提供?\n預計下週一發文"
+    },
+    "webhookEventId": "01M8Z8Y0DB8FB3AXH95AJYN58E",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796345888956,
+    "source": {
+      "type": "group",
+      "groupId": "Cea8cb45c6363653e649feeb7314a3726",
+      "userId": "U031a5e5b45aef4f97c4f7e38e28ed6e7"
+    },
+    "replyToken": "4f08cf4671034f36bb0e1c9c1e9e52e1",
+    "mode": "active"
+  }
+}
