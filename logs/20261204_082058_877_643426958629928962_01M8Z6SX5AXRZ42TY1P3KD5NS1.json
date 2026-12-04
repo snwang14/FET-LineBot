@@ -1,0 +1,37 @@
+{
+  "EventId": "01M8Z6SX5AXRZ42TY1P3KD5NS1",
+  "MessageId": "643426958629928962",
+  "Timestamp": "2026-12-04T00:20:57.135Z",
+  "ReceivedTime": "2026-12-04T00:20:58.877Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U495890706f56bcbf758befd5f784fd3d",
+  "DisplayName": "劉仁傑 小G",
+  "MessageType": "text",
+  "MessageText": "沒有新增燈具的選項",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "643426958629928962",
+      "quoteToken": "Kx1ByGRMqIiMdF1q86T37TFZhTu3said1FTCq0hmwlUpj1Oicfrq3l71XBM9g8laJN4DMI5yWmzo2wjcs3B_xb22wyZj9T_OC5q5SQEs97Taf1quuhqvnCvH5iQhU_UL0Cs9erB6PtzDUXPT1tMsXw",
+      "markAsReadToken": "01FnEUaNrTDwh9IYFQ80oT1vSdybG8LOzg-T4hLPYAdbLCTM2TsMPRHbhHgw7J0RdRLBaVjIBccaMrUw0EHceReMHQ1l_ab1GQLh-L8RlAhNL3l1FDWyN-63Uh9qQEJtwrxxbvWex0okV0KXS9Wj4eAh2rj1ZVuPHn7uunSttzf-WFlNwXBhC7Acb0aAp02dBrG5kv3imY6zIaG-l8toJA",
+      "text": "沒有新增燈具的選項"
+    },
+    "webhookEventId": "01M8Z6SX5AXRZ42TY1P3KD5NS1",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796343657135,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U495890706f56bcbf758befd5f784fd3d"
+    },
+    "replyToken": "0a23daf1ec9e40c7ad0e9574850f3ddc",
+    "mode": "active"
+  }
+}
