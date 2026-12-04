@@ -1,0 +1,38 @@
+{
+  "EventId": "01M8Z7D9X1R6MWYJTNN579NMX5",
+  "MessageId": "643428024905367878",
+  "Timestamp": "2026-12-04T00:31:32.777Z",
+  "ReceivedTime": "2026-12-04T00:31:34.969Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "林郁翔 Alan",
+  "MessageType": "text",
+  "MessageText": "這張派單的時候有選擇設備類型嗎？",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "643428024905367878",
+      "quotedMessageId": "643427117995917756",
+      "quoteToken": "EsxMYnwaLxSnytic37Lt_6QeK5J93pxfw3FIn1LzQKt0OvS2I3RLUpclyVPJvyBfQ-A7SAHlYiVKuUBt193e6srL7QX5foUUZQh69X6GXZS8hR1lytJ4aNLK1Ey9qn-R-i1HWJYXimXmfLy8rpGKcA",
+      "markAsReadToken": "AvljfCA3H8lP_tJQFhtzneJp-YkMb4KUv6WgLqIn3XnHY0-GugOvaPfNJCRBk1okTXl9z-2L6awpRDCvXT_SFq3CPDlVKZGctnxwesO0oiOngv56AQJa6n-0BEsVoNBtnhpYmJCAXizZ2dGWrEOlgPsuJRgITJE805sqNbfq5vFDDPqtCTEoliUlNIgVA8wDnVUlTg1DLTmkv0q8xbBTvA",
+      "text": "這張派單的時候有選擇設備類型嗎？"
+    },
+    "webhookEventId": "01M8Z7D9X1R6MWYJTNN579NMX5",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796344292777,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "9d84fafc01cc4b19860f3e3208b87d74",
+    "mode": "active"
+  }
+}
