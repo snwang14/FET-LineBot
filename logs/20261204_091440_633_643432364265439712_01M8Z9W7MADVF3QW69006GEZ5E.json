@@ -1,0 +1,37 @@
+{
+  "EventId": "01M8Z9W7MADVF3QW69006GEZ5E",
+  "MessageId": "643432364265439712",
+  "Timestamp": "2026-12-04T01:14:39.120Z",
+  "ReceivedTime": "2026-12-04T01:14:40.633Z",
+  "SourceType": "group",
+  "GroupId": "Cea8cb45c6363653e649feeb7314a3726",
+  "GroupName": "遠傳PCM",
+  "RoomId": "",
+  "UserId": "U3f74dc8aeb3a341ac3dc888addad9bef",
+  "DisplayName": "Albert-yang楊",
+  "MessageType": "text",
+  "MessageText": "只提供舊或舊加新",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "643432364265439712",
+      "quoteToken": "-AyU5xHFjy4hHOy6xOeqZDUCK-1qOeW-BpbGvGNQRpX4oYXEBV-KUh7SvMuR9oOGg0AWZFF_RfEAEGCfiF50dCBLl8sqMBKBe9zqPKPpvRX1NnBc7QxxKuI5JUge8-SrgB9ESitucceB9gpXC9iq-w",
+      "markAsReadToken": "FjJpqbNMY8FvzndJoikKAcf4cEuL3jWliobVurXo61mx4viLpx1UkJ3jSUTtol6nOc-DPmfTJNULRG2qOVkpM3V_w9aeINm53cqyF2KL36w4WYqoJ2bU3ZEAwXMWaxh_KoE33SR3_Ym1tiz1o0RbtyPm-kt_qXpQgAc_5C7pmbAaD-yR5W5aZeU89Lc1cQoj9SYonBiaVoXlIAS6cQPlZw",
+      "text": "只提供舊或舊加新"
+    },
+    "webhookEventId": "01M8Z9W7MADVF3QW69006GEZ5E",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796346879120,
+    "source": {
+      "type": "group",
+      "groupId": "Cea8cb45c6363653e649feeb7314a3726",
+      "userId": "U3f74dc8aeb3a341ac3dc888addad9bef"
+    },
+    "replyToken": "ec61d50c2a064ce5b153bb3110d3695b",
+    "mode": "active"
+  }
+}
