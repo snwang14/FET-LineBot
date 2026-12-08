@@ -1,0 +1,55 @@
+{
+  "EventId": "01M9ABZSDTAHCM5V3FCCHR38ZQ",
+  "MessageId": "644055323737063801",
+  "Timestamp": "2026-12-08T08:23:11.897Z",
+  "ReceivedTime": "2026-12-08T08:23:14.142Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "Ub29a1d196821aa08fd5bf7fcc90c396d",
+  "DisplayName": "Nick Chiang",
+  "MessageType": "text",
+  "MessageText": "@陳禹任 @Julia Lee 佩玲 \nHi 各位夥伴好，\n同步 12/11（五）\n北區路燈智控器室內廠驗最新時程：\n經與機關承辦及 PCM 溝通，調整為 12/11（五）當日上下午接續辦理第一、二批：\n• 集合出發： 12/11（五）09:30 公燈處（懷寧街）集合出發\n• 廠驗開始： 12/11（五）10:00\n• 第一批（1,500 pcs）： 上午辦理（重辦）\n• 第二批（2,999 pcs）： 下午接續辦理\n請夥伴預留上下午時程並提前備妥資料與環境，感謝遠傳、光林、思納捷、SGS及富鴻網夥伴協作！\n謝謝",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "644055323737063801",
+      "quoteToken": "zjNt2y3kqeGq5Q0Pb_knS_3l0GlR2lxixv0pW2hrUkwhvRPUFtnsiFNwDPD00Cc48-d1rGa3m0DnrABbfjW7c3YZAQs-wkmio16dkSHVSsyqePZGO5U0vuVpKrwMi4UUplnS7HF2JOyJHxt4ncAr8Q",
+      "markAsReadToken": "eOy6EDQnmeb-A99n0KCXEUEu3QEP_0YfGIyQaYkwcCMH9dTSbC69htE7JPFhyRe1gs3ASzYeadHTYryqrntP9eP8jFMnKq3FvpEqJhIjIEfiBoEU1weyTf2mz5Wdm7UgDY0lwFy_7F-WxtyL7DYuP3xJTHTzCgKOXs3qe5y3mqSFPFsm-_EBzqrEmoRQm24RaOR0Tan8c-9saa1G0BSIkQ",
+      "text": "@陳禹任 @Julia Lee 佩玲 \nHi 各位夥伴好，\n同步 12/11（五）\n北區路燈智控器室內廠驗最新時程：\n經與機關承辦及 PCM 溝通，調整為 12/11（五）當日上下午接續辦理第一、二批：\n• 集合出發： 12/11（五）09:30 公燈處（懷寧街）集合出發\n• 廠驗開始： 12/11（五）10:00\n• 第一批（1,500 pcs）： 上午辦理（重辦）\n• 第二批（2,999 pcs）： 下午接續辦理\n請夥伴預留上下午時程並提前備妥資料與環境，感謝遠傳、光林、思納捷、SGS及富鴻網夥伴協作！\n謝謝",
+      "mention": {
+        "mentionees": [
+          {
+            "index": 0,
+            "length": 4,
+            "userId": "Uff84e2f22ada43f8145f2fd625a33ece",
+            "type": "user",
+            "isSelf": false
+          },
+          {
+            "index": 5,
+            "length": 13,
+            "userId": "U50057cf4d487cf366b7c7016f04c8e4d",
+            "type": "user",
+            "isSelf": false
+          }
+        ]
+      }
+    },
+    "webhookEventId": "01M9ABZSDTAHCM5V3FCCHR38ZQ",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796718191897,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "Ub29a1d196821aa08fd5bf7fcc90c396d"
+    },
+    "replyToken": "21f963f983cc4a0d899716265d152303",
+    "mode": "active"
+  }
+}
