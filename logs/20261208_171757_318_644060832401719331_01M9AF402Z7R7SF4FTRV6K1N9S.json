@@ -1,0 +1,37 @@
+{
+  "EventId": "01M9AF402Z7R7SF4FTRV6K1N9S",
+  "MessageId": "644060832401719331",
+  "Timestamp": "2026-12-08T09:17:55.298Z",
+  "ReceivedTime": "2026-12-08T09:17:57.318Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "林郁翔 Alan",
+  "MessageType": "text",
+  "MessageText": "請問明天會議有哪些平台的議題呢？",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "644060832401719331",
+      "quoteToken": "I3-LsJPtGPSubKYc5wLPEN_69OkuNda4Us4tJbLynmgWyHJ5agJDhoPS3yriRR9WOd_4XdiUH5bpCHxRaifNoDDRVfYqYP7hx1TMdrOP8iAp2tF3YOfbltLIvoM-mnk2_S_xEueyQ43akHfJJkCErA",
+      "markAsReadToken": "Z365Co6HZRIeM4oVwyBfLGL2YO3RQ0R-RQwiyZPaLRRW-hrdJYs6bUHO6n_xbeq5YT83vk0XPC1EYzHbWkshfKemW_ddcFU8_So3t49sUFClIJiYvZHlBFtrOap0gNmQV7TndtAjAdqix7RxPWKxZ2FpHzKtwLw7dPOP0fl6s9ENmcN11ZzOH0koqWnmzzf82KL5Y45oyjeordiKJVEt1A",
+      "text": "請問明天會議有哪些平台的議題呢？"
+    },
+    "webhookEventId": "01M9AF402Z7R7SF4FTRV6K1N9S",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796721475298,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "9ed60afbcef5484c8e180b9132d744ec",
+    "mode": "active"
+  }
+}
