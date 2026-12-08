@@ -1,0 +1,37 @@
+{
+  "EventId": "01M9AF971N3GXCAZBXECKEYPSP",
+  "MessageId": "644061119225004271",
+  "Timestamp": "2026-12-08T09:20:46.261Z",
+  "ReceivedTime": "2026-12-08T09:20:48.191Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "U031a5e5b45aef4f97c4f7e38e28ed6e7",
+  "DisplayName": "胖仙女",
+  "MessageType": "text",
+  "MessageText": "目前沒有明確議題\n明天是由王副總主持\n不確定是否有平台相關\n建議仍有平台團隊到場",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "644061119225004271",
+      "quoteToken": "S_WJ_JocT6mLu9FDQwdNCRqrqVysn91ZLYL3o1gDgQ3TR04s8BK76MenE8SYaT7idtJO5cfsk68m7Bfjeb2bPoYwV7Mc0f4NgGs-C8fIfQVBdXkkRXufNt3IVJzppZAkEw_El84JMRQRK9I8WPcW1w",
+      "markAsReadToken": "5-a2gISL0J9lxasJImmaZRCniX0MT0C8nyw733zrsuT1ZSUXucQLhxntL47MoYGhfvvT3YJ_oO8yv34x_4wbQfL6Df3IH4ruHuwu-mHJLEo4Ork0GyPhtdt4MVpRfNbD4rKAVQiG3l2hwzMfSSh1p-FnaZ4X0Ba-jw2iw0_1z3SvMbThUiVbdXdkL1-48fCKSxOjxdmX-JF6w6W1sBdWWQ",
+      "text": "目前沒有明確議題\n明天是由王副總主持\n不確定是否有平台相關\n建議仍有平台團隊到場"
+    },
+    "webhookEventId": "01M9AF971N3GXCAZBXECKEYPSP",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796721646261,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "U031a5e5b45aef4f97c4f7e38e28ed6e7"
+    },
+    "replyToken": "140909635b4b4733ad738fc9af821096",
+    "mode": "active"
+  }
+}
