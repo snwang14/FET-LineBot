@@ -1,0 +1,48 @@
+{
+  "EventId": "01M9CB8CBDAXHRHX0V0HZDPCZK",
+  "MessageId": "644166626153070783",
+  "Timestamp": "2026-12-09T02:48:53.414Z",
+  "ReceivedTime": "2026-12-09T02:48:56.154Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "U031a5e5b45aef4f97c4f7e38e28ed6e7",
+  "DisplayName": "胖仙女",
+  "MessageType": "text",
+  "MessageText": "@林郁翔 Alan \n今日下午14:00於本處第2會議室召開PFI例會，謝謝",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "644166626153070783",
+      "quoteToken": "Kz5EYBtlKqYKHHOihDAMiiN9fWISTCgdOCpVUtq-bZGV88bhFXH6XXWJGGN0K68orc7v0lBKSvr2JcBeq4lK3wss4vtPxFXBx0wej-sHFy07-Cjpr7xPAoFvnR8il7U-uF53xQKGcaTmDkuSKN6CiA",
+      "markAsReadToken": "vlcHleZpfBCHHLoJNRCSnZiPFnvEVs6tSj-xIPcpUINgPxv9VoMAmTcq6RJ3TzdRQrl7s08_mFxrh4uumlO9Q9S5J4ru0LmMr_mhky-Aod13_5zdJe6Low9Um36ncD2ttk4hFz1ij6ILDOpkXutwFWx_fasAGZUnKviT4zgNm1noYRI87R78ZKqq8uKT8us3RVbl_KPXcF8L49pBPhtrAg",
+      "text": "@林郁翔 Alan \n今日下午14:00於本處第2會議室召開PFI例會，謝謝",
+      "mention": {
+        "mentionees": [
+          {
+            "index": 0,
+            "length": 9,
+            "userId": "U4d9f54836b8d13fec6ac621b41794b6e",
+            "type": "user",
+            "isSelf": false
+          }
+        ]
+      }
+    },
+    "webhookEventId": "01M9CB8CBDAXHRHX0V0HZDPCZK",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796784533414,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "U031a5e5b45aef4f97c4f7e38e28ed6e7"
+    },
+    "replyToken": "a45cf4ec92f249758e9bc3a0ad4a6b5d",
+    "mode": "active"
+  }
+}
