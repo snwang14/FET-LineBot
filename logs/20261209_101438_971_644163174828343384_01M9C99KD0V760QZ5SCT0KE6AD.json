@@ -1,0 +1,55 @@
+{
+  "EventId": "01M9C99KD0V760QZ5SCT0KE6AD",
+  "MessageId": "644163174828343384",
+  "Timestamp": "2026-12-09T02:14:36.196Z",
+  "ReceivedTime": "2026-12-09T02:14:38.971Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "U031a5e5b45aef4f97c4f7e38e28ed6e7",
+  "DisplayName": "胖仙女",
+  "MessageType": "text",
+  "MessageText": "@Julia Lee 佩玲 @林郁翔 Alan \n請問日前和PCM技師會議上，是否有拿到 執行計劃書的審查意見?\n若有，請問有預計交付日嗎",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "644163174828343384",
+      "quoteToken": "9EQVtVcncX84zfDHZNpkzeg4-A8_YvXAFxTYWDvwLDtIW1gLdHsroO5LyO-tV2c-OdEJlG1U89EjA7VSLyG8ecLP6yl_LEqi-AxCuBfLnycJzatyCUS9-vvNuFG0kdWBSjCbr9yvgMJ_3dSk5DWpSw",
+      "markAsReadToken": "fbAcJiUdUR0yINrdUIl5ON790cSAfUwnfKrXNu6QQTcE5a_QkEbbo0gOfkJLzAWNzmWtJI73RYulsryfDhv65_zE-NDAuF2oUKhZKQvbmDPAzwpgXAPYpHr-w5Qta5-KpcoZWetJRr_i4dbXtivGRyiVfvtJLK7ABZrg5kv5gLATwoTLkZnFQ8lE6juRZ_zD1XG2G-DsUMyhTt-kMidcxQ",
+      "text": "@Julia Lee 佩玲 @林郁翔 Alan \n請問日前和PCM技師會議上，是否有拿到 執行計劃書的審查意見?\n若有，請問有預計交付日嗎",
+      "mention": {
+        "mentionees": [
+          {
+            "index": 0,
+            "length": 13,
+            "userId": "U50057cf4d487cf366b7c7016f04c8e4d",
+            "type": "user",
+            "isSelf": false
+          },
+          {
+            "index": 14,
+            "length": 9,
+            "userId": "U4d9f54836b8d13fec6ac621b41794b6e",
+            "type": "user",
+            "isSelf": false
+          }
+        ]
+      }
+    },
+    "webhookEventId": "01M9C99KD0V760QZ5SCT0KE6AD",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796782476196,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "U031a5e5b45aef4f97c4f7e38e28ed6e7"
+    },
+    "replyToken": "cbb10e3300504d688b95900efdcd794c",
+    "mode": "active"
+  }
+}
