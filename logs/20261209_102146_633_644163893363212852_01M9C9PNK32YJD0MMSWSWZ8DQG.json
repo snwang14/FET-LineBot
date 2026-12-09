@@ -1,0 +1,49 @@
+{
+  "EventId": "01M9C9PNK32YJD0MMSWSWZ8DQG",
+  "MessageId": "644163893363212852",
+  "Timestamp": "2026-12-09T02:21:44.428Z",
+  "ReceivedTime": "2026-12-09T02:21:46.633Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "U50057cf4d487cf366b7c7016f04c8e4d",
+  "DisplayName": "Julia Lee 佩玲",
+  "MessageType": "text",
+  "MessageText": "有，當天王技師提出，會後已經請楊經理提供。預計交付日期12/24。　　@林郁翔 Alan 若有出入，在幫忙補充",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "644163893363212852",
+      "quotedMessageId": "644163174828343384",
+      "quoteToken": "nqn48VNgvK8PIOVHhuLJHsQFxerp34ACdF0B5RsTgDuu5vJKTdHDud_Nw9jnhJ1-riJVKm6QfBSJahQ3a9MyDwwOj6Aiawjt8TxuNwHIbf6dxquduL2TaNKQvkuxzrcmPjVxU06ecUgmd8nhnhOHOA",
+      "markAsReadToken": "oBGIGDtm8nMEloczdrwKUNvxOw8nDp6AxxCh-5YqUhXfBt4nWyFzMJzdKrVK-O2Ct_yzm1gpWPFKZhusxuBHE6GNrtMcksF2q1FK9MXtwXQ2AN-7N-cGdsaPx4h_eFD_b1KRSA6EX_Ctw_iQw0tKf_dSXekNAV6tlQx4oYnillaz2gxAspsgK8tBGCJfbt7GQmd7q18VbNn1TDKgLxjdqw",
+      "text": "有，當天王技師提出，會後已經請楊經理提供。預計交付日期12/24。　　@林郁翔 Alan 若有出入，在幫忙補充",
+      "mention": {
+        "mentionees": [
+          {
+            "index": 35,
+            "length": 9,
+            "userId": "U4d9f54836b8d13fec6ac621b41794b6e",
+            "type": "user",
+            "isSelf": false
+          }
+        ]
+      }
+    },
+    "webhookEventId": "01M9C9PNK32YJD0MMSWSWZ8DQG",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796782904428,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "U50057cf4d487cf366b7c7016f04c8e4d"
+    },
+    "replyToken": "40e8551332e64d58845c2ba8b55896de",
+    "mode": "active"
+  }
+}
