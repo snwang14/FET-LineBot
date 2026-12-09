@@ -1,0 +1,40 @@
+{
+  "EventId": "01M9CABDM2ETR7A2A4EHCQT0NA",
+  "MessageId": "644165034046128333",
+  "Timestamp": "2026-12-09T02:33:04.738Z",
+  "ReceivedTime": "2026-12-09T02:33:06.226Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "U50057cf4d487cf366b7c7016f04c8e4d",
+  "DisplayName": "Julia Lee 佩玲",
+  "MessageType": "file",
+  "MessageText": "",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "file",
+      "id": "644165034046128333",
+      "markAsReadToken": "J1Cqpsn1sk5Oe4wsd46N1TvtupZq4bAYR_xcP61kDAGiA2GQse8LjCMlXkrsBlXvsDOWTv61k28o4W3Yr9exHWb71WQ-tqpz9e-a4jM_f-geh_GswPpVzWcGarkb9FRDBLoRAWjC_O1AbbZZUnGPa78ZvDYNzqw5PL8RVPxNEutPea0QV70YjeAHH07zRu3KlJ5i-WjOY0JI66DVTlzDkQ",
+      "fileName": "遠傳遠傳平台系統計畫書PCM審查意見表1130.docx",
+      "fileSize": 32811,
+      "contentProvider": {
+        "type": "line"
+      }
+    },
+    "webhookEventId": "01M9CABDM2ETR7A2A4EHCQT0NA",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796783584738,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "U50057cf4d487cf366b7c7016f04c8e4d"
+    },
+    "replyToken": "1a3bb1aaa69d42d29f1fa52b387a0044",
+    "mode": "active"
+  }
+}
