@@ -1,0 +1,37 @@
+{
+  "EventId": "01M9C7MJ3R8AVHDSCGSCVN5ZT6",
+  "MessageId": "644160258998010521",
+  "Timestamp": "2026-12-09T01:45:38.176Z",
+  "ReceivedTime": "2026-12-09T01:45:39.522Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "林郁翔 Alan",
+  "MessageType": "text",
+  "MessageText": "更新內容：\n解決登入時因資料量過大，導致讀取時間過久，並看不到工單之問題",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "644160258998010521",
+      "quoteToken": "v4jRiokRQKaO-DOTFAcwiS0aEgos9_y6XUGLXo9sa_pxUB23Im1QesQ7m7QsGK2AHEV-GP4zmFwkSJdHFM-trmr3MFlsD641Nr1VPaq3-N-UJV4ny5rCk-moXh7UD5M6tggZlgHe_cd4W5WtAF5ZLw",
+      "markAsReadToken": "QYY6XLEu45znDWhCpFzbdf_JE1obyHmdiLjRr5MqX9MfdG1HXc4FRQF_O2OFNgftErHaaodGoXgRbz27QAFHeWYCNE92kGAbp6g4ZlY6vpxiiPDBV1x7B5CbMrwJftwJpElh1HBItPmOXNa9ZADA27EHmZ4xha8_CRLq0Qpu1DvabTsEQXxT6zBzWC4Cv_wTVMwcoivX8LO-Rzt8ims5vQ",
+      "text": "更新內容：\n解決登入時因資料量過大，導致讀取時間過久，並看不到工單之問題"
+    },
+    "webhookEventId": "01M9C7MJ3R8AVHDSCGSCVN5ZT6",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796780738176,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "ef6aa1dd6a1e44f4a86440393c4091dd",
+    "mode": "active"
+  }
+}
