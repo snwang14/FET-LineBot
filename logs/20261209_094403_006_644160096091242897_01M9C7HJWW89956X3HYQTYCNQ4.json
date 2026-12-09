@@ -1,0 +1,37 @@
+{
+  "EventId": "01M9C7HJWW89956X3HYQTYCNQ4",
+  "MessageId": "644160096091242897",
+  "Timestamp": "2026-12-09T01:44:01.075Z",
+  "ReceivedTime": "2026-12-09T01:44:03.006Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "林郁翔 Alan",
+  "MessageType": "text",
+  "MessageText": "昨日上午接獲工班同仁回報部分帳號有登入問題，今已確認排修",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "644160096091242897",
+      "quoteToken": "C3xyk6a2AcTxGM5Aos3hKvlC4pPH6qvsOkGl_Kypsh-LahX1VZvKeIq0KHzH9ptRQLL19dAwYEsQzjKib_hEGBewGTFBttVJEGi-yl3c7_GsxiJEx5bCGmhoVethAcvC-O25oxoNnoFLr6P_9_EFdw",
+      "markAsReadToken": "cS2d2wyI01GB7QUAesrhZ9gBNUtqFzhz-zK1xEcmFCTTTFXOhWMnE2ch7lrHbZt5WtXbCt1a6OwVihjTyrhfC2YB7jxymdlC7AT-25p5YInfqcM3FDz7uoD4bPxkdmTpHec1xZ_uOjqDYpWORa0MEKPB6iNMkFYwSOMbfVJfceDota1h5Dl8Dmuesp0hmEJZ2ZbY11skoDLfdqmT2JqeAw",
+      "text": "昨日上午接獲工班同仁回報部分帳號有登入問題，今已確認排修"
+    },
+    "webhookEventId": "01M9C7HJWW89956X3HYQTYCNQ4",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796780641075,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "8b786ebda8e04b94bcdae39d2670312a",
+    "mode": "active"
+  }
+}
