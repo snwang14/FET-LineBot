@@ -1,0 +1,55 @@
+{
+  "EventId": "01M9ETS2WGE7CQ96YY7C4KZ1PK",
+  "MessageId": "644306522767360434",
+  "Timestamp": "2026-12-10T01:58:38.230Z",
+  "ReceivedTime": "2026-12-10T01:58:40.594Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "Ub29a1d196821aa08fd5bf7fcc90c396d",
+  "DisplayName": "Nick Chiang",
+  "MessageType": "text",
+  "MessageText": "@陳禹任 @Julia Lee 佩玲 \nHi 提醒明日（12/11，五）\n北區路燈智控器室內\n廠驗時程與出席作業：\n• 廠驗開始： 明日 10:00 開始\n• 上午場次： 第一批次（1,500 pcs，重新辦理）\n• 下午場次： 第二批次（2,999 pcs，接續辦理）\n\n請明日參與廠驗的同仁準時集合出席，並提前確認隨行資料與測試準備，感謝大家配合！\n\n",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "644306522767360434",
+      "quoteToken": "WAXF1TW2bivmeATlHFF9AdM0MI4NmQ1xrQvdjsdFDGQ8lSSkROagqzV_19xa2ODFaqY0V-vf4Yx7KP4j5U9O5u30vMT645ki9MdLRHDSOoj51VPIwU8b0V72i1cExiPtHIlXT7YQxBgdZEYHl_AM9w",
+      "markAsReadToken": "lh5pJ97yi8WocNJpF0HaCS9EMA_pt5tfI_g6IebFyfNugIZrIRv6I4njD3DeIkT6BNOBZt1L2RBH7PsdQg3BDnlsWE_t2zNw4yC1pXH7QQMf3mNTnNzGHuK0rNk4Xh48cS-eM1oeLx6xODJvmY4digiCQGern2vHTc6fkG3Z0_VxntuE3WFuPf6DH9GayGse6w0S2JPTe75refAno1npkA",
+      "text": "@陳禹任 @Julia Lee 佩玲 \nHi 提醒明日（12/11，五）\n北區路燈智控器室內\n廠驗時程與出席作業：\n• 廠驗開始： 明日 10:00 開始\n• 上午場次： 第一批次（1,500 pcs，重新辦理）\n• 下午場次： 第二批次（2,999 pcs，接續辦理）\n\n請明日參與廠驗的同仁準時集合出席，並提前確認隨行資料與測試準備，感謝大家配合！\n\n",
+      "mention": {
+        "mentionees": [
+          {
+            "index": 0,
+            "length": 4,
+            "userId": "Uff84e2f22ada43f8145f2fd625a33ece",
+            "type": "user",
+            "isSelf": false
+          },
+          {
+            "index": 5,
+            "length": 13,
+            "userId": "U50057cf4d487cf366b7c7016f04c8e4d",
+            "type": "user",
+            "isSelf": false
+          }
+        ]
+      }
+    },
+    "webhookEventId": "01M9ETS2WGE7CQ96YY7C4KZ1PK",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796867918230,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "Ub29a1d196821aa08fd5bf7fcc90c396d"
+    },
+    "replyToken": "8dcdf69d7a124d008624b85f6b3a0cfb",
+    "mode": "active"
+  }
+}
