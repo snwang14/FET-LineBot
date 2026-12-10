@@ -1,0 +1,48 @@
+{
+  "EventId": "01M9F0V5EWCGBS9WX6XP6Z59CH",
+  "MessageId": "644317192707637302",
+  "Timestamp": "2026-12-10T03:44:38.033Z",
+  "ReceivedTime": "2026-12-10T03:44:39.552Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "U45bb65710085fd8da690900d4545a7f6",
+  "DisplayName": "王志文",
+  "MessageType": "text",
+  "MessageText": "@sanjinchen Hi 東堅，有事需跟你詢問，可否加我好友",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "644317192707637302",
+      "quoteToken": "2hbT9ZMpTfkPPiuL-QjXUjwpWhAOcsBqTgcS1VmAEOaUmZEEsHYS8ZCcK-IPtUi89U7Bs0Ji_mkERHdffkZCVUrUG-GXgTN8GTutJAlLgbBlN8a3rjZhnzE7QbfEu3X4XzVBP6RdUknftr05JLUuiw",
+      "markAsReadToken": "NE6bj_I7-hJj_JLPk6azZQc2-NYm-pQCN1y8byvIgAyLoP9z5485dbWduv8uIObqeOnQPaaUQvaclZ70BjyeM7g6VYdhdtFYTcDDY1Oi7O-jR5kUIAoEVCuSlIBQBU2REioQu6LTSlFRdDGugyDvjN8-B3C1PAfSn0y1zo3p4YVJhWYm2Wo1S5hlaULCNHXdrT4th5PZn-e2SpMMhkfy0g",
+      "text": "@sanjinchen Hi 東堅，有事需跟你詢問，可否加我好友",
+      "mention": {
+        "mentionees": [
+          {
+            "index": 0,
+            "length": 11,
+            "userId": "U375f2b0f385cb715667fe836bb7a29ad",
+            "type": "user",
+            "isSelf": false
+          }
+        ]
+      }
+    },
+    "webhookEventId": "01M9F0V5EWCGBS9WX6XP6Z59CH",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796874278033,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "U45bb65710085fd8da690900d4545a7f6"
+    },
+    "replyToken": "a28400e69f234079ae3ea13770080856",
+    "mode": "active"
+  }
+}
