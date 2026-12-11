@@ -1,0 +1,37 @@
+{
+  "EventId": "01M9HPX0RJ5QXERJ9WVGKKAQST",
+  "MessageId": "644468587217551726",
+  "Timestamp": "2026-12-11T04:48:36.114Z",
+  "ReceivedTime": "2026-12-11T04:48:37.323Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "Ubbaa1336273d3a58e330e446818dad40",
+  "DisplayName": "黃遵哲(小璋)",
+  "MessageType": "text",
+  "MessageText": "都會轉圈圈",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "644468587217551726",
+      "quoteToken": "eNZ1dllKrL4IH6-zkHQAi9AmTBVAFxlzR0qQWkDbd0uAvD13yUVDAHovkXqyXM2DMeRVMO6symV37AzK7Ayk5R_vxJDnYbOmsI8ZrpcnylOlYhg4DQBEz-mS5YNVcmYg-ao9AYShcdKd7YJegiAtZg",
+      "markAsReadToken": "9ic1ujG1TzvXp0YUtQYSWaEClYJ1EDUJ2BTe5JLc5juQ5dIMH4HGO9YlvAFPy9nfPCtllCWNijC13sRa_vNGid4XV_D6eAQui2W8POg2Tc4U8ows-n0t4dCZi3CfNYL89CuM5gRR2SmbWdQ3SBUeCZodI30nln0ef1kb54yjQ5LkXVX49mwNE0s87kOWh4kJIlJ2mjg8tb6GfQt2LyCmMw",
+      "text": "都會轉圈圈"
+    },
+    "webhookEventId": "01M9HPX0RJ5QXERJ9WVGKKAQST",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796964516114,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "Ubbaa1336273d3a58e330e446818dad40"
+    },
+    "replyToken": "41a339b48c59495c914d671135fdeae9",
+    "mode": "active"
+  }
+}
