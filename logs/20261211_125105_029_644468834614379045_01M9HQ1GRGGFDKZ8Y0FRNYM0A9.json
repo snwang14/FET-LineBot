@@ -1,0 +1,37 @@
+{
+  "EventId": "01M9HQ1GRGGFDKZ8Y0FRNYM0A9",
+  "MessageId": "644468834614379045",
+  "Timestamp": "2026-12-11T04:51:03.577Z",
+  "ReceivedTime": "2026-12-11T04:51:05.029Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "林郁翔 Alan",
+  "MessageType": "text",
+  "MessageText": "從幾點開始有這個狀況",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "644468834614379045",
+      "quoteToken": "jbJjQhWIpoE-WrAfLfe_VoCoOrsf8SozB5BAerbOx9xrYGzolIPlAreMC0gqxW8Qqydd-P5eL_3UfY3n58E0HWIezuGwIAJUQE8MPXPdw-LEcyTffJ14wCPf9Ql6Zppw0JtGbjPzdMM-G_59YJgTKw",
+      "markAsReadToken": "phYeHkf_sNKRqvEoxtAwgeFHGhbiFmcuiaVw8fJeKwS0iNezTewl5D5tAMnzi0pn2CAuziuHx-FBtCg9PWBe3tNkaQqZA1unzJ-fqpYLMJWKqfsOarRcRYx1XDDhzMVTRjsXN1-A0k7mUZDu_qqUReb4tqBNWnXL8Qq3gzFT7qIV11WnX3w69fuR4CGof58dwITl3VHFN_OA0hM5L8xEjw",
+      "text": "從幾點開始有這個狀況"
+    },
+    "webhookEventId": "01M9HQ1GRGGFDKZ8Y0FRNYM0A9",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796964663577,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "2f97e000513f4b88b6339873254f05de",
+    "mode": "active"
+  }
+}
