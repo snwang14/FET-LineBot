@@ -1,0 +1,37 @@
+{
+  "EventId": "01M9HQ5Z6QP4N3G2RDC8564TD8",
+  "MessageId": "644469079494623490",
+  "Timestamp": "2026-12-11T04:53:29.546Z",
+  "ReceivedTime": "2026-12-11T04:53:30.599Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "林郁翔 Alan",
+  "MessageType": "text",
+  "MessageText": "請問其他的內業同仁有遇到相同的狀況嗎",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "644469079494623490",
+      "quoteToken": "9QOPTc_ST8RQFAoJpM9umnm7Qdwo2mxAIR8T-ykmN56eXedb_E1yMcBKKdBi1BGTDMCvIk-rDLPy75VzB0V1FCwmVpzoWbgNwtNQimhQ6FLO3EgmbrZZ96G7ECWcPNT6QI4_u04iRna7dnyxQfA-zw",
+      "markAsReadToken": "ElorVSs3KsUyIUf1sxrhdYLAd7dxvoUbPyQRzlIE4v3FRP061TIAWANWNpnA6lKasY8FSIjSIRObCZLZTzQuP5OLm8ai96xAW33vVGpjyXjyPEfw0Wlc3nUyZEtz_6MRanwwp70h2SXR5qIYAsxWHIThVphEBON8lqs3lFDXCIAKgfTxTcSrZeRQlwXfKqqx7mTMEwkLl7-djaJnKyrMjQ",
+      "text": "請問其他的內業同仁有遇到相同的狀況嗎"
+    },
+    "webhookEventId": "01M9HQ5Z6QP4N3G2RDC8564TD8",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796964809546,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "612591f8f28a44bda09d7223dfbf60a4",
+    "mode": "active"
+  }
+}
