@@ -1,0 +1,46 @@
+{
+  "EventId": "01M9J74WX8CSS8PS61YPFXE5AF",
+  "MessageId": "644497167607923049",
+  "Timestamp": "2026-12-11T09:32:31.549Z",
+  "ReceivedTime": "2026-12-11T09:32:33.727Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "Ub29a1d196821aa08fd5bf7fcc90c396d",
+  "DisplayName": "Nick Chiang",
+  "MessageType": "text",
+  "MessageText": "@All \n今日（12/11）「臺北市路燈換裝暨維護案（北區）」第一、二批次智能控制器（共計 4,499 pcs）室內廠驗已全數順利通過！\n• 上午場（第一批次，1,500 pcs）： 順利合格過關\n• 下午場（第二批次，2,999 pcs）： 接續完成並順利合格過關\n感謝感謝遠傳、光林、思納捷及富鴻網本日的辛勞付出 \n謝謝",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "644497167607923049",
+      "quoteToken": "PlB8zGRaXng3InGgrjpSnrRG7OHn64ojWrU6r8cbk88WSBryuqRl90TJ9_b4rRAS9e805U-xtucbrGForRPNQ-m5W6fHigMYchYkKGMV4NxIGV9Fc5G-plvC2d3JPfNrD9lTi4dYwBHHbWV2QEffSQ",
+      "markAsReadToken": "XO4pB-BSGMNSh0uVRwwE5I8UmD6uWd68lJUN8-MYxL9nQV4mLxN1mAxXsqwom6elmNxM8eg7pVXjnpOzu7JyWTcTdrmKLiUZWBpM9Ky-MhRM4_NDYknCUQd7d0oQi5CWL8x6htvxOM_166DHTOkySicFdKr24_7XRoZqtcbSSc3gakpSkyy5WOm9nJnO7K2HYj7iRhvnW-BH3NqYmXWBdw",
+      "text": "@All \n今日（12/11）「臺北市路燈換裝暨維護案（北區）」第一、二批次智能控制器（共計 4,499 pcs）室內廠驗已全數順利通過！\n• 上午場（第一批次，1,500 pcs）： 順利合格過關\n• 下午場（第二批次，2,999 pcs）： 接續完成並順利合格過關\n感謝感謝遠傳、光林、思納捷及富鴻網本日的辛勞付出 \n謝謝",
+      "mention": {
+        "mentionees": [
+          {
+            "index": 0,
+            "length": 4,
+            "type": "all"
+          }
+        ]
+      }
+    },
+    "webhookEventId": "01M9J74WX8CSS8PS61YPFXE5AF",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796981551549,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "Ub29a1d196821aa08fd5bf7fcc90c396d"
+    },
+    "replyToken": "8bca468647c444538152aed1451a9983",
+    "mode": "active"
+  }
+}
