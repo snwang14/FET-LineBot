@@ -1,0 +1,37 @@
+{
+  "EventId": "01M9HPWVSYCZYVEXY69N789P53",
+  "MessageId": "644468578778874164",
+  "Timestamp": "2026-12-11T04:48:31.084Z",
+  "ReceivedTime": "2026-12-11T04:48:32.285Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "Ubbaa1336273d3a58e330e446818dad40",
+  "DisplayName": "黃遵哲(小璋)",
+  "MessageType": "text",
+  "MessageText": "今天無法審核",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "644468578778874164",
+      "quoteToken": "hJQkeELAaOAvbtD7KARNJ5gBPyh1-xFz2IiKFo7k1Eqk_ISmk7kxVTd4osAUIq92B2MZLgtMfEzdlkvsYCxpXYnphu4UMuljbMFpF6K-MRsqCOIdk0Fp-Fi2ZPmL7zXKT5ydhkK9X-6agmJxh849Yw",
+      "markAsReadToken": "7TwhZBSJrZcgYAELbFJ7hYuySQRJ1NDbSfz6-Y_GmTtp1cdp_pPPNDRfCVg2d2nsDCABjvOG3XQmOjRyJIefTNNtqpUme0XwrbJqG-ygRos1hZ3LZQ_VuxMxmno_8rFnKe-pcc2QItUsaX4rFiWqx1WFA6DQqY-Nk-4_EFYVKomjx7C-q1hyxkv_s-L_aD5G3cof6od0XXO_ecuvvQbQqQ",
+      "text": "今天無法審核"
+    },
+    "webhookEventId": "01M9HPWVSYCZYVEXY69N789P53",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796964511084,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "Ubbaa1336273d3a58e330e446818dad40"
+    },
+    "replyToken": "c308826014e84079aa44b205182be24d",
+    "mode": "active"
+  }
+}
