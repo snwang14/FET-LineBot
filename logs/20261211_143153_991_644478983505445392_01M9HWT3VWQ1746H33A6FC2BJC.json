@@ -1,0 +1,37 @@
+{
+  "EventId": "01M9HWT3VWQ1746H33A6FC2BJC",
+  "MessageId": "644478983505445392",
+  "Timestamp": "2026-12-11T06:31:52.786Z",
+  "ReceivedTime": "2026-12-11T06:31:53.991Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "U50057cf4d487cf366b7c7016f04c8e4d",
+  "DisplayName": "Julia Lee 佩玲",
+  "MessageType": "text",
+  "MessageText": "好 看那時候我在哪~",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "644478983505445392",
+      "quoteToken": "orktoUasuIzTdWEmA-aL55Z0zi0H8xrPmQedSetlR1X6E0tUorNHPmnWa1Cx4zVx3RKeCiTW7wd93qZlVlqnADxyXO-IYmsR18Hhi8UovivCOdkV1n_MZ0iR_y9nfzPq9ZHxwcSDpJXTapxJj90ZDA",
+      "markAsReadToken": "_2XWNuVbMiasKqS3AYqR-D2oPvx0j6gU1eceYkRMi9H8V5ypTXcrioKgBDTyZ6szbaU-N95pDFd9W93MGJQxRXHOHHVswYLOuRJS6J-Geqc2YYzGz6ToCNoFip7PTOWSy6bOmcW3eLuJfpHOZtkvK5b_azsK8zTEHjD6GUV8d0ubj4kXOXtrUU0eiM-UQNLZfK_N7yiQ8IG5teyi8pk5dg",
+      "text": "好 看那時候我在哪~"
+    },
+    "webhookEventId": "01M9HWT3VWQ1746H33A6FC2BJC",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796970712786,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "U50057cf4d487cf366b7c7016f04c8e4d"
+    },
+    "replyToken": "72445df63051409094db514f128acf28",
+    "mode": "active"
+  }
+}
