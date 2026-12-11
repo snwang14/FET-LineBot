@@ -1,0 +1,37 @@
+{
+  "EventId": "01M9HW06QJSE19ZKPB53C562RF",
+  "MessageId": "644477558683599087",
+  "Timestamp": "2026-12-11T06:17:43.521Z",
+  "ReceivedTime": "2026-12-11T06:17:45.046Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "U50057cf4d487cf366b7c7016f04c8e4d",
+  "DisplayName": "Julia Lee 佩玲",
+  "MessageType": "text",
+  "MessageText": "嗯嗯 我剛有在跟楊經理講 所以他才說要動作快 不然半年績效會沒基準",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "644477558683599087",
+      "quoteToken": "kxwpZm8vHhg1nTRV_IDSWgfP6R7mzFzndQY4YPn_Ba7ghNBiwAS8UDCsruLZsyycXUihV3kRfShHsfBvdKiMx9p-MBpOtcyqtFDAGuozjV8JzahH7VVTvkuQJKQLRZ7Xuz9kLwaGbigFU1iA6kc7CA",
+      "markAsReadToken": "6ry64hUtZUyvkpzBO8i27YUH4E5noAGr2TAVhs_wbMHRrH6CW92j5XjqeDDXH7Wbycs5HiF9E3pSxbWDX-gULTQenSZdGvWBWtqcif4l0E0l1aHbzTscLkJxAztiafbbnE3rWbXicsoNQN5Vzs4CP9e5H0mKoNLf-q0Xr45RO_gpy3RfOnn8_ObnADI1o0mVDZn0Rs3BQxizdKm07rERmw",
+      "text": "嗯嗯 我剛有在跟楊經理講 所以他才說要動作快 不然半年績效會沒基準"
+    },
+    "webhookEventId": "01M9HW06QJSE19ZKPB53C562RF",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796969863521,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "U50057cf4d487cf366b7c7016f04c8e4d"
+    },
+    "replyToken": "ce97aeb30d5f43afb2defd043a65a576",
+    "mode": "active"
+  }
+}
