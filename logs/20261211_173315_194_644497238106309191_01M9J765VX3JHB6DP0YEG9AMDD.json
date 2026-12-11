@@ -1,0 +1,46 @@
+{
+  "EventId": "01M9J765VX3JHB6DP0YEG9AMDD",
+  "MessageId": "644497238106309191",
+  "Timestamp": "2026-12-11T09:33:13.472Z",
+  "ReceivedTime": "2026-12-11T09:33:15.194Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "Ueb641723e67562103c0ef055e5237fc4",
+  "DisplayName": "Andy",
+  "MessageType": "text",
+  "MessageText": "@All 感謝大家付出時間與經歷共同完成的結果",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "644497238106309191",
+      "quoteToken": "utJ4Z-FiNbgtswHfuQXD8RWAtJHCBvnl0OUjE7WIUY01aUQhiqjtizrEgvc-x73pWCEEp54MUIrFYGoFKqrCXXAStqzpN4hTX7COnG5g65RxUDnzMA4jHzJQfdYC_LpQDtCedutyQH6pO9Mn6vqn3w",
+      "markAsReadToken": "DN_I4_8-hQU73saGUuj-vu7H3Ukaz3xZ3oJkUzzgw14sowxBhaEpklOL8gudWhga3s282GDjyXSslDQdj3OmfiCOo5XBceBS4z336aCw3Gk7MHvgRBjDxHqtM8omC4Bt9Ucd9HA0D7hGscWLLyvpKuslGiY00IGaCkQmR6ezwWiX6vGYPD3-K2uyTnib9fXDCeeXZS6-QzdUUvT8wwtsRQ",
+      "text": "@All 感謝大家付出時間與經歷共同完成的結果",
+      "mention": {
+        "mentionees": [
+          {
+            "index": 0,
+            "length": 4,
+            "type": "all"
+          }
+        ]
+      }
+    },
+    "webhookEventId": "01M9J765VX3JHB6DP0YEG9AMDD",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796981593472,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "Ueb641723e67562103c0ef055e5237fc4"
+    },
+    "replyToken": "cf1ae85dedbf4f61b23833826c7515da",
+    "mode": "active"
+  }
+}
