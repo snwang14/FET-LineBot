@@ -1,0 +1,43 @@
+{
+  "EventId": "01M9J75498Q5PZRP3D6CKSTRY4",
+  "MessageId": "644497180878700683",
+  "Timestamp": "2026-12-11T09:32:39.336Z",
+  "ReceivedTime": "2026-12-11T09:32:40.777Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "Ub29a1d196821aa08fd5bf7fcc90c396d",
+  "DisplayName": "Nick Chiang",
+  "MessageType": "sticker",
+  "MessageText": "",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "sticker",
+      "id": "644497180878700683",
+      "quoteToken": "HF4f7zAdN4N5CCaD9QMuzZ0dCvh2TZ_u2dzK8T9n61Oi1CoyOxN7SS9o1F6bTtbJ_hXn9s9TphwhFLIHiuenTCHFirytw9Nll_VO4J3cYoK-0T7haK-wPInl18QlhtlM1lbopzHCW2Z17ckIDX8HiQ",
+      "markAsReadToken": "Ol2tePS42Mg1OuL4hrz7nsu04JK_7hxDeHr9xZPvuNG08LMAwyCbP7_P2NG3pTMT9TBbGcmYNES-dGbaKeuVSMybAHBmHtWjIlFgoHGslN-8u10Ylo4nVx7VC9_cYkswf2eYY0JsK3Kcb99HkOO7vO6GHBkx29Fz1LF_u9i6cS1A_Lqf1Z_8ZD7jSxBdd7yTIabcs8yc5GuTl5f_XD6yrQ",
+      "stickerId": "37520",
+      "packageId": "1904",
+      "stickerResourceType": "STATIC",
+      "keywords": [
+        "Bird",
+        "Thanks"
+      ]
+    },
+    "webhookEventId": "01M9J75498Q5PZRP3D6CKSTRY4",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796981559336,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "Ub29a1d196821aa08fd5bf7fcc90c396d"
+    },
+    "replyToken": "c7556a3f986241e3967024b6a5137ceb",
+    "mode": "active"
+  }
+}
