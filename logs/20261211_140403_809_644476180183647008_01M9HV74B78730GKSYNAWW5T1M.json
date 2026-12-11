@@ -1,0 +1,55 @@
+{
+  "EventId": "01M9HV74B78730GKSYNAWW5T1M",
+  "MessageId": "644476180183647008",
+  "Timestamp": "2026-12-11T06:04:01.878Z",
+  "ReceivedTime": "2026-12-11T06:04:03.809Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "U50057cf4d487cf366b7c7016f04c8e4d",
+  "DisplayName": "Julia Lee 佩玲",
+  "MessageType": "text",
+  "MessageText": "@Sammi @Nick Chiang 剛剛楊經理有提到MS2的計分 最後決定是否就以新平台為主 \n？然後第一期計分就先pass 這一題？\n如果確定 就要有正式文才可以\n上次我來廠驗 他好像也是問我同一題 但現在這題我記得跟機關會議上有提出過了 \n只是可能需要再確認是否確定第一期就先不計分？",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "644476180183647008",
+      "quoteToken": "5ojU8gL8ZWiBw20OsHDqovDCB3dDpd46fLVNRYbjEwdmI60cCP2uRuPlzRu_5GlevZkWDd0ysLRAoI7iCSFvto4Kv5F4OjtdxZEH-kEwKBSzlj303c02NzXZ3MIXkBlaaIJ5DLxUA8ZNQitVzR7sHg",
+      "markAsReadToken": "1MoPwMt2CZmjG4BHOgSWX8Llkqz0yaELRZN6rqxCL8RU0muCdCk1HLnTGLnUoTxLlntARERxJDsSw69nXAJsJeVCafK1WcyRFuPkritINl-Tm0DicC7dbc6iIr6cuI1zReWxsfSakgaPK3KKd28HW14MJ08rJmyqdBHt3O_mac-fFNApGIAjwaq6anFRzVlFU7-u12Ts5kS6C2DtYuE2Lw",
+      "text": "@Sammi @Nick Chiang 剛剛楊經理有提到MS2的計分 最後決定是否就以新平台為主 \n？然後第一期計分就先pass 這一題？\n如果確定 就要有正式文才可以\n上次我來廠驗 他好像也是問我同一題 但現在這題我記得跟機關會議上有提出過了 \n只是可能需要再確認是否確定第一期就先不計分？",
+      "mention": {
+        "mentionees": [
+          {
+            "index": 0,
+            "length": 6,
+            "userId": "Uc06cf9539bc5892c3ef1bd999b7373a7",
+            "type": "user",
+            "isSelf": false
+          },
+          {
+            "index": 7,
+            "length": 12,
+            "userId": "Ub29a1d196821aa08fd5bf7fcc90c396d",
+            "type": "user",
+            "isSelf": false
+          }
+        ]
+      }
+    },
+    "webhookEventId": "01M9HV74B78730GKSYNAWW5T1M",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796969041878,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "U50057cf4d487cf366b7c7016f04c8e4d"
+    },
+    "replyToken": "2bbc07da49734c6492298f5bff86c3f2",
+    "mode": "active"
+  }
+}
