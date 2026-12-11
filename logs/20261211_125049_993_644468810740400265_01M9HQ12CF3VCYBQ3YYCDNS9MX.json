@@ -1,0 +1,37 @@
+{
+  "EventId": "01M9HQ12CF3VCYBQ3YYCDNS9MX",
+  "MessageId": "644468810740400265",
+  "Timestamp": "2026-12-11T04:50:49.340Z",
+  "ReceivedTime": "2026-12-11T04:50:49.993Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "Ubbaa1336273d3a58e330e446818dad40",
+  "DisplayName": "黃遵哲(小璋)",
+  "MessageType": "text",
+  "MessageText": "因該說今天要點的點位都卡住",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "644468810740400265",
+      "quoteToken": "aCXKbSTL4vsW71Ptd-Nqm3atO4VlNpzCgWkDL98AdpCxcTGM5TNwS76Dxyd_IX0e1TfbL8RCz4IvLocwIVEh5cdPQCEszcpwaEAOY9Sx3SGz2wD6u70_q0HCO2KwXNYO6ySxWOlbAN4yOgLtzd-Vwg",
+      "markAsReadToken": "IaVokjp4KWzp3L-81fgzzwLbQjlYdtqy8cgsmlf6nXDCtsOTDKZl9XgbZzjV9qbL3StRiEtpfkqYvq3Yq-zlNrxD3sD4trm3W6izF6zx72DcylYBztxPzxDbNYyyVmGCGrlZt_VhHDYGuYP8-cm3Un6TF_UFWOY7GcFxLMNrxNa1_RDQrMcG9FF5toIgC6XZH8hdqzSiKLIpkH1agV7ljQ",
+      "text": "因該說今天要點的點位都卡住"
+    },
+    "webhookEventId": "01M9HQ12CF3VCYBQ3YYCDNS9MX",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796964649340,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "Ubbaa1336273d3a58e330e446818dad40"
+    },
+    "replyToken": "312de72d9ad044baa115dcfc6df88ac2",
+    "mode": "active"
+  }
+}
