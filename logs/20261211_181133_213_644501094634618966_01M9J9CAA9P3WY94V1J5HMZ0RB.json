@@ -1,0 +1,37 @@
+{
+  "EventId": "01M9J9CAA9P3WY94V1J5HMZ0RB",
+  "MessageId": "644501094634618966",
+  "Timestamp": "2026-12-11T10:11:32.040Z",
+  "ReceivedTime": "2026-12-11T10:11:33.213Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "Uc06cf9539bc5892c3ef1bd999b7373a7",
+  "DisplayName": "Sammi",
+  "MessageType": "text",
+  "MessageText": "辛苦了～謝謝大家",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "644501094634618966",
+      "quoteToken": "tZzXbDC41h4NVV19zG5RDFV-KlpGgC64_-2wFUZBqcyijcXK4TfZ3_gCHavaFn8b6FAS6O2LAenT3WYMXo83JmXg9qM2m6ejIMxP7NIznEw8vdQjTaOTkcNOrpcUCmKo0Jn1cS293lJ0uOcLDgLYVQ",
+      "markAsReadToken": "X54f7AO1uuYNKpqQ9BUzCk4R-7FHErhBpx4K_w5fpOQ60tOXHERn_mbOagrPNmlINc40YudeJz9Fjxxc3XBKtrAxjITBqHNYoCp6X6VV3hhKgzSOFagpseKsM4E_bDiKCJOGY-qPIoNqGFuzGEQAM5ITp1cdi0cuTksvbJdPvnFZ_ndaVoR0S4XDg5m1tpdX0UErLZnPNCLYm5ehvr2yag",
+      "text": "辛苦了～謝謝大家"
+    },
+    "webhookEventId": "01M9J9CAA9P3WY94V1J5HMZ0RB",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796983892040,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "Uc06cf9539bc5892c3ef1bd999b7373a7"
+    },
+    "replyToken": "83a8691c74e948d99f3cfa5a5fe4bd7b",
+    "mode": "active"
+  }
+}
