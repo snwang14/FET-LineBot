@@ -1,0 +1,55 @@
+{
+  "EventId": "01M9HWA6NXVPKD6R12Y0Q0JA85",
+  "MessageId": "644478107851948648",
+  "Timestamp": "2026-12-11T06:23:11.044Z",
+  "ReceivedTime": "2026-12-11T06:23:12.622Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "林郁翔 Alan",
+  "MessageType": "text",
+  "MessageText": "@Julia Lee 佩玲 稍後五點我和 @Sammi 討論，可以看看要不要直接一起 concall",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "644478107851948648",
+      "quoteToken": "TV5GXb0I7gPRv3zIE2AvJSLze3be0Oiwq-8AYsZdhkFqmJK5EyAbS1mHBnBDDx4qdBR8H6o1nyrkaAcH9xcs7chXIj04osyNBjJieA9mgX3I_LiAPCGRvJw_rSKhsqONq-bKe4x1EiuJyAuniDvg3Q",
+      "markAsReadToken": "1M-F1SR9VAkSH-nQtYv4xTF1Yuo7s4z2pt1O19xp7DiOyPUBhmbO0GIW-yLC7Al9JkAMM8KLojRUF10RM-kQvYxjho0ZsEd3ZJ11C9fXYs1MxNerW22GYIlrRkbtHjSXHPZGAfnYv5dIUwWohkBChbXnsS6C5GjsfU2VfqoBB3dUczQxzTPdVfMoexygv7t9CvcizkOKEAk69JxyZCMFlg",
+      "text": "@Julia Lee 佩玲 稍後五點我和 @Sammi 討論，可以看看要不要直接一起 concall",
+      "mention": {
+        "mentionees": [
+          {
+            "index": 0,
+            "length": 13,
+            "userId": "U50057cf4d487cf366b7c7016f04c8e4d",
+            "type": "user",
+            "isSelf": false
+          },
+          {
+            "index": 21,
+            "length": 6,
+            "userId": "Uc06cf9539bc5892c3ef1bd999b7373a7",
+            "type": "user",
+            "isSelf": false
+          }
+        ]
+      }
+    },
+    "webhookEventId": "01M9HWA6NXVPKD6R12Y0Q0JA85",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796970191044,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "628ff05125144e31bdadf5e33dd5543d",
+    "mode": "active"
+  }
+}
