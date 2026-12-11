@@ -1,0 +1,37 @@
+{
+  "EventId": "01M9HQ90FHZ4E2F1CY94FPWDRS",
+  "MessageId": "644469246629249643",
+  "Timestamp": "2026-12-11T04:55:09.188Z",
+  "ReceivedTime": "2026-12-11T04:55:10.425Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "Ubbaa1336273d3a58e330e446818dad40",
+  "DisplayName": "黃遵哲(小璋)",
+  "MessageType": "text",
+  "MessageText": "今天點審核的人員都遇到相同問題",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "644469246629249643",
+      "quoteToken": "xfvXo3kTNE02tr1sD3Wt_402fDBqteWdG_UdY2yLIkIT-Wfp5EO4HgXrdxRcnc5deTNkEC7WpuREH_OIzpJYIuhK6CX6Jvj-1QWRrwXMWlRaWaU5Ay0YetsxR_-Qp3tMhWMFUj7dogsb0l3ej7XiLQ",
+      "markAsReadToken": "smvIT5CWr7D3CGVVHil2-3_8fNyubY3FNJfHnpj0e0utGxQL6l0wsLy7w02dGexmJAA27etxKBTeFndS5QmMtDl9UcKLCzaAIGh4do87nFiND07TjCcYwm_zWJTWxIIaUHAVQ7QE4r4LdJM3LnCM9TzQ4EmHzLRGjq7DzPC_N8gnV3NgvpQsOKujCbktXdlaqftKupoSEvtxoR2YDBFWSw",
+      "text": "今天點審核的人員都遇到相同問題"
+    },
+    "webhookEventId": "01M9HQ90FHZ4E2F1CY94FPWDRS",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796964909188,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "Ubbaa1336273d3a58e330e446818dad40"
+    },
+    "replyToken": "e1ef1fa030e343a8b8f7f0b917976e98",
+    "mode": "active"
+  }
+}
