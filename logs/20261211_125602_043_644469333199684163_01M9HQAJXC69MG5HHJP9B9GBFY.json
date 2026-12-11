@@ -1,0 +1,37 @@
+{
+  "EventId": "01M9HQAJXC69MG5HHJP9B9GBFY",
+  "MessageId": "644469333199684163",
+  "Timestamp": "2026-12-11T04:56:00.756Z",
+  "ReceivedTime": "2026-12-11T04:56:02.043Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "林郁翔 Alan",
+  "MessageType": "text",
+  "MessageText": "請問方便通話嗎",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "644469333199684163",
+      "quoteToken": "uWgEeZemWyIHKEYITm4PBUqAM4RXNeTsriOqYwp7Uk-2bVmrkAu3qycLTAy2cEPW1kaYWYTNt101Rifvr5bSJB2kKQsEg_KSsLscdCBYGp6-YE3VB_PgGLZVq-6PGvqZ56o-igvpgb20bCWdZ7mIhw",
+      "markAsReadToken": "UWfmIQYD-9XdibC1hr2xkg5hxrNVy0jrzV1BvEkA2EwTFzLEwtjIXZv5i-oAtxa28h0cN_KwWynth0dNNcp1whi9U69YI3Fs4MLQJsM6T4c7TBuKOAU-iQ1emsYjXwgHWD9-rd4GYWjL60tAwG7Xl31kGr6c-cm2ww9tcC8mFoxM13MHunGYTO7mCftlnqloISbtcRCRARjmE8CHm6B-5w",
+      "text": "請問方便通話嗎"
+    },
+    "webhookEventId": "01M9HQAJXC69MG5HHJP9B9GBFY",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1796964960756,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "b12e46456d8a4b99826d9a71c9d5c993",
+    "mode": "active"
+  }
+}
