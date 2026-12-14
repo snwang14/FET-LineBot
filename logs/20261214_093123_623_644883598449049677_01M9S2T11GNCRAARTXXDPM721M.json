@@ -1,0 +1,37 @@
+{
+  "EventId": "01M9S2T11GNCRAARTXXDPM721M",
+  "MessageId": "644883598449049677",
+  "Timestamp": "2026-12-14T01:31:22.246Z",
+  "ReceivedTime": "2026-12-14T01:31:23.623Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U2389a03efb3d070d6c24ac565496ee6d",
+  "DisplayName": "Kai小愷",
+  "MessageType": "text",
+  "MessageText": "自主審核的按鈕有時候會消失",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "644883598449049677",
+      "quoteToken": "68927eahWX2WmcvTwtEUNxZn31O3JfZSTEW7oSwAA-Z_CRF2YeSfCrJH-vGRSD747ctkJqQ9ry9xzVx3x1EoAlMve3a8N2yIERDKSRxvlxyeAgCQJmYBYwpO-9N9_0ObnAQ1aa7RqY6HkLI0-PspaA",
+      "markAsReadToken": "qf1UPX4QsNDAN0NgbOLBas47k1J8hKzHp9qy_pVrqJJy-xcy_LEARpUF519AWfsm3GvAUxVVWgRZDHUGOiJdkTAiHHBHKUZ7hAP9OHWz6O0pwN3GlW1VKiCr4dRQOJVEOlt2TbY-CgM9XlN15E3I8wqIYuT7YoiUsNbrNGSkxaVFAQDG-6o1FGFubzjZbvX4KbZgfcyKukSDUbg0CTqZag",
+      "text": "自主審核的按鈕有時候會消失"
+    },
+    "webhookEventId": "01M9S2T11GNCRAARTXXDPM721M",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1797211882246,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U2389a03efb3d070d6c24ac565496ee6d"
+    },
+    "replyToken": "ed341867d1ca4b24b191e61cd1d072f0",
+    "mode": "active"
+  }
+}
