@@ -1,0 +1,49 @@
+{
+  "EventId": "01M9S5PRHWERW2CNMX83HHY8ZV",
+  "MessageId": "644888696625037895",
+  "Timestamp": "2026-12-14T02:22:00.836Z",
+  "ReceivedTime": "2026-12-14T02:22:03.849Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "Uc06cf9539bc5892c3ef1bd999b7373a7",
+  "DisplayName": "Sammi",
+  "MessageType": "text",
+  "MessageText": "@林郁翔 Alan 再協助確認，謝謝！",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "644888696625037895",
+      "quotedMessageId": "644883598449049677",
+      "quoteToken": "dPe20LYPWndUpHuqkY7SLcSvbQthXT3o5LH1XRwYVtZyMUX1F3OT8kZVXNtFAk9rVex6CB7Y7Pow9g9prL9gLD2xE5jcyxgnUIhqQIJPgzyy_HdchDJP6XOczJsWI6SZYgiVwRnqSAmpwVEmmhjnuw",
+      "markAsReadToken": "SCZKek6yB_m1lwwjHww-7CVxq9_Vy962bFtsIBYZFliQJwVySoCcSZvXo6eAcxDVHoHbDOxIlPRBZfyLftZkls1fygNpSekUXT2eKfKfifFWqGUQLqvHQ4XqtamBUfMKT2XTKsi_QcMYj18KeKbYQyVMOed2rn2AGet6swYt3UZZAOgX3PvIH1LgWV-FOh6auh4UcnvUaA41YsQeWrYNjA",
+      "text": "@林郁翔 Alan 再協助確認，謝謝！",
+      "mention": {
+        "mentionees": [
+          {
+            "index": 0,
+            "length": 9,
+            "userId": "U4d9f54836b8d13fec6ac621b41794b6e",
+            "type": "user",
+            "isSelf": false
+          }
+        ]
+      }
+    },
+    "webhookEventId": "01M9S5PRHWERW2CNMX83HHY8ZV",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1797214920836,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "Uc06cf9539bc5892c3ef1bd999b7373a7"
+    },
+    "replyToken": "03b06dd507bd415aa6f91f5521868e7d",
+    "mode": "active"
+  }
+}
