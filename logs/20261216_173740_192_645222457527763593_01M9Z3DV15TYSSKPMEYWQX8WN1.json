@@ -1,0 +1,55 @@
+{
+  "EventId": "01M9Z3DV15TYSSKPMEYWQX8WN1",
+  "MessageId": "645222457527763593",
+  "Timestamp": "2026-12-16T09:37:37.837Z",
+  "ReceivedTime": "2026-12-16T09:37:40.192Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "U50057cf4d487cf366b7c7016f04c8e4d",
+  "DisplayName": "Julia Lee 佩玲",
+  "MessageType": "text",
+  "MessageText": "@Sammi @Nick Chiang 我想請問 平台360天交付的起算日 是從決標日還是換裝執行日8/1開始？",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "645222457527763593",
+      "quoteToken": "Nc6cPHGrHtyyl52J_GGh9tpoHt1RfhQlCFPAoBU9mfR45kQsYrmEkCW21zic4T5UkhXZLlLKu8fcxpd9lJzkvrd845kj65ogafwa3APlq3iMZrdGZ_i_k2Ey3zmFFrU_2ZLW-OZJKmRkdyTtiCo0Sw",
+      "markAsReadToken": "cu1LhhF16nEWRziKpMecJJfNw871BJQU1l2kRSP88VV2f7pgsULVeFxxfZusA6SkWogLhFbCA42UBm-A4-FlqcUL-RvkySap7c7pJLloLKO8DyxxI08TS5O7nGmjLAD_fZvVvUWWXNfQju0gukO2cDQFHZsBx4PeH_55oVxOm1alEnjQpi7mWnUXlGlE-YMS7x1eVQJwSCt2pbY8fP8veA",
+      "text": "@Sammi @Nick Chiang 我想請問 平台360天交付的起算日 是從決標日還是換裝執行日8/1開始？",
+      "mention": {
+        "mentionees": [
+          {
+            "index": 0,
+            "length": 6,
+            "userId": "Uc06cf9539bc5892c3ef1bd999b7373a7",
+            "type": "user",
+            "isSelf": false
+          },
+          {
+            "index": 7,
+            "length": 12,
+            "userId": "Ub29a1d196821aa08fd5bf7fcc90c396d",
+            "type": "user",
+            "isSelf": false
+          }
+        ]
+      }
+    },
+    "webhookEventId": "01M9Z3DV15TYSSKPMEYWQX8WN1",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1797413857837,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "U50057cf4d487cf366b7c7016f04c8e4d"
+    },
+    "replyToken": "4a496b330da24aeea4433d0c448d8565",
+    "mode": "active"
+  }
+}
