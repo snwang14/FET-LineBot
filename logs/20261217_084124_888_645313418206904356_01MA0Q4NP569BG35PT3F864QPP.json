@@ -1,0 +1,40 @@
+{
+  "EventId": "01MA0Q4NP569BG35PT3F864QPP",
+  "MessageId": "645313418206904356",
+  "Timestamp": "2026-12-17T00:41:23.680Z",
+  "ReceivedTime": "2026-12-17T00:41:24.888Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "Ub29a1d196821aa08fd5bf7fcc90c396d",
+  "DisplayName": "Nick Chiang",
+  "MessageType": "file",
+  "MessageText": "",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "file",
+      "id": "645313418206904356",
+      "markAsReadToken": "7XQmYmnmElh95VMeZWgy9pfp3EE8uYuCQpOTMcT0AtPTv256NuRjyF_HVm3O9_gHyMkkMBOgu2hwZQgFM5-Pa5VCOEXTVgFRvxIK-FHc7kQjLifJS2ztGLrk4fJvYV5DRaHpqv0unvyPgmSN4P0Tep24JD5j6gh_AOG1pntJUQ9Vq_253lhF5bFkMNkEpjVL4gU2dISxbGAgbJ-K5vgzJA",
+      "fileName": "臺北市路燈換裝暨維護案（A項-B項）評選簡報v16(Final) (1).pdf",
+      "fileSize": 11768921,
+      "contentProvider": {
+        "type": "line"
+      }
+    },
+    "webhookEventId": "01MA0Q4NP569BG35PT3F864QPP",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1797468083680,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "Ub29a1d196821aa08fd5bf7fcc90c396d"
+    },
+    "replyToken": "9d8ead3eaddb4694b204068dfb9d79e7",
+    "mode": "active"
+  }
+}
