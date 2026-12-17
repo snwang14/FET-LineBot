@@ -1,0 +1,37 @@
+{
+  "EventId": "01MA11DWTMST24P7MRBXFPXKCG",
+  "MessageId": "645331532047188005",
+  "Timestamp": "2026-12-17T03:41:11.389Z",
+  "ReceivedTime": "2026-12-17T03:41:13.588Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "12/16-12/21 休假中 Alan",
+  "MessageType": "text",
+  "MessageText": "這個點位請先幫我記錄下來，目前部分點位因為既有資產紀錄方式的關係，送單會有狀況",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "645331532047188005",
+      "quoteToken": "GakQd6Kub9zrv98Mnhu_OQbUtZsBU7r_HQNGS3Vii3OWYnjItMho5jKPYYTxSKw657kRAnHOaV8oE59nUfZRR1W03qP2oms7grHU-1u7Ih5ZnAmvFPZhZFdgGPFOfjIqPBZfklIuqpiSK0Gnm2jKlQ",
+      "markAsReadToken": "8D8T-RPKWazFuGstmRPe_pMfEU5EFH-Spl16pLeErTpvTUB6bVf7fnXACsttfgy23FBO1J6aFgcH6r5mxaAEEjbXtMcPTzIW7MlL0ToLgRRd7eY77LCaa4c8T1XdkAJP1d9HY5msy2ARrcMTjVTaOc9AA_N6b2viU25YRyZxOHfXLiuICLF6GMaKbAzQsHbBS35bOWOG3omEpdqH5q5Hvg",
+      "text": "這個點位請先幫我記錄下來，目前部分點位因為既有資產紀錄方式的關係，送單會有狀況"
+    },
+    "webhookEventId": "01MA11DWTMST24P7MRBXFPXKCG",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1797478871389,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "1c2ec08b6fae46009206d91e8c27bf82",
+    "mode": "active"
+  }
+}
