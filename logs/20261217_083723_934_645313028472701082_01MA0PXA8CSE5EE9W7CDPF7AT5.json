@@ -1,0 +1,38 @@
+{
+  "EventId": "01MA0PXA8CSE5EE9W7CDPF7AT5",
+  "MessageId": "645313028472701082",
+  "Timestamp": "2026-12-17T00:37:22.321Z",
+  "ReceivedTime": "2026-12-17T00:37:23.934Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "Ub29a1d196821aa08fd5bf7fcc90c396d",
+  "DisplayName": "Nick Chiang",
+  "MessageType": "text",
+  "MessageText": "罰則：A-1 契約 第13條（一）其他第3點",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "645313028472701082",
+      "quotedMessageId": "645313009765581041",
+      "quoteToken": "aaD_dxMIUiEeBLpWo8IfipiogxP1zc6pVsKWU8EGfkSYrKEDIKW6k9OG3Yh84vjGIrMspDWqaVu_pGXAOKEVTYCy8VRwP9iJi5o6cTycSXT4xOXcA4NM042DwG0ELJOmU3ljCiEFKuJRN801_GViCw",
+      "markAsReadToken": "svGDNH4ce-cD9e3KeOWUF-dLsjYXqz_RXfilqjTxeUMntfVEGe1qMkbLeTcmfyVmNSbi7qvwf9D_qhCafsVHvrX08i8uIfuqr2GnmS5TRIF_TPWQ4PTemq4UW-i10mgqJlpRG08w4SrVlw1k9NZjsX6i5QcAOHAqzS3SLbkD1WFmYFAnmu-fakBUuQgsA4WK_irz8Rr5OpA1QT4C3Ms2tQ",
+      "text": "罰則：A-1 契約 第13條（一）其他第3點"
+    },
+    "webhookEventId": "01MA0PXA8CSE5EE9W7CDPF7AT5",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1797467842321,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "Ub29a1d196821aa08fd5bf7fcc90c396d"
+    },
+    "replyToken": "db60d8c2d6a642d1b1f7ab4032f6cea9",
+    "mode": "active"
+  }
+}
