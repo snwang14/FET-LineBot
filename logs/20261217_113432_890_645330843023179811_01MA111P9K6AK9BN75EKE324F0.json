@@ -1,0 +1,40 @@
+{
+  "EventId": "01MA111P9K6AK9BN75EKE324F0",
+  "MessageId": "645330843023179811",
+  "Timestamp": "2026-12-17T03:34:31.539Z",
+  "ReceivedTime": "2026-12-17T03:34:32.890Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U2d0c972fe80e1c475e0664d66ccea46c",
+  "DisplayName": "Chiuan",
+  "MessageType": "video",
+  "MessageText": "",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "video",
+      "id": "645330843023179811",
+      "quoteToken": "L6HmtokUsxx4nuVpVWKN-eeDJSxV827yHX-JyoR6DDpEtjyHC6AaR2zOnrvuTcvnGQekKytJuPXsrVOP48YgWx6yC3T-cHY3EwXxBY2vPyqupgCSPc5GsBLn0PiXgIxJHkHBcH6zHqZ1St1jcK1sEw",
+      "markAsReadToken": "_7GBplOgJf_VQJ6-Y5vrkHws696foDmRJt9aitzmUjyeNCWjPIbDDR7gHK_WR8wI7DMVkLCPyzJT1H3SQ9wztl4Vt8HKaY_ay5DthgQY0acXm8sN7H-YnWk_dH2FQ7pIKT1_VjIP5Abh5301raCbivcOu8V6DOIQDyj38ZXPWwDooVQHF44D-Or4eD_zoJy3AYTslsia4cTZsW5mw4K2AA",
+      "duration": 41620,
+      "contentProvider": {
+        "type": "line"
+      }
+    },
+    "webhookEventId": "01MA111P9K6AK9BN75EKE324F0",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1797478471539,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U2d0c972fe80e1c475e0664d66ccea46c"
+    },
+    "replyToken": "01edb354e5054e9ea9f4fd847e83fed2",
+    "mode": "active"
+  }
+}
