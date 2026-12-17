@@ -1,0 +1,48 @@
+{
+  "EventId": "01MA1PZ4366AXWDWFAP2X05YHF",
+  "MessageId": "645369423289122839",
+  "Timestamp": "2026-12-17T09:57:36.425Z",
+  "ReceivedTime": "2026-12-17T09:57:37.911Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "12/16-12/21 休假中 Alan",
+  "MessageType": "text",
+  "MessageText": "@菡菡 匯出清單請先直接點擊匯出就好，目前匯出任務尚未正式更版",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "645369423289122839",
+      "quoteToken": "IiS3HXsgU8SBpUfFxhV_jbw4_Xwvts_mia4343S7FtCDIZz3wGeJZNZE9mtLBjObkdt0PECuF8VesyaC3H0X0FDNhGMUgX2iws8JcIW6IgNOUDlMHEmd0Be4iEJZVYJQUbBlGii19-zpqFOg4TuNLw",
+      "markAsReadToken": "JSH7LeY7uZKz5ls_6-jbfw26t5SguzFnrLGsNBRkggycfd8ZMGi8H5oHCPVadC3mVknow1SQ80YSkUmgOwaqC0L_9WKJyvJlBpWKwQH88z6AdJQAxaWGRHJsX0hccjD3GhKbA49ILM-rj3rKMFCDbHScOH-YVrKBB3qo0kjNgBupYcENVY61iPpTfS6hqg23XiL7NSd6Te9LKAVO_0iCRA",
+      "text": "@菡菡 匯出清單請先直接點擊匯出就好，目前匯出任務尚未正式更版",
+      "mention": {
+        "mentionees": [
+          {
+            "index": 0,
+            "length": 3,
+            "userId": "Uc2bc3788caa34c4cbcc40bf456dc7ea7",
+            "type": "user",
+            "isSelf": false
+          }
+        ]
+      }
+    },
+    "webhookEventId": "01MA1PZ4366AXWDWFAP2X05YHF",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1797501456425,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "05caa3f30a454a2e8e8ceec76cca2ee0",
+    "mode": "active"
+  }
+}
