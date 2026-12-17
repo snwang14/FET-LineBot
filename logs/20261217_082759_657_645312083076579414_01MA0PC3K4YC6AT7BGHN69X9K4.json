@@ -1,0 +1,38 @@
+{
+  "EventId": "01MA0PC3K4YC6AT7BGHN69X9K4",
+  "MessageId": "645312083076579414",
+  "Timestamp": "2026-12-17T00:27:58.818Z",
+  "ReceivedTime": "2026-12-17T00:27:59.657Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "Ub29a1d196821aa08fd5bf7fcc90c396d",
+  "DisplayName": "Nick Chiang",
+  "MessageType": "text",
+  "MessageText": "期限D+360=>從決標日起算=>從「決標日之次日起（360日曆天）內完成」\n到期日=>116/06/13\n決標日 115/6/18 → 第 360 日曆天是 116/06/13",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "645312083076579414",
+      "quotedMessageId": "645222457527763593",
+      "quoteToken": "seLGRLvVQahD46PXoD0Re3fPPVjwq9e7NSOWuC7PPH2f0RPKy_uKfLCU3fl4zc07YQwpafDmc35gYWkgQn_xn-fwbMizKJyL4bX1y5CF_hdywzGrUm8IUD53WgYZQV0h5MXa7wstjcdCdINgTdWr0g",
+      "markAsReadToken": "gf_JR4yNL1iyVv5cxNBCyag4VotkJy3LU6S7qkgu8G_ClWz-G3h_u5cyecyjxI3PDjexhvipz7c36rR7v2AgT4OZkhNekNXWtDFQZIDrV76JvCFdHLOFU9tNwQbcK99zdmVBuLfSW7uXL8B2OLQ9L_yFOb7FLzzgcGoGl8z6pBXvyMIZ-aEFV11Q8tA18mOMuWRPMOPwgDRHi7ZrKcb69A",
+      "text": "期限D+360=>從決標日起算=>從「決標日之次日起（360日曆天）內完成」\n到期日=>116/06/13\n決標日 115/6/18 → 第 360 日曆天是 116/06/13"
+    },
+    "webhookEventId": "01MA0PC3K4YC6AT7BGHN69X9K4",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1797467278818,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "Ub29a1d196821aa08fd5bf7fcc90c396d"
+    },
+    "replyToken": "c561aabb8f434e9b8aa03cc36f336b86",
+    "mode": "active"
+  }
+}
