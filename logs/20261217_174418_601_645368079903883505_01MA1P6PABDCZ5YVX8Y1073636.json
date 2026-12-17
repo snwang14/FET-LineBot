@@ -1,0 +1,38 @@
+{
+  "EventId": "01MA1P6PABDCZ5YVX8Y1073636",
+  "MessageId": "645368079903883505",
+  "Timestamp": "2026-12-17T09:44:15.631Z",
+  "ReceivedTime": "2026-12-17T09:44:18.601Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "Ud91ad07f8e981417cb5a4a17c0bb79a9",
+  "DisplayName": "Michelle Pan",
+  "MessageType": "text",
+  "MessageText": "我們確認一下",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "645368079903883505",
+      "quotedMessageId": "645367147375100491",
+      "quoteToken": "JAVdQcxl8hitxypzuhL2n34PVX8ahUI66qT-fVyUFBh8N_W_u3VIHRr1Ma5kZOwrZ48W-ob164Qhxl706kKAouwyopGblC3Q0FDqqarYaHV4SvZuWErCUo2Fi-PYWjGFMn__gU5yw15ivJ9RLL_yvg",
+      "markAsReadToken": "p1GJyJ7RksGxS6KLhi1sQATJDL9JGQuNkHZrOxKs3Cl07UxV2jtP7vsCdQyZ15SO7Ujtejfk63C5bwVMr13ay4bBzhKPh5qBxH9ZLr2TolwfX087FAoKxtxIy50tV9JJyBy8jko_ILM-smaDlsYoofmhFikx_gBp1jpDutN9e3fFkRKVF5eftg3bsgS_hcwv14QzV5_rfF729wlP27d7-Q",
+      "text": "我們確認一下"
+    },
+    "webhookEventId": "01MA1P6PABDCZ5YVX8Y1073636",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1797500655631,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "Ud91ad07f8e981417cb5a4a17c0bb79a9"
+    },
+    "replyToken": "0821e59b3a9e42d4a69cf25039e4710d",
+    "mode": "active"
+  }
+}
