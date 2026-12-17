@@ -1,0 +1,43 @@
+{
+  "EventId": "01MA0TGSH1WEABJCPTXRAVQRRW",
+  "MessageId": "645319377457775069",
+  "Timestamp": "2026-12-17T01:40:26.616Z",
+  "ReceivedTime": "2026-12-17T01:40:28.424Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "U50057cf4d487cf366b7c7016f04c8e4d",
+  "DisplayName": "Julia Lee 佩玲",
+  "MessageType": "sticker",
+  "MessageText": "",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "sticker",
+      "id": "645319377457775069",
+      "quoteToken": "l0fs10_t99SHHn6ZkBs6WM4t2Dvpn8Cy9WOkkynkYTQugHrID0rT5xpwtq__j7qrVhgveNhFxyjqfT9s5uW9HUQfyHt90fhXjV2_iXMLTqV5VEwphe-tkL2Nc-2UV2na7kPhK6U2sjMwjWGzI4sRLQ",
+      "markAsReadToken": "vHhigjSsXwLEs48KkUww1GOfRWtEnnB3cMDQYJsablbWMq_MnxBdxVsbodppyp7puOpM1LeOIj_EYlubdCcOx-GLwaRdU0tTzWUoW7FINhogIuazbbHaO1X9BApu-R96qlc89xGNaBo2aE9GLFP2tixaqCfaUu1SFB5KkqrAnxFjri_a1oX0_AqhjkHXC4UXCsvlsPVBac_1sjGmfgi0fg",
+      "stickerId": "932897652",
+      "packageId": "38235",
+      "stickerResourceType": "ANIMATION",
+      "keywords": [
+        "teary-eyed",
+        "Thanks"
+      ]
+    },
+    "webhookEventId": "01MA0TGSH1WEABJCPTXRAVQRRW",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1797471626616,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "U50057cf4d487cf366b7c7016f04c8e4d"
+    },
+    "replyToken": "c9a44be6674048988d7e5f7654241d6c",
+    "mode": "active"
+  }
+}
