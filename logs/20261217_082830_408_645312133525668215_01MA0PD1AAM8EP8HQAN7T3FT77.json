@@ -1,0 +1,38 @@
+{
+  "EventId": "01MA0PD1AAM8EP8HQAN7T3FT77",
+  "MessageId": "645312133525668215",
+  "Timestamp": "2026-12-17T00:28:28.896Z",
+  "ReceivedTime": "2026-12-17T00:28:30.408Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "Ub29a1d196821aa08fd5bf7fcc90c396d",
+  "DisplayName": "Nick Chiang",
+  "MessageType": "text",
+  "MessageText": "期限：04-01 需求書（1150422）拾參、路燈管理平台維護及更新需求 → 四、工作說明 →（一）工作時程第 1 點，以及（四）交付項目表「平台更新建置」列",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "645312133525668215",
+      "quotedMessageId": "645311932350070921",
+      "quoteToken": "GEbuuPNqjoYixn17TzDa3eH6cGWNiWcVJFvyn0DFk9lPjh2N3NY5TfI9jiOz4pZcc6hBQK8EbKr_gE8axBX1vID-nDFsPAVzVracSODUfIjchOs0BbFtr1WU0DFOqJy5D9Rus3wdEz42TE5FxyOvVQ",
+      "markAsReadToken": "-GMYpYsyd9yZGC-Jdy5PETOMpS8uwNhb0RTKD5dRUIQ7OeHb7FFydVXfh9V3Xy755Gv4sLkdm5JphZBrydYkKr2gc5hX813xhH0SauCE80ei1P1Nbw0any_Tdbo0tWz4RTejTPK64WgyBpQxFltjwtangm8H2RGb3x_6gcJoZWIaXfS10pxNWlXCEYF4Xy0PJZOuOE5ShzhD-dltguubLw",
+      "text": "期限：04-01 需求書（1150422）拾參、路燈管理平台維護及更新需求 → 四、工作說明 →（一）工作時程第 1 點，以及（四）交付項目表「平台更新建置」列"
+    },
+    "webhookEventId": "01MA0PD1AAM8EP8HQAN7T3FT77",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1797467308896,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "Ub29a1d196821aa08fd5bf7fcc90c396d"
+    },
+    "replyToken": "94ed444f96344b5cb30fa35338b27294",
+    "mode": "active"
+  }
+}
