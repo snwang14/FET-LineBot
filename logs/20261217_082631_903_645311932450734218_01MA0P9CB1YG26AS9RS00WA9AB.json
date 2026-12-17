@@ -1,0 +1,37 @@
+{
+  "EventId": "01MA0P9CB1YG26AS9RS00WA9AB",
+  "MessageId": "645311932450734218",
+  "Timestamp": "2026-12-17T00:26:29.093Z",
+  "ReceivedTime": "2026-12-17T00:26:31.903Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "Ub29a1d196821aa08fd5bf7fcc90c396d",
+  "DisplayName": "Nick Chiang",
+  "MessageType": "text",
+  "MessageText": " → 四、工作說明 →（一）工作時程第 1 點，以及（四）交付項目表「平台更新建置」列\n罰則：38. A-1 勞務採購契約（1150422）第 14 條逾期違約金（一）「其他」第 3 點",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "645311932450734218",
+      "quoteToken": "vJUD3wFq_cOH83Mj5b5EAF6VTam5DIT4w4xaJwM7A7QV-_u4Qp8OCHf5f9b-GtzuErGp4Qr8Q9lVBZa2upPKO7gkHFUf4Wo6eLCrwhKG16H-a7MF86jFNHOGEwM-m_Ae7anwQhB61opi-mgMocg8ag",
+      "markAsReadToken": "Ce051qHJYUsT0eofThx40Awkh66H7MhP92N81_fAfv3nr2wesdEbc8HKyTbmqs52Yr7A9vRqeQrTIlvCIu9NDwnZW9uMZrnKo3tGN0QEX__eY9h8RPm2trQJR9O_s9ycwnU8HOTUqAvxZ7Anq3kwRDORMhLdbz-mKmiElP81svRSEfpRZSk97A3qOn6-kZdeMOtIbyV2cF1v0VpNYVKbsg",
+      "text": " → 四、工作說明 →（一）工作時程第 1 點，以及（四）交付項目表「平台更新建置」列\n罰則：38. A-1 勞務採購契約（1150422）第 14 條逾期違約金（一）「其他」第 3 點"
+    },
+    "webhookEventId": "01MA0P9CB1YG26AS9RS00WA9AB",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1797467189093,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "Ub29a1d196821aa08fd5bf7fcc90c396d"
+    },
+    "replyToken": "47da662796d84e8588e9144f7a0e9b9c",
+    "mode": "active"
+  }
+}
