@@ -1,0 +1,56 @@
+{
+  "EventId": "01MA0PZN4RQZPYX96P7VETW8AX",
+  "MessageId": "645313157271388587",
+  "Timestamp": "2026-12-17T00:38:39.096Z",
+  "ReceivedTime": "2026-12-17T00:38:40.476Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "Ub29a1d196821aa08fd5bf7fcc90c396d",
+  "DisplayName": "Nick Chiang",
+  "MessageType": "text",
+  "MessageText": "@Julia Lee 佩玲\nHI  相關契約規範&資料如上\n希望有回答道你的問題\n(respect (dot))",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "645313157271388587",
+      "quoteToken": "MziNAlYWkMHbvwS8Y2jGF5VHDijppfI-TxF2BiSiMypLg8OlDTO1J9maZgIbMi3z4TMAp5ClCtor63OForMUedmZcyZXqrCTPEWE5DmkBFzYOb5xCOwFM0um1KSo5m6kFxBRC5p6SLP_uK3MrfCE4A",
+      "markAsReadToken": "HqHk4W2EWAiz-lL3Rn55I5IzRDh7WsuyRE4GzxZq4OpqjFeFMjbka2byyvAI68QitdDuLNoE5ckZmYWMMMu_8gp-lZposlYJBtvlNB7UojO4bemhlwemA_2lRsEUyr8VKI0ePDCtTpOxzPF7KGJaWQYZ8fX80zI_s46GZV15lO1g7vzkohzWk4KzqeICWYNq1xzatIANQMV-BeXkSduxDw",
+      "text": "@Julia Lee 佩玲\nHI  相關契約規範&資料如上\n希望有回答道你的問題\n(respect (dot))",
+      "mention": {
+        "mentionees": [
+          {
+            "index": 0,
+            "length": 13,
+            "userId": "U50057cf4d487cf366b7c7016f04c8e4d",
+            "type": "user",
+            "isSelf": false
+          }
+        ]
+      },
+      "emojis": [
+        {
+          "index": 41,
+          "length": 15,
+          "productId": "6a4c7ff8a9ee5b3be23627c6",
+          "emojiId": "013"
+        }
+      ]
+    },
+    "webhookEventId": "01MA0PZN4RQZPYX96P7VETW8AX",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1797467919096,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "Ub29a1d196821aa08fd5bf7fcc90c396d"
+    },
+    "replyToken": "a39e499843ba482a8f816e864071874a",
+    "mode": "active"
+  }
+}
