@@ -1,0 +1,38 @@
+{
+  "EventId": "01MA0Q3YKWNQPBZMM2BZD4VQCR",
+  "MessageId": "645313393293263427",
+  "Timestamp": "2026-12-17T00:40:59.776Z",
+  "ReceivedTime": "2026-12-17T00:41:01.466Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "Ub29a1d196821aa08fd5bf7fcc90c396d",
+  "DisplayName": "Nick Chiang",
+  "MessageType": "text",
+  "MessageText": "評選服務建議簡報",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "645313393293263427",
+      "quotedMessageId": "645313339203518839",
+      "quoteToken": "uyl3W87BWvocb-Mf_IsW99s5c1tEkAv3smdDcrugCIR7yQBcu1KdGTZA9Yq4VoFitWpPGVD1wHCrJQp-ZxVXJ7eUB8tWpqCd0qczvz_8OBXPHt5m_WIMwZKG4jHDWs6L-C4NckQlb37cMMUfZrux7A",
+      "markAsReadToken": "mlLuiyOtvPWytTffDXvLYxpTrh17DJlFJBoAGNf3XmGSjSXZ6RuRw44PdPoALGuDY5ZN0kqqQsSzb4JU6rO3tun7pHUcYzIlnIzA_-xDEsvJMpNdu7VNPfcW9Xm61EhpUOt2VDXI1uBrPlrBy9id9FSQud5NErAMzLy4loFXXd3InyjB2J6iwdL3D2fN5DVySa7tTf8oT_gPKBAl_5N2xg",
+      "text": "評選服務建議簡報"
+    },
+    "webhookEventId": "01MA0Q3YKWNQPBZMM2BZD4VQCR",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1797468059776,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "Ub29a1d196821aa08fd5bf7fcc90c396d"
+    },
+    "replyToken": "d953f7d371664d60bfa011b1f77e057f",
+    "mode": "active"
+  }
+}
