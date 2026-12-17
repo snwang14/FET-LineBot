@@ -1,0 +1,37 @@
+{
+  "EventId": "01MA1QVJKDDKRN2FYHEYVXRA4P",
+  "MessageId": "645370987327782948",
+  "Timestamp": "2026-12-17T10:13:08.490Z",
+  "ReceivedTime": "2026-12-17T10:13:10.101Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "12/16-12/21 休假中 Alan",
+  "MessageType": "text",
+  "MessageText": "確認一下喔",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "645370987327782948",
+      "quoteToken": "MQhR2I-lfSH4eqsp7-EWodi5j79wqN4JACfBtvplGDARKYw1_LdtpDYNVwaiUDgA9PxgNgGYrzREh_bdV9tSjcOBXV-wcp3QXM7FBZAePAPj-RLEIAWgpJ5aHGop_jaK6x4-D1Vrb7SxlG23kXTlbw",
+      "markAsReadToken": "Bn5Qr7Hnj67sTgeqHvfYcm80RKkMQd-gd14EDYuDVbFaEQaMcsvOBjtsxVeE11qURL_kZ0ezVkAtbHFpGFAzIMrGAdPM9GLvxfNpUm3UK8q6IT8zgn4AvBRFp-J0mu4G8gT99U9DanWKGhhsD5oQ9HYUmVQDpViUF2q6m-uaD9Naev6T7qTeCjS8_5WQ64J_LgLo6D9Ugj7DPX3lJHq9pw",
+      "text": "確認一下喔"
+    },
+    "webhookEventId": "01MA1QVJKDDKRN2FYHEYVXRA4P",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1797502388490,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "d2a68cc429a04303b3558b57646ecb49",
+    "mode": "active"
+  }
+}
