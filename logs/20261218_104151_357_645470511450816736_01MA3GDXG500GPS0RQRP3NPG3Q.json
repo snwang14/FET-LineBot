@@ -1,0 +1,38 @@
+{
+  "EventId": "01MA3GDXG500GPS0RQRP3NPG3Q",
+  "MessageId": "645470511450816736",
+  "Timestamp": "2026-12-18T02:41:49.581Z",
+  "ReceivedTime": "2026-12-18T02:41:51.357Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "U50057cf4d487cf366b7c7016f04c8e4d",
+  "DisplayName": "Julia Lee 佩玲",
+  "MessageType": "text",
+  "MessageText": "有喔  有請他們緊急處理中",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "645470511450816736",
+      "quotedMessageId": "645470383306703327",
+      "quoteToken": "TqmdpsJTpQy2w6ZTRwoiw0aBkYxpU651kxxRhR9qDDUfJcN5zCN6htMLRT7WmnITmBVxHNt3MMzHfRR0-YEEEKPpaSGXtvjWdmrWCvrrgDvvvR4t65pniqzCVDfzHQy9LUKaRrCV-OOG-FdKf2xzzA",
+      "markAsReadToken": "x92v5ZfsbrXvtYFAjSxVyCpDQ8Ayq4BPBnkuHEMyc33fQCrPLFBNg3N864fQtX972qqTeZ8cqePH4z-D-6LFxezbjbRa5c9J_fyFdePq7TZCOBdwQ98ML9lYJHI2jcus1hrypTsIQsnLfoYT9KLE-eWM5872DVd-XwFv6yXVKSTkD0-LRt0jnOhYyiQKDK490kuocRWJQ4UW9SERMB5yow",
+      "text": "有喔  有請他們緊急處理中"
+    },
+    "webhookEventId": "01MA3GDXG500GPS0RQRP3NPG3Q",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1797561709581,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "U50057cf4d487cf366b7c7016f04c8e4d"
+    },
+    "replyToken": "fe295a72045740338304f6af39856615",
+    "mode": "active"
+  }
+}
