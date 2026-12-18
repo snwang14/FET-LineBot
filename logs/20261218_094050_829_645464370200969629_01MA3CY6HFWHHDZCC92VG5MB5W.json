@@ -1,0 +1,37 @@
+{
+  "EventId": "01MA3CY6HFWHHDZCC92VG5MB5W",
+  "MessageId": "645464370200969629",
+  "Timestamp": "2026-12-18T01:40:49.025Z",
+  "ReceivedTime": "2026-12-18T01:40:50.829Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U83ad06bbf4212e1e7166ef62c736ed7d",
+  "DisplayName": "Imma",
+  "MessageType": "text",
+  "MessageText": "請問換裝管理系統在更新嗎? 我們無法使用",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "645464370200969629",
+      "quoteToken": "QCLSEnY5pjZOmDlznVUFeAjs9RThk7uoSWT_aaemcbYNC_QN9afitkSpHVM8-_3DJrwa3B_RmCpSBY8RdZce_ZKnK6t6t4m0fwUws9qV5lblOB6lOi_b5LF9xg79yO-K0camEgGH3OlmoNm9RFFt2A",
+      "markAsReadToken": "L2v2Vb9xKaaPrGbWBcJozsui4dUODbYeV_EB1IxeUOb22O6a0hcGbzxG7xUZEg3GHt-1ztDMEBKIu_OnxtLQqyTZ3YhcQ90hGFKiRll3nLBv_HSCllaTzjUL_vnZx4ESjVJiY4tEyXp2dH8YPXW2nHZZgcvX9vL7frBC0x2IwpXzNFEJOmALp9oh7Qv7PSvMQFoKHpqe6-GPw6WcvBZqUw",
+      "text": "請問換裝管理系統在更新嗎? 我們無法使用"
+    },
+    "webhookEventId": "01MA3CY6HFWHHDZCC92VG5MB5W",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1797558049025,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U83ad06bbf4212e1e7166ef62c736ed7d"
+    },
+    "replyToken": "15c8707330204cc696aed7de38c63f14",
+    "mode": "active"
+  }
+}
