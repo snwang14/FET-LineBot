@@ -1,0 +1,37 @@
+{
+  "EventId": "01MA3CZBK9VT875K270PK577K3",
+  "MessageId": "645464433434296737",
+  "Timestamp": "2026-12-18T01:41:26.764Z",
+  "ReceivedTime": "2026-12-18T01:41:28.855Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "Ud91ad07f8e981417cb5a4a17c0bb79a9",
+  "DisplayName": "Michelle Pan",
+  "MessageType": "text",
+  "MessageText": "不好意思稍等一下，我們緊急處理中",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "645464433434296737",
+      "quoteToken": "v0hAwCnJFJSxN518hreEvybU_wgLf62DzgEf92U2EsgkQ9Thtt_FYu3AhtNf-OFcy_sKEAmCKCpcjHtSgSLhhIW7thbFUdQMPbgfzj6NWYnPa_5k4y12nPcAjlCO7ClXicvb36RvFRfHecDwxZdhgw",
+      "markAsReadToken": "SAKr9LEuKJ2wUNJDvNVTTelF2Q-Pi_00VHLZ5DVqM2Gxtnv96D8reL59oBn9YWJrlSAO3wF-8M2Vw3GqyluEGhxuUsztOFNPygt7_qZEPlTYw3EYqof8jXP87hVgs6sTweMcaZOUG1kWfs8qDfsGqCicmN2vAQtEoiFIWOr8l6uHA0ybBKHmjvmqwaAoq6l-4r-_qwlGzxJy4WBax-gJEw",
+      "text": "不好意思稍等一下，我們緊急處理中"
+    },
+    "webhookEventId": "01MA3CZBK9VT875K270PK577K3",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1797558086764,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "Ud91ad07f8e981417cb5a4a17c0bb79a9"
+    },
+    "replyToken": "00aaa9bddcd749388b9d1e5dd503553f",
+    "mode": "active"
+  }
+}
