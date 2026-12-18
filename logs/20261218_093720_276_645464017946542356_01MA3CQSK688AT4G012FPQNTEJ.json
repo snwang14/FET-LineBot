@@ -1,0 +1,37 @@
+{
+  "EventId": "01MA3CQSK688AT4G012FPQNTEJ",
+  "MessageId": "645464017946542356",
+  "Timestamp": "2026-12-18T01:37:19.236Z",
+  "ReceivedTime": "2026-12-18T01:37:20.276Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U2389a03efb3d070d6c24ac565496ee6d",
+  "DisplayName": "Kai小愷",
+  "MessageType": "text",
+  "MessageText": "手機電腦都壞掉了",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "645464017946542356",
+      "quoteToken": "jATtBUycBooctD8GNdOKnjwKe05t6xS3Q_nfFIXHga2jYxFy1jzqy4rsZrWpWkSpsYLM5XNchgxGWKaFNZNsR6_94Btz0l4bVo0qmZ8FeWPowZkPe2mN0lPEGr6u-sQxlIf3Cg-C5mSj6I0UlH5_vA",
+      "markAsReadToken": "qmqL0b2oEKdXYNkMN8ORkUVASxgbiW-3Wgzt_IPTEQqXiullZzB12d6s6SJVgGhYWYsu-BtqJbzwi67iiU80Tfl8ZktQU9Lsm2ldRrNATN8KZ1JhYIG29apeDTz5n4KF9nABx8gow6wqpfJgp6MKG7tIdOvrwZM-CbT8ZqTSdFacrGMsG_CbFl96bLpBwvXjeVVdt2WRyMXmlbCX1H7FFA",
+      "text": "手機電腦都壞掉了"
+    },
+    "webhookEventId": "01MA3CQSK688AT4G012FPQNTEJ",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1797557839236,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U2389a03efb3d070d6c24ac565496ee6d"
+    },
+    "replyToken": "a2629662d3ab40feaded116adbd428a7",
+    "mode": "active"
+  }
+}
