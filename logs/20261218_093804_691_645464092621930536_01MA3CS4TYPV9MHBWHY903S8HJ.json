@@ -1,0 +1,37 @@
+{
+  "EventId": "01MA3CS4TYPV9MHBWHY903S8HJ",
+  "MessageId": "645464092621930536",
+  "Timestamp": "2026-12-18T01:38:03.658Z",
+  "ReceivedTime": "2026-12-18T01:38:04.691Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U2d0c972fe80e1c475e0664d66ccea46c",
+  "DisplayName": "Chiuan",
+  "MessageType": "text",
+  "MessageText": "無法連結伺服器",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "645464092621930536",
+      "quoteToken": "_JH4f4BtQ1tL-RZlRMt-Bhzf9iTfKjNI-X_D2W2w92ydMEGgpz1CWAx-zdsMFoN4BjDalVpnnfDUGgB_IGVdmhDGTyat86fAJmlJ4wJXPU1SrAGHeJ6vPEVN7B3smB6k5v0f94WLS5sHy5gbTZPOUQ",
+      "markAsReadToken": "mEXCZEOD8cscwZqh2DKY8XgELYsj6r8pWGw37q66hY7tBvNkHk-eUVlFjmV8Q1UxAKOZe6e-uW-a0MUdcqppuYPsNjqOqzCkBGwE-YquGsh6kYNQjmxmW9KQPNnZBa8BbcGZ-tMITFO1PcVsTTPs3FZ_aJS_GsPb5s9FIcwrqZxQAImeOcXuc4Bt77LEZVXcAes4UekMJwNLty1dxBDHbQ",
+      "text": "無法連結伺服器"
+    },
+    "webhookEventId": "01MA3CS4TYPV9MHBWHY903S8HJ",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1797557883658,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U2d0c972fe80e1c475e0664d66ccea46c"
+    },
+    "replyToken": "fa4340cff12c4f60863701faaed31ee2",
+    "mode": "active"
+  }
+}
