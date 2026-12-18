@@ -1,0 +1,39 @@
+{
+  "EventId": "01MA3CP8A26EBXQMEE6B9CKKYP",
+  "MessageId": "645463933137715579",
+  "Timestamp": "2026-12-18T01:36:28.616Z",
+  "ReceivedTime": "2026-12-18T01:36:31.023Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U2389a03efb3d070d6c24ac565496ee6d",
+  "DisplayName": "Kai小愷",
+  "MessageType": "image",
+  "MessageText": "",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "image",
+      "id": "645463933137715579",
+      "quoteToken": "I0WxC3zz1h6osgQisWaNfI-O3FQm3JoD81z8vgxEXmbtOlCC_gtEiaLuEpDjNhGoD05xV61X5hQwXj29b8PNy6jAqOpqEE3HytZhoY7Ycv_wQgQf71KtQ1MHzIGSRn8fZB1l9GH5VaL42zkzniIYTg",
+      "markAsReadToken": "LGH7rEPbQdSTanICKyyrt2OaxJQEjMWjjUZ_HDRq50QuUShz4Icfn3GitddsZzw9sQ8ssDMo3NNXGA2G1euPq2SRtfJRRe8YMFKgC24ZJJmXcnt9qeCKz0kpZ0Bec_-hPkPRphiq6D2CqpCZOEImRhL6na3zuUeEwzdKt3NgbioxYaEWSKrHLUub94h_i23pJN5gB4yj9VO_sVbDWHkKyg",
+      "contentProvider": {
+        "type": "line"
+      }
+    },
+    "webhookEventId": "01MA3CP8A26EBXQMEE6B9CKKYP",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1797557788616,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U2389a03efb3d070d6c24ac565496ee6d"
+    },
+    "replyToken": "bfb7c6f582f544bcb3d724102c9579fa",
+    "mode": "active"
+  }
+}
