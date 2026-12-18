@@ -1,0 +1,48 @@
+{
+  "EventId": "01MA3GBJRTBBQ1NS7KASW31CPJ",
+  "MessageId": "645470383306703327",
+  "Timestamp": "2026-12-18T02:40:33.152Z",
+  "ReceivedTime": "2026-12-18T02:40:34.565Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "Ub29a1d196821aa08fd5bf7fcc90c396d",
+  "DisplayName": "Nick Chiang",
+  "MessageType": "text",
+  "MessageText": "@12/16-12/21 休假中 Alan \nHi  \n能幫忙確認系統平台網頁目前可否正常使用嗎？",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "645470383306703327",
+      "quoteToken": "fwynXdDNLgeZUZsnY9gCMRkGLNo7h__a56IcNeptpp8Y8zzfzY7gg9Cnno5g8nx49QUu-Yd31YaLTPJKaGbpNyEumJ9YAkWuAKBMzHiqYx8he2EjfuPBbzD0y33fzUCsCTmifmMc5QOTxmx1xIzOnQ",
+      "markAsReadToken": "Adn4otDv8uUz5Jy7AsQ1aVWZ92FXJJPnNM_ocQbvHZXJ_tuJ_fcRZnmslaO1w9JOkprHAMZe_7Ljq6dAAS11irYTRNfOY1jxZZVDQsbOCQUnyKCDMeIlW3MH8pWUgK6K1N0odsobVp_p92kezhdk9pTocoKtheBSf7HPcVgIJPqRCRTm33Vpk6HPlV06fpYNJ_nyGmkw0PrvHahTjYnX5w",
+      "text": "@12/16-12/21 休假中 Alan \nHi  \n能幫忙確認系統平台網頁目前可否正常使用嗎？",
+      "mention": {
+        "mentionees": [
+          {
+            "index": 0,
+            "length": 21,
+            "userId": "U4d9f54836b8d13fec6ac621b41794b6e",
+            "type": "user",
+            "isSelf": false
+          }
+        ]
+      }
+    },
+    "webhookEventId": "01MA3GBJRTBBQ1NS7KASW31CPJ",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1797561633152,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "Ub29a1d196821aa08fd5bf7fcc90c396d"
+    },
+    "replyToken": "ece74cfffd8d47e19c08349f4ac12123",
+    "mode": "active"
+  }
+}
