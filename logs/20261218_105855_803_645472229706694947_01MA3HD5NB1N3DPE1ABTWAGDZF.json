@@ -1,0 +1,37 @@
+{
+  "EventId": "01MA3HD5NB1N3DPE1ABTWAGDZF",
+  "MessageId": "645472229706694947",
+  "Timestamp": "2026-12-18T02:58:53.743Z",
+  "ReceivedTime": "2026-12-18T02:58:55.803Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U50057cf4d487cf366b7c7016f04c8e4d",
+  "DisplayName": "Julia Lee 佩玲",
+  "MessageType": "text",
+  "MessageText": "已修復 再麻煩大家確認看看  不好意思 ",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "645472229706694947",
+      "quoteToken": "QCW0u6WkK7E_y8KBKeoQA6TdR-zgRj-xlwu3DzNTJFtCJsSQLz2q-_CIfnOAuNaH27Dhh0Y_NxNjRCIhs5Qp5bENLCqyexEgQtKUFUehXHCZH3UtjHDnDBv6fP17JH3hV33yTio-2N2Q4np35RG0Pw",
+      "markAsReadToken": "3uRoeNGXgRh2ZmUPOJ7NzYNzzWbeVNIj_4uxbAnRA3a-4DD6uYV4L6TUMM_A5bfi8ljAO8UnWjdkMOI2MZqDonAw_EUBQFmVMm-eodjPT2KZR7NXRPCxpbE1NDXUoE1xmQHlBVcIMSc__47DQnxJgQVZxHeCAYrwVjD3mXqoNerWeywOkbxVJv7DcCrmF2LJzgdCTkN9AxktNPhRHNbG4w",
+      "text": "已修復 再麻煩大家確認看看  不好意思 "
+    },
+    "webhookEventId": "01MA3HD5NB1N3DPE1ABTWAGDZF",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1797562733743,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U50057cf4d487cf366b7c7016f04c8e4d"
+    },
+    "replyToken": "6771a1bdb4044440a0e09e3ed766a5d4",
+    "mode": "active"
+  }
+}
