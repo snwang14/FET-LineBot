@@ -1,0 +1,38 @@
+{
+  "EventId": "01MA3H97MS7RJSFHASP2EVBAHR",
+  "MessageId": "645472013951697645",
+  "Timestamp": "2026-12-18T02:56:45.057Z",
+  "ReceivedTime": "2026-12-18T02:56:47.032Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "U375f2b0f385cb715667fe836bb7a29ad",
+  "DisplayName": "sanjinchen",
+  "MessageType": "text",
+  "MessageText": "已經修復完成,請測試看看",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "645472013951697645",
+      "quotedMessageId": "645470383306703327",
+      "quoteToken": "LQ9amk6KcBwsjuxAxXrOUb_adOoa_DFwh_UNHbj_YXEh82Ncr_tTprQH2hzX9tU918_52AEsx36qw0um4JBjbjW4vIW6aEEmUzCb45uP_x1nJ_mGTeNXKW-e_V5ahvx6p5e5xh3YNqcCqkdXbB8B0w",
+      "markAsReadToken": "NTDpGf4Dxu7wRSecjSe3AskhpXIRjGr7YUcnNKyjKgfPfaTf2JfNSnxRZUuD2Q05DXiUl7WcHULZ71b7w1Xl9Fx7sGvTzPCI4-E3F_sGpLwNg7S8YPM3CAMhq2hYyfXDplrD0EqgEywCty75XGNJjecT8m2-KHSnPp1AXyPkXkbr8tZXrIhU2b40nRfLuB7u06kTVQ8xLbdCfeJbK3CD0Q",
+      "text": "已經修復完成,請測試看看"
+    },
+    "webhookEventId": "01MA3H97MS7RJSFHASP2EVBAHR",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1797562605057,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "U375f2b0f385cb715667fe836bb7a29ad"
+    },
+    "replyToken": "73cc3860bc634e1da2874caf3d90c153",
+    "mode": "active"
+  }
+}
