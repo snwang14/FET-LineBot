@@ -1,0 +1,37 @@
+{
+  "EventId": "01MA600TBC96KDVVS5MTD644BK",
+  "MessageId": "645610528592888338",
+  "Timestamp": "2026-12-19T01:52:46.401Z",
+  "ReceivedTime": "2026-12-19T01:52:47.941Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U495890706f56bcbf758befd5f784fd3d",
+  "DisplayName": "劉仁傑 小G",
+  "MessageType": "text",
+  "MessageText": "安卓的手機有時候都會跑很久",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "645610528592888338",
+      "quoteToken": "z6uvh8Jcgss6PMS92YbVYCa3LC1LhHLs1yVIV5_gWa6Fw6va9rn_wp-aTwKyWgdeH4AKzmhX_yqNLEz33iobu6Jm5OAEW_K4pnrXYkQupl8fabOuMt7ryFRKlCcGT6f02Hhv8kf0i2kDkWErwdrF3g",
+      "markAsReadToken": "5zQgCy10546hz6JV_zp_DuZ1Jy0eP_VJfA_HOzUaWwCB1--mvI5vTvK1yOQRkkLAELa2LuxhjT9tfSddZuuGsjaAc6udSr9LG55qesUThDu00iRzGlDx0EcsGSoDWNksF-qAcEiguiChAzUa8YIGAHUAEYatXMfnWp-FCXGE_7sg7EdnhrGcM8YpTfhgX7Htaes5Rs9YxRZhBpsdAi5Jpg",
+      "text": "安卓的手機有時候都會跑很久"
+    },
+    "webhookEventId": "01MA600TBC96KDVVS5MTD644BK",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1797645166401,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U495890706f56bcbf758befd5f784fd3d"
+    },
+    "replyToken": "4c611ee4b1c7438e92e91740a4a7f684",
+    "mode": "active"
+  }
+}
