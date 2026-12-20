@@ -1,0 +1,55 @@
+{
+  "EventId": "01MA8EV99ZFDXXZTM0M9EQRJDE",
+  "MessageId": "645749203574456644",
+  "Timestamp": "2026-12-20T00:50:22.943Z",
+  "ReceivedTime": "2026-12-20T00:50:25.288Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "Ub29a1d196821aa08fd5bf7fcc90c396d",
+  "DisplayName": "Nick Chiang",
+  "MessageType": "text",
+  "MessageText": "@Michelle Pan @12/16-12/21 休假中 Alan \nHi 假日愉快\n請問系統在維護更新嗎 無法連線？",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "645749203574456644",
+      "quoteToken": "UMfGjAJOkjWT22pXpIhOww89a26rCm6ynH6sgFcQz1rreRrtrzXUHaV0wK9PWoDa7rRw4k9TKhQuGDA3iRd_d_ZkPmNF1Cnt3R1_5RAMaEgxDL_CJLtoq3cO2LXFEoL9m3u-YPd0vBe7cOhVMvfSSw",
+      "markAsReadToken": "kCaigNK5hNnJHxScCF4GdnoZlfTNcw_oYm6733r7kvjeWfw5E-tsR2sfEi1fTVm1WVjEImfveNClXhynVbKY_F0N8A9ruBxLGH4eAJzw30tFTuUJ-Bn8fJERTMlo__kyAyXyuBm0q7E7G6vFta2UFhzo3cxtnX6rcigbBT0w_AUkg1gbIpUIRHgCOal0MJHsGZ0EYkd89dDzK2X6Vss_UA",
+      "text": "@Michelle Pan @12/16-12/21 休假中 Alan \nHi 假日愉快\n請問系統在維護更新嗎 無法連線？",
+      "mention": {
+        "mentionees": [
+          {
+            "index": 0,
+            "length": 13,
+            "userId": "Ud91ad07f8e981417cb5a4a17c0bb79a9",
+            "type": "user",
+            "isSelf": false
+          },
+          {
+            "index": 14,
+            "length": 21,
+            "userId": "U4d9f54836b8d13fec6ac621b41794b6e",
+            "type": "user",
+            "isSelf": false
+          }
+        ]
+      }
+    },
+    "webhookEventId": "01MA8EV99ZFDXXZTM0M9EQRJDE",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1797727822943,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "Ub29a1d196821aa08fd5bf7fcc90c396d"
+    },
+    "replyToken": "92a82656a75d42f1a07771c2ea9c1880",
+    "mode": "active"
+  }
+}
