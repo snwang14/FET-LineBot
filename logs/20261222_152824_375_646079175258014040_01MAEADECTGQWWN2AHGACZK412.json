@@ -1,0 +1,48 @@
+{
+  "EventId": "01MAEADECTGQWWN2AHGACZK412",
+  "MessageId": "646079175258014040",
+  "Timestamp": "2026-12-22T07:28:21.409Z",
+  "ReceivedTime": "2026-12-22T07:28:24.375Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "林郁翔 Alan",
+  "MessageType": "text",
+  "MessageText": "@胖仙女 請問稍晚會發明天下午例會相關的議題嗎~",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "646079175258014040",
+      "quoteToken": "P0JS7UFwB8PtWDS-ktLD5cHaSQb3K4f0Wx5rELqAxgjoKwXTpos2Q8nE9SVbe8SQy8_ccRx-fCt14XHhaTtV8tpPCzzgoZKygwUr8N975FUPahsZ2RjTigtrNciEsM0I1qBVj6CQmcNUwD7rvp4N5g",
+      "markAsReadToken": "mOsQCDPHM-C0YA3IhP7ffhgmUXEhfGU7BwCo7l5yMHcGKfoJkojJOV68d25VdgyfeetUsFwa-qpOj9BXeRH9SJ2Wso_5lCrCWKA9ax3K3UElsDPAL2yWif0pLY8GAZdluIghCogj47eh2L0tQYkz9Rwx_JL7zEcGyLrii1BbRVlELlPdb30gJvRi_a4ysnMC3eTGSz6aEIlaVKn7K1Xygw",
+      "text": "@胖仙女 請問稍晚會發明天下午例會相關的議題嗎~",
+      "mention": {
+        "mentionees": [
+          {
+            "index": 0,
+            "length": 4,
+            "userId": "U031a5e5b45aef4f97c4f7e38e28ed6e7",
+            "type": "user",
+            "isSelf": false
+          }
+        ]
+      }
+    },
+    "webhookEventId": "01MAEADECTGQWWN2AHGACZK412",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1797924501409,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "534bac2822cd4ceeb14af94020193ab5",
+    "mode": "active"
+  }
+}
