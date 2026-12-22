@@ -1,0 +1,49 @@
+{
+  "EventId": "01MAEDBYXF05JXRJGA15RBE4S0",
+  "MessageId": "646084371077661174",
+  "Timestamp": "2026-12-22T08:19:58.516Z",
+  "ReceivedTime": "2026-12-22T08:20:01.367Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "U031a5e5b45aef4f97c4f7e38e28ed6e7",
+  "DisplayName": "胖仙女",
+  "MessageType": "text",
+  "MessageText": "@林郁翔 Alan \n明天沒有平台議題哦",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "646084371077661174",
+      "quotedMessageId": "646079175258014040",
+      "quoteToken": "JTpndp37jg3qIi9oytVN1NdWQVD1NqTcxPefweep3qSgOzY3eSWcGiu-1ZT0FZQfZllwmeeF0jLskMWb_Np8feTAzujGXem8LmyDWRUciRJnaSXyUbwyzaTbHP1gLjyVuZXWNL1vgIy0QRosbmSPLw",
+      "markAsReadToken": "vnpnomsrxZISovaAhitDRO5v7D0x7cq_PehPwuZIqLQWqxGHfc1Bka-TfKkgMZfnucPvwccwV3ivNcZKyFcdBTVHUgr1fXfF7lQe1E1TMNgZM6K5Q7lGm0vijQPVngNANBFCWlsxpUCaC8aB-y285ePC7LjPgHIQH6p5DR2SDsrxusD6kveDoEt3VvFpADapHEUQdU5Hz2T-shfgN_nLWw",
+      "text": "@林郁翔 Alan \n明天沒有平台議題哦",
+      "mention": {
+        "mentionees": [
+          {
+            "index": 0,
+            "length": 9,
+            "userId": "U4d9f54836b8d13fec6ac621b41794b6e",
+            "type": "user",
+            "isSelf": false
+          }
+        ]
+      }
+    },
+    "webhookEventId": "01MAEDBYXF05JXRJGA15RBE4S0",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1797927598516,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "U031a5e5b45aef4f97c4f7e38e28ed6e7"
+    },
+    "replyToken": "9cd680d51337482f946f944dce7efa93",
+    "mode": "active"
+  }
+}
