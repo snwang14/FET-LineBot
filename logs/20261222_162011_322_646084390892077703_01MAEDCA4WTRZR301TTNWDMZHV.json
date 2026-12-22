@@ -1,0 +1,37 @@
+{
+  "EventId": "01MAEDCA4WTRZR301TTNWDMZHV",
+  "MessageId": "646084390892077703",
+  "Timestamp": "2026-12-22T08:20:10.155Z",
+  "ReceivedTime": "2026-12-22T08:20:11.322Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "U031a5e5b45aef4f97c4f7e38e28ed6e7",
+  "DisplayName": "胖仙女",
+  "MessageType": "text",
+  "MessageText": "另，PCM楊經理告知\n\"下周一上午9點績效考核之會議，請平台的人也要出席，可能也要問有關系統面未來要用系統計算分數之部分\"\n\n下週一會議，我再發會議邀請",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "646084390892077703",
+      "quoteToken": "ENDzYIkTqsxPFkeReObBXHE2q-NSE5bzDpmXPP3iUlyPVn_2lC1VhaetFDc-NhhF7h-nESl-E9yv_5TTNutSYnZO8LzBrFVjw-43j8qpTTb-dLyO_V2gr1xt_ScUJMgmTKCM83qhYxqgRijbZDYXMw",
+      "markAsReadToken": "bBrwVP4VnUPKo4RELe5t0E2vqXQu60TUYMIacsvNXsLhUpVGDIaQzzwXq6GG4adDyTLkoQ4utOsjtlOtjnuTo6SUNdu75AmRBjU-MxJ1SBpO6yet7BzfNGu085giAuXmCLNpuxtlLyMyEY576xFqf_HoRV_e22ZLrwJZn_qdN1w9XshXCT0wBzJzxZkqRUsmzS1VSyy1bsVNfrbJQ9eyag",
+      "text": "另，PCM楊經理告知\n\"下周一上午9點績效考核之會議，請平台的人也要出席，可能也要問有關系統面未來要用系統計算分數之部分\"\n\n下週一會議，我再發會議邀請"
+    },
+    "webhookEventId": "01MAEDCA4WTRZR301TTNWDMZHV",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1797927610155,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "U031a5e5b45aef4f97c4f7e38e28ed6e7"
+    },
+    "replyToken": "7de82d3365da432c930c1491c4ea64be",
+    "mode": "active"
+  }
+}
