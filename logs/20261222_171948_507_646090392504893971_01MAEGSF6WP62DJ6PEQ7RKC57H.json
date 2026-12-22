@@ -1,0 +1,49 @@
+{
+  "EventId": "01MAEGSF6WP62DJ6PEQ7RKC57H",
+  "MessageId": "646090392504893971",
+  "Timestamp": "2026-12-22T09:19:47.395Z",
+  "ReceivedTime": "2026-12-22T09:19:48.507Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "U031a5e5b45aef4f97c4f7e38e28ed6e7",
+  "DisplayName": "胖仙女",
+  "MessageType": "text",
+  "MessageText": "@林郁翔 Alan \n不確定是否有臨時議題\n再麻煩alan出席",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "646090392504893971",
+      "quotedMessageId": "646084600640307440",
+      "quoteToken": "b0kGXBYeUMhEs80ApsjhHGM7-ULc0zYLE-NenS4rK-hBkaoPMIAe8EMOKmhz3ja7YDu_QrZtIlDjk3y39gQy-oqa7iT41f0myEc1OG_Ay35enPWRcAb8mJ5zaWopPuDyYNLyvqaXhfCeTfWXu-4-hg",
+      "markAsReadToken": "SvIKqwKohoxelI4PsQPfBOTkqQ7svgA-RaJmiGX00Wx8xoT4M3ajMH47Rd1cii--N96-1BOxK3Y9HrphlWQTk3zyBfEpqNK8nyH08F10BMtrs0vLkkpOtYAv9EulOzklnl1GOczjZOav-qnLwIksEJ8fTbbvhPNXv-aE2E8disaoDCer2Alg-7ceNevH0MAGgHgxz_tKpEjq6H-cHAW53Q",
+      "text": "@林郁翔 Alan \n不確定是否有臨時議題\n再麻煩alan出席",
+      "mention": {
+        "mentionees": [
+          {
+            "index": 0,
+            "length": 9,
+            "userId": "U4d9f54836b8d13fec6ac621b41794b6e",
+            "type": "user",
+            "isSelf": false
+          }
+        ]
+      }
+    },
+    "webhookEventId": "01MAEGSF6WP62DJ6PEQ7RKC57H",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1797931187395,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "U031a5e5b45aef4f97c4f7e38e28ed6e7"
+    },
+    "replyToken": "b644ba5b1d8f41388990195034c0e408",
+    "mode": "active"
+  }
+}
