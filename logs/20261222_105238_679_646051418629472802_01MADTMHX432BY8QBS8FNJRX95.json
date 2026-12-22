@@ -1,0 +1,37 @@
+{
+  "EventId": "01MADTMHX432BY8QBS8FNJRX95",
+  "MessageId": "646051418629472802",
+  "Timestamp": "2026-12-22T02:52:37.160Z",
+  "ReceivedTime": "2026-12-22T02:52:38.679Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U2d0c972fe80e1c475e0664d66ccea46c",
+  "DisplayName": "Chiuan",
+  "MessageType": "text",
+  "MessageText": "手機相簿不會留底",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "646051418629472802",
+      "quoteToken": "etPlWjPXVvxx4Wbq60MRi9_-JVd-RLL80UB6c5qSauI_5ztUtxpYwW9L8abNneAUjBWJ7rlgvHplqoIqrO-9957T2GpJTbmF3wltUMrJCOBBIhZ2zaiYpQuq-_6tBdqyAoIiZC2DeSIHCnVlI3ZNWA",
+      "markAsReadToken": "Hnu-IxbBIr1cTQPZtq-p6HnfcFU1JqLtEGZqgkeaLIXHnRNHgIYiio999h-mM31nEUFUO056AzrUiu_gWmvMFmwJOEPkBEg8Q9pEyz6AC1yRxzHeJ1a09v6sTKhhtUPH0RwyADGxguxQyRPZ6AV9EcAGDQYwvnpJyh4OLDbwZXQxinBZPg3iSQHsboWzL0paZ32OqDtLy0nE2Qr_fowpmg",
+      "text": "手機相簿不會留底"
+    },
+    "webhookEventId": "01MADTMHX432BY8QBS8FNJRX95",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1797907957160,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U2d0c972fe80e1c475e0664d66ccea46c"
+    },
+    "replyToken": "13a94ed9d89449d5a3162763821bf79c",
+    "mode": "active"
+  }
+}
