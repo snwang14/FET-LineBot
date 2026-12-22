@@ -1,0 +1,37 @@
+{
+  "EventId": "01MADS8MEYGZTG9X6W7E3ZXT9P",
+  "MessageId": "646049003985174786",
+  "Timestamp": "2026-12-22T02:28:37.985Z",
+  "ReceivedTime": "2026-12-22T02:28:40.427Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U2d0c972fe80e1c475e0664d66ccea46c",
+  "DisplayName": "Chiuan",
+  "MessageType": "text",
+  "MessageText": "請問一下用app施工 照片不會內存是手機裡面設定嗎",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "646049003985174786",
+      "quoteToken": "ViNELBtHdn7rGsGZ1iWQQ2nxjqP54uYYfILkWALrO1YhxKFGMnVUTN9rW5YMqMFgdKRO3NSbceAZBa2OnyGqi5hLDd3VUFsoCL8dUqTDEPlfXxgZ9UF1y5gjvWLilacfaSbLfA6Dj72cdWgRAFE6Pg",
+      "markAsReadToken": "0X2-LE-LNyYv3Wd73dUbSIYljL_rBxzdYQeaBut1weTzDLjWLJjppZdNeltwZWZWKLrBJXZHKkDK7rIYTi81pJWYoFZXWYJegwKSDZIJekemOBLPL0PuNss4WZfuymHm876pyBavQwjVr5t3LsThkJr1ijXn8sDben3xWRmfyJfZh0e2BC7jPT0sCQNS4tdHZxPTbSGQ49XAfoUJCnXqrQ",
+      "text": "請問一下用app施工 照片不會內存是手機裡面設定嗎"
+    },
+    "webhookEventId": "01MADS8MEYGZTG9X6W7E3ZXT9P",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1797906517985,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U2d0c972fe80e1c475e0664d66ccea46c"
+    },
+    "replyToken": "7d45bd3f2d414e4cb83601188f6ed2a9",
+    "mode": "active"
+  }
+}
