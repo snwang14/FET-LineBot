@@ -1,0 +1,38 @@
+{
+  "EventId": "01MADWD1M5V9BQMDZB7J7971MS",
+  "MessageId": "646054524041822467",
+  "Timestamp": "2026-12-22T03:23:28.268Z",
+  "ReceivedTime": "2026-12-22T03:23:29.743Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "12/16-12/21 休假中 Alan",
+  "MessageType": "text",
+  "MessageText": "另外可以先自行檢查設定有沒有允許存取，如果已經是設定允許的狀態的話，再麻煩準備這些這些給我看看",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "646054524041822467",
+      "quotedMessageId": "646054420693910153",
+      "quoteToken": "BnZqpGif14D9POFETHrJx1I1_IdYnuKdAFwkTRJXnpNAqcui957AFc9GqNlJ9cbo5Xl45H6HGCDkIJOpjznPXNE-vBwcwi4R0ESHHh24fT6Z81b1svApFJK04Qt3UD6oYfoc6TDxcXIIGOLJO76pTA",
+      "markAsReadToken": "WLvAbAzC8ItNvXv8nbpCG6LpELRkbzKx4B38S7fe9q5ju9eVrcQ3gr8OlH6xDFMtEgYmDoLam0CAGGdr414N7J6Hl8CqScXX_syp6-RRlAZOPGJv8dsgOo8TOesoz5pW8-Wn2oFri-U26Iqx3dtm_xhas-nOC3D16WM5cbW-vxDLhltoh5sXN-opobOcap9itd_LGxqt7nqrMZpUy0QSbQ",
+      "text": "另外可以先自行檢查設定有沒有允許存取，如果已經是設定允許的狀態的話，再麻煩準備這些這些給我看看"
+    },
+    "webhookEventId": "01MADWD1M5V9BQMDZB7J7971MS",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1797909808268,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "066fe05f08b94f108714dd87a65a368a",
+    "mode": "active"
+  }
+}
