@@ -1,0 +1,37 @@
+{
+  "EventId": "01MADWB502MHHRK3CSPAMF19WA",
+  "MessageId": "646054420693910153",
+  "Timestamp": "2026-12-22T03:22:26.575Z",
+  "ReceivedTime": "2026-12-22T03:22:27.858Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "12/16-12/21 休假中 Alan",
+  "MessageType": "text",
+  "MessageText": "請給我帳號、使用手機型號、登入頁面截圖",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "646054420693910153",
+      "quoteToken": "d8k184YlZbXGqLTUXDK_nIKQDxf68Xhh8vKegFfkljGLkL44eizcchla25dPe2ZtksPlTMKARnVzNYlSYb1ee-e-o9hwLtQ6GhTBlJihY49uInhpRPe7jUx7hGOrA0YW6VGxau7qyzj5QD1Vv42Q3A",
+      "markAsReadToken": "BswZda4o1D0he8u8cs1TdSwGX_pdLl5MZRWKTlsraF2DWYddUs3F2lkdvQf26VwFgVswt1rzqKqG7NXNV85Z4kxMY5I1N8zdpqEWB4_EG76QJYsx55f8nTi6Y79ug01149xLVgdKwn4Yk1MbJCklLagJuRFrw-4-nIbec47xzrdIHM-vBzSZDTRvz3lOXKbhR7hpN0LRocagmPGhFUg1tA",
+      "text": "請給我帳號、使用手機型號、登入頁面截圖"
+    },
+    "webhookEventId": "01MADWB502MHHRK3CSPAMF19WA",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1797909746575,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "a00c5516903b40fb836201182339d133",
+    "mode": "active"
+  }
+}
