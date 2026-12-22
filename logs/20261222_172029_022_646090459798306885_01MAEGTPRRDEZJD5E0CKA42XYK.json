@@ -1,0 +1,37 @@
+{
+  "EventId": "01MAEGTPRRDEZJD5E0CKA42XYK",
+  "MessageId": "646090459798306885",
+  "Timestamp": "2026-12-22T09:20:27.498Z",
+  "ReceivedTime": "2026-12-22T09:20:29.022Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "林郁翔 Alan",
+  "MessageType": "text",
+  "MessageText": "好的，會建議如果有平台相關問題需要反應也在會議上一起提出",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "646090459798306885",
+      "quoteToken": "E5PW6zkRhaSV-7_n5YN3hqdTLNRlveS16ekUDlf-KOPABcpvbCL_7RxNQSR88O6vufmJ3Bo4TpCFlaD6PcDXdabtZXeZoswHPugW9F04s3giF5UNrzsRJjl7p30coj9j-0FGF-RZuq2u24mFV7Q23A",
+      "markAsReadToken": "Z4VS7H5PwQW0QmD4fQroHaHEVHB6tu05lPA56Ul2KfDELWjCZqlQgUWwlgIiygNaFOr1-6b4J6bAKHxa_YwQlTieWPOgEQ4keXlY-gHSIll7LtKWVCIp_bVsmcjWzYuWLovPhc7HedBGhQsJ7r5RsH8hNmfH92dQYTDKMpA6QqLu2GBh6OFY5BLVUklcJ768wL8-qIhAFVPeP-NT80pZBw",
+      "text": "好的，會建議如果有平台相關問題需要反應也在會議上一起提出"
+    },
+    "webhookEventId": "01MAEGTPRRDEZJD5E0CKA42XYK",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1797931227498,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "6196ed6e277147b1bf55ee1ce98562c4",
+    "mode": "active"
+  }
+}
