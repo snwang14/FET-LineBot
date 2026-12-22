@@ -1,0 +1,37 @@
+{
+  "EventId": "01MADTKHQMNV2RDZG3G49Q5B3Z",
+  "MessageId": "646051364153066089",
+  "Timestamp": "2026-12-22T02:52:04.685Z",
+  "ReceivedTime": "2026-12-22T02:52:06.639Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "12/16-12/21 休假中 Alan",
+  "MessageType": "text",
+  "MessageText": "什麼意思呢？請問是沒辦法存嗎",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "646051364153066089",
+      "quoteToken": "M6ZgUKiYbsqlHeUOjGXX7FWXckg3GQgc9Vul9KNhQgjuN24VtcZLpZgEkuQHJbddkVoQCCVzhMCbIG31tz_GPTJTXtAP4jofJ8Bke1oqNoY3CtJC_q-nN2gtSHXA0pZMYARA23OQHnwD_IefIPu9vQ",
+      "markAsReadToken": "oDfpetnuxoecZs9DlZzItJuOAjvGuOlKB5acMwToi9AnN_zbA_zfMWd3tmn6kvOQWPkmRF5ouQDEVsl2YJRNXxzJFEUwxVWwoncRk_WfpeWROXt76Rqq5YnCx-Oefmqnto-OwK_o3H7AgiwH0yr_xkL1A9uyYVhiptF_S7E6rYb5kUwlPG0jVu8T_a_eCBrIqZvznQx-iMF4NyH8lGJWew",
+      "text": "什麼意思呢？請問是沒辦法存嗎"
+    },
+    "webhookEventId": "01MADTKHQMNV2RDZG3G49Q5B3Z",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1797907924685,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "8b768868f71b47829e862f112f4492a9",
+    "mode": "active"
+  }
+}
