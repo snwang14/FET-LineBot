@@ -1,0 +1,37 @@
+{
+  "EventId": "01MAGMM7R6A5JJVE23QCJDTDK8",
+  "MessageId": "646209731425993046",
+  "Timestamp": "2026-12-23T05:05:18.972Z",
+  "ReceivedTime": "2026-12-23T05:05:20.379Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U8359d86d04c7bd567653e01b89bfccbe",
+  "DisplayName": "工作機",
+  "MessageType": "text",
+  "MessageText": "怎只有施工照片可以拍！其他的不見了",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "646209731425993046",
+      "quoteToken": "-l-h7gghRD47GTIs8TNYxr-6j6bSRThqfckol_GiYuIelQhH_iIlc1tfXDJG3bLQoCe60BEdknfxRalqe_EPNpMjIJbZRqtaetucNrbOVqdbaPLkls4nLQBRWngVgithwVoEL0RXxzufD37Gt_sanw",
+      "markAsReadToken": "p2po-iMaoZb-dqfC0F-JHk1Ah7J_q-rG5KBu2MoTHdHcdTpsiHsDwZxv2_Ak-nXcGtw_OMXaYdkJMEb9LBsYRQdtJGXhiIv9UbQQquxxxWMJ3J_VqjVqPzwI5mtChCSKN-WBr3aacb_VXqLuV0_GRSk6vlDpBG1gm2iKtYSUEpzpyW_cbhq1Qcp0olwzHlcaeQD2Ic1zJ2NIr6vVkeTCmw",
+      "text": "怎只有施工照片可以拍！其他的不見了"
+    },
+    "webhookEventId": "01MAGMM7R6A5JJVE23QCJDTDK8",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1798002318972,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U8359d86d04c7bd567653e01b89bfccbe"
+    },
+    "replyToken": "3743c073cec44f8aad61afc148d68c53",
+    "mode": "active"
+  }
+}
