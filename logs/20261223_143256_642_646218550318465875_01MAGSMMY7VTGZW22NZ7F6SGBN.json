@@ -1,0 +1,38 @@
+{
+  "EventId": "01MAGSMMY7VTGZW22NZ7F6SGBN",
+  "MessageId": "646218550318465875",
+  "Timestamp": "2026-12-23T06:32:55.407Z",
+  "ReceivedTime": "2026-12-23T06:32:56.642Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "林郁翔 Alan",
+  "MessageType": "text",
+  "MessageText": "這張單已請工程師確認，為開單時沒有勾選燈具選項導致",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "646218550318465875",
+      "quotedMessageId": "646209931711873624",
+      "quoteToken": "fKFAdbb4oKZkgqom7pT3X03csZzXouGfSXXJYQX3L7ZyO5eZQ5U5DcvenaqBvFKC3Q6mcJfMcWGDu1AFqBdMm2E49bnyOijo9PV7QDpmQ6_W5BKfQYGXtKKVAR456O8xygsgZoykUAaJa4xzWvqofg",
+      "markAsReadToken": "yDfDGIv199IuAiKPX4IsnvS01sl8nZ8ei2qHY_5_iGkN8WOMfwkamr8qlq1fIdXF90y0QBHR1eMaPpaEdv1A1qU2dC5OirHBH-Qs8kBL7gfZ7hYHimDeFM85dD2XRCZ-QsNWfTsLVcgVMJ8TuEzmW7n5Zo2xRhMMETTEQEj5qsYaPB7mmQD7pOpFdrFQB2ngG2JHAkZKwJUcNIF9OVA7nA",
+      "text": "這張單已請工程師確認，為開單時沒有勾選燈具選項導致"
+    },
+    "webhookEventId": "01MAGSMMY7VTGZW22NZ7F6SGBN",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1798007575407,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "78b5ebf2176048f89cb44cd8adde108a",
+    "mode": "active"
+  }
+}
