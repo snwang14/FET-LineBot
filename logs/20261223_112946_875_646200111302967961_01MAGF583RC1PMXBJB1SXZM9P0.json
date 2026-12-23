@@ -1,0 +1,46 @@
+{
+  "EventId": "01MAGF583RC1PMXBJB1SXZM9P0",
+  "MessageId": "646200111302967961",
+  "Timestamp": "2026-12-23T03:29:44.933Z",
+  "ReceivedTime": "2026-12-23T03:29:46.875Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "林郁翔 Alan",
+  "MessageType": "text",
+  "MessageText": "@All Android 及 iOS 換裝 App 更版，調整內容如下，再麻煩工班同仁進行更版。\n\n-修復因資料量太大導致 timeout\n-新增及刪除燈具新增防呆彈窗",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "646200111302967961",
+      "quoteToken": "fA-7rqS30cbTHo1buePNuBMKEp2xeJuoNhNPq5pKdYmFthfnn_8jeHm_tkf0euhU1aMGlg3ZuxV1TQPugjQ6nuXYgctJszXzvN0WNidfxxjGeDPP5DqPJKUOoIkZFrc7drtFMq2eNbeSiOLUQ0DAWA",
+      "markAsReadToken": "MrTmx9H5TJ0ZBd5FefnQXi8nncmbBHgw_oD28L7Jrfx1rvDeD128msu0XSpPI5aT78dq5nxEt9gEsooDOy4NdvsLe50OM5b_YBfuBc1FaVoo77XVTO35LOpcK-Kd2kdJdV-cW2O_OnirCQS19MxuGh4_kGUmp5Si1S_AoeWwFIzXUEQ3yVpQgiq9DwdU6h4qk6mNTYCafk63rGydghRGgQ",
+      "text": "@All Android 及 iOS 換裝 App 更版，調整內容如下，再麻煩工班同仁進行更版。\n\n-修復因資料量太大導致 timeout\n-新增及刪除燈具新增防呆彈窗",
+      "mention": {
+        "mentionees": [
+          {
+            "index": 0,
+            "length": 4,
+            "type": "all"
+          }
+        ]
+      }
+    },
+    "webhookEventId": "01MAGF583RC1PMXBJB1SXZM9P0",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1797996584933,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "c52a26fb4ff94355bf47dd2edc0e90a0",
+    "mode": "active"
+  }
+}
