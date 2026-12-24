@@ -1,0 +1,37 @@
+{
+  "EventId": "01MAKGY4BGFBK0BNYJXCGK5T4K",
+  "MessageId": "646372123098743286",
+  "Timestamp": "2026-12-24T07:58:32.068Z",
+  "ReceivedTime": "2026-12-24T07:58:33.402Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U8359d86d04c7bd567653e01b89bfccbe",
+  "DisplayName": "工作機",
+  "MessageType": "text",
+  "MessageText": "新增燈具後會造成這樣！",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "646372123098743286",
+      "quoteToken": "PEiiK4Lg3czEbSlpUpcqgmVEdPfGahdVsl6ey9oCO2Pyp_DErTh43XSSpLUcAXA-1MIi96ZtjrcPMte4RRlDGdLWOIQodb7kCLQoPvQzWP3RrXWBB_-P5Hx8U4nud8h45fZnLYjvwQ8gh6gpojhmDA",
+      "markAsReadToken": "t-JNblckc3_L7qSwVr2RXNtj-tD0GERQkE_h-e_awpaTGUrognPgVV6O6NKksg5sIbBIa89XEK5fPMQgYq7A8FR-BGbCJ4VI9Qpu3BHKpeDX4fYyP1hQCVP8iHB3PRFZU2HDvTX3mK9IMM2r9_neDU3awsBHhHLu_JLnTdI_ueDOTbuFfuOvfFew4tM_p9l-OMoYR9tmADT269_8CPLTnQ",
+      "text": "新增燈具後會造成這樣！"
+    },
+    "webhookEventId": "01MAKGY4BGFBK0BNYJXCGK5T4K",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1798099112068,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U8359d86d04c7bd567653e01b89bfccbe"
+    },
+    "replyToken": "3c846813b15246d99930972318a9c64e",
+    "mode": "active"
+  }
+}
