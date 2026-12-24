@@ -1,0 +1,37 @@
+{
+  "EventId": "01MAKH0G8RS21VJ44V7QERMFT2",
+  "MessageId": "646372253273424146",
+  "Timestamp": "2026-12-24T07:59:49.530Z",
+  "ReceivedTime": "2026-12-24T07:59:51.048Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U8359d86d04c7bd567653e01b89bfccbe",
+  "DisplayName": "工作機",
+  "MessageType": "text",
+  "MessageText": "20261215093229",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "646372253273424146",
+      "quoteToken": "QjdniRG9Q1MP-Xp6304WB-rI28cB_BD6AtKPHqCFEGFeAY-5jj-JKiI1dI-aPIh2VEBH3qwPt-EA5MDfmBTwQQI_8AgdNqqlnNqaf8BgtZdDVdCddGtu9XFy_X-odHx9KyByrLe0MtTHdxWpuTqOzA",
+      "markAsReadToken": "W0xX0ZG5_xXDFsZsFfgmzN-MvoqCxSzU-Neb25_kdWkQCWTpYb0xo2j_DgMmV2KloBPKe3booiM_KsUIcGCxH2bunbrIEgZLLYeJIbl-JP9HBZ-hrrMUOngtA6E_Kf1LAjvSNpn0_DG1MAIPf0H3j-2AYuqXyVO4DURY7iY5M-en6xMvL5Fy7hbjqenf6BKqFvl-nBE588lEOdmAqNQubA",
+      "text": "20261215093229"
+    },
+    "webhookEventId": "01MAKH0G8RS21VJ44V7QERMFT2",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1798099189530,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U8359d86d04c7bd567653e01b89bfccbe"
+    },
+    "replyToken": "f95602a6b8c148738ed0841e55fce174",
+    "mode": "active"
+  }
+}
