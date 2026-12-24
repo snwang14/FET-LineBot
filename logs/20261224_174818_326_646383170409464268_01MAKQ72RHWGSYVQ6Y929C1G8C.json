@@ -1,0 +1,37 @@
+{
+  "EventId": "01MAKQ72RHWGSYVQ6Y929C1G8C",
+  "MessageId": "646383170409464268",
+  "Timestamp": "2026-12-24T09:48:16.625Z",
+  "ReceivedTime": "2026-12-24T09:48:18.326Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "林郁翔 Alan",
+  "MessageType": "text",
+  "MessageText": "這邊是依據 PCM 建議調整的計畫書，修改內容較多，耗時較長不好意思，再請確認。",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "646383170409464268",
+      "quoteToken": "sUqGrc1ciRrtneOpA7bht0biXVHh0t94qRBVJukms5mPa6WTaWeReTyu2-qgUzpFoftHrwZ9bpI7ZmTbGBvri7AihPtFaMrUgMyCRWatNtWDpV7Lh45emyzF7zeA_0yK28ADEiPnpiaCqPOLlvhE7g",
+      "markAsReadToken": "ThG6RTCBtP1DKZmiG2H5tWKvUOibZ60IrCoevF5bY6unMDav-25rgDVm4Vy2oY0cNpa9iXeTDYEHNwvT7aybuHOZSliOjPst2dK_4NVZ5pxsn_yMwjJb5mupMx9Mu3C_3DrnCm39Q5AAIH0O7Bo1FjneVq7LQiGWuADVWuHGtMAcmPN98KAqQdPQvMeElGi9g2Z6u4TL-36DPIARl1s1nA",
+      "text": "這邊是依據 PCM 建議調整的計畫書，修改內容較多，耗時較長不好意思，再請確認。"
+    },
+    "webhookEventId": "01MAKQ72RHWGSYVQ6Y929C1G8C",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1798105696625,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "fbed36a896594aaaabf5f4095bcfee16",
+    "mode": "active"
+  }
+}
