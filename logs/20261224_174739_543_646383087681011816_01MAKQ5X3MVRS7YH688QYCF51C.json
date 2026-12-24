@@ -1,0 +1,40 @@
+{
+  "EventId": "01MAKQ5X3MVRS7YH688QYCF51C",
+  "MessageId": "646383087681011816",
+  "Timestamp": "2026-12-24T09:47:38.436Z",
+  "ReceivedTime": "2026-12-24T09:47:39.543Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "林郁翔 Alan",
+  "MessageType": "file",
+  "MessageText": "",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "file",
+      "id": "646383087681011816",
+      "markAsReadToken": "aaWFn8uvqnxdn785mAFV6lK5JyPsyYBpb9blbUa0fPY_4R5QFv0EM0tmUEtjVwUF9xsDkUdFBa_62SIdz5phdp_eDS2kcKLl3r49dDvaktIZR9dtT8Ex-2OhifV-isSR6E8XAH4aY8vUUDbPNLRc3N9Yjk_CVlEGOxoKPaxUbj8vODPbkY3j__buL-uylGiWsXIg1QhW2s_ENsLYdpaBuA",
+      "fileName": "臺北市路燈換裝暨維護案_系統計畫書_V4 1224.pdf",
+      "fileSize": 9741723,
+      "contentProvider": {
+        "type": "line"
+      }
+    },
+    "webhookEventId": "01MAKQ5X3MVRS7YH688QYCF51C",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1798105658436,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "3b4d240a5630493898fcc42d26431415",
+    "mode": "active"
+  }
+}
