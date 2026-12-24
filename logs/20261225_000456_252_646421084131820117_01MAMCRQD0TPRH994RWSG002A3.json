@@ -1,0 +1,37 @@
+{
+  "EventId": "01MAMCRQD0TPRH994RWSG002A3",
+  "MessageId": "646421084131820117",
+  "Timestamp": "2026-12-24T16:04:54.966Z",
+  "ReceivedTime": "2026-12-24T16:04:56.252Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "林郁翔 Alan",
+  "MessageType": "text",
+  "MessageText": "確認中，調整好前請先使用網頁版",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "646421084131820117",
+      "quoteToken": "1kgNcr4-ttgHr0ICBo_pzFqVEwy4n67M0Zd9eYT8IDK21bxZxlXtjIcl_3bLa9s6QtZlnFHJYA2lyqdakCnzUG1jQja7D1Fg7ojp0ENQH8Py8WAzG-P0lEqj00tIYoIbGDQdqxxn-p4XdXlh-dOEXg",
+      "markAsReadToken": "KAk6R5EYgd0dxUQBEBQtC2_1ISJgAUfCEcZElPjdaljEjKQJEMrKe4XYAy092XCQSfr9577rQv-4PCelIiFiJK708KVxyXNohITiK4pmHc_wDR1JW7SktUCvEkK-RMQFvzv4DLBOGyuaB9NFWYDOMYpOAsE7eaPHsv3zGVBsF8z18mdMLmqP8JZtkCkw2C8riA2axxjpwq2ekIaWOhMuZw",
+      "text": "確認中，調整好前請先使用網頁版"
+    },
+    "webhookEventId": "01MAMCRQD0TPRH994RWSG002A3",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1798128294966,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "26c569cd390a4f5b81de53d1c81a6979",
+    "mode": "active"
+  }
+}
