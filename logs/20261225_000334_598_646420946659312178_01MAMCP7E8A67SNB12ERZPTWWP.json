@@ -1,0 +1,38 @@
+{
+  "EventId": "01MAMCP7E8A67SNB12ERZPTWWP",
+  "MessageId": "646420946659312178",
+  "Timestamp": "2026-12-24T16:03:33.026Z",
+  "ReceivedTime": "2026-12-24T16:03:34.598Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U8359d86d04c7bd567653e01b89bfccbe",
+  "DisplayName": "工作機",
+  "MessageType": "text",
+  "MessageText": "只要新增燈具就會這樣",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "646420946659312178",
+      "quotedMessageId": "646418323239600473",
+      "quoteToken": "F3OScVykT2V8_p7g2rhsAwbyNWMHQFK7UyNkXGH_5QWCEYq3v6LbSqPY9BMfVyAsWqx5OhCf7hAnFvLBlUvuigXJVTdLOUg5o9gcjd1PRpjfWG5WayjG8v9mmlDhHqjZnjusTHEaWQYpEsZtvBvwUg",
+      "markAsReadToken": "F90d7wEvuPP8EFd0G_VJGN43aWjjB_kzkw--umF55ODw1wH78HIB-cHCd9rmgsY1SFMU-7SfrAdbqEHfZykzPSO-boyNFwZK6NGdMf7oVqLRe2QLFiUbJh6s1qaHrHtnEDg2CqoreX6JA_dfYGeSTBSeX_C44ZJ4qDjW_IBlqDyKPAkamP48j58KJVBsS2LJvHQtIaVInw2xlq5L-6BriA",
+      "text": "只要新增燈具就會這樣"
+    },
+    "webhookEventId": "01MAMCP7E8A67SNB12ERZPTWWP",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1798128213026,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U8359d86d04c7bd567653e01b89bfccbe"
+    },
+    "replyToken": "fdfa534f70c548719b9e9621c8e1e547",
+    "mode": "active"
+  }
+}
