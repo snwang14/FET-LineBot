@@ -1,0 +1,37 @@
+{
+  "EventId": "01MAMB6GFRT0V0F1ZCHSNGX41T",
+  "MessageId": "646418323239600473",
+  "Timestamp": "2026-12-24T15:37:29.344Z",
+  "ReceivedTime": "2026-12-24T15:37:31.498Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "林郁翔 Alan",
+  "MessageType": "text",
+  "MessageText": "這張單內的其他點位會有一樣的狀況嗎？",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "646418323239600473",
+      "quoteToken": "ldEF4A8ogPmLfM0bW6oG4oNUtn8dOHO6jcBIprOnTvymIGJIZym7eOHpNUeCqikA9cDigs_80kHc4aIWq611VkKmz9f7PN1cl2aIrEUAXOSihswCoCM7Ml32R4vIie5xdfIkEsjIynKbPBSjTTCd0g",
+      "markAsReadToken": "bA4Y6I29lr-G-QAxakcboUCvspOVu8GjnLJSj2z5LwxxtRGN3DtW093nzQM4J-ykG5ar-GZHqL769t1Bavrer5fYM7q8PaOiDKuwuBPkUuO87VcikddMSwgyT9QMuzoct4PiP8mCJjrRy9YiQA7WKNTuwiFm6jt2k04j9AYrjL2kfgulUjalZ1o6m6jSj1bpml71tJEzFG3BPIM87lFicQ",
+      "text": "這張單內的其他點位會有一樣的狀況嗎？"
+    },
+    "webhookEventId": "01MAMB6GFRT0V0F1ZCHSNGX41T",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1798126649344,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "34bab84f18df4cef8ffea73ab8b71ebd",
+    "mode": "active"
+  }
+}
