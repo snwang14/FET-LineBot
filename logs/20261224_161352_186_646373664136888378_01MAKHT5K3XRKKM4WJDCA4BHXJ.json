@@ -1,0 +1,38 @@
+{
+  "EventId": "01MAKHT5K3XRKKM4WJDCA4BHXJ",
+  "MessageId": "646373664136888378",
+  "Timestamp": "2026-12-24T08:13:50.572Z",
+  "ReceivedTime": "2026-12-24T08:13:52.186Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "林郁翔 Alan",
+  "MessageType": "text",
+  "MessageText": "這張單內沒有 81104 這個點位",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "646373664136888378",
+      "quotedMessageId": "646372253273424146",
+      "quoteToken": "X7EIMb8Swa_stAPF5BuypqSJZ90THo4otWf2tOmdKkmGNWHgkYPe3kKFOJazsya9dTLxz3B-grTDHjIFxby9Wuki3vJ8K1QkVTrrlIVLqQtTt6o-zdnwPddKG1ONbLqevMC4zDVFlHkKRFRpDqhxpw",
+      "markAsReadToken": "KrBHa2fYvtVaP3Ov9KSoNxgrsZlJ-ZQ_Y0E_5FybuAtQhCxyLHdi8x8b44pPV3NA4qviopLojgLsRIcwNEETCOnj31cc6FxG1S01RMkVtl8_PthWo1DHmTX5uMnAVUC8W3IHXCMZrHG2fx8Slt41IW1xDO9f4TCv1ao-msHEQeR4DIZS3EGj4FGHBeePRpmX05ZS9RxtxeenLOtNYsCCmw",
+      "text": "這張單內沒有 81104 這個點位"
+    },
+    "webhookEventId": "01MAKHT5K3XRKKM4WJDCA4BHXJ",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1798100030572,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "3e1df600906e48a2af5fc15370bdda71",
+    "mode": "active"
+  }
+}
