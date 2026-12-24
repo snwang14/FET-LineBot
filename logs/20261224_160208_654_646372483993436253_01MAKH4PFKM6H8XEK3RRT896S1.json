@@ -1,0 +1,37 @@
+{
+  "EventId": "01MAKH4PFKM6H8XEK3RRT896S1",
+  "MessageId": "646372483993436253",
+  "Timestamp": "2026-12-24T08:02:07.217Z",
+  "ReceivedTime": "2026-12-24T08:02:08.654Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "林郁翔 Alan",
+  "MessageType": "text",
+  "MessageText": "好的 稍等一下",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "646372483993436253",
+      "quoteToken": "dRYkHXfOBU7yRDzZFTWGdu7gcN-8sud77vgOcWku-qyDbgIGwhN4QeI7bidi6bG8HEWM6maNNnZQKjOrCRS5CRGE6urnq4eRDX8PsalMu_k5vTdMlvydvtXAaqOnSO5UWDsxO1idk68yEnao-M3VJA",
+      "markAsReadToken": "Z7_pmCTnIHpcCetxZJpUMcqfrtenLFXw6w6Diza65Faudti38ew4k2oPMw303wgIlInRNcy3jP8RPg_5ivqjCPel_XvM92dp4A08FW0AyqjFcUBOf8CarGi5BgYxGNaavF6XXCSwuk5MFvT3POhd3IH1PFKIVUgtkINONorYjuD4_cD1U_bzR_bs3hqDVc7NARjeS-V3_SYs2sElOkeyGQ",
+      "text": "好的 稍等一下"
+    },
+    "webhookEventId": "01MAKH4PFKM6H8XEK3RRT896S1",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1798099327217,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "8f9a6a0436ea4e99b980f15045ee5e27",
+    "mode": "active"
+  }
+}
