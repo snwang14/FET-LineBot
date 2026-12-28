@@ -1,0 +1,37 @@
+{
+  "EventId": "01MAXWVTSQKPWF5BX4PDWJ34VA",
+  "MessageId": "646956057792873100",
+  "Timestamp": "2026-12-28T08:39:24.197Z",
+  "ReceivedTime": "2026-12-28T08:39:25.284Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U495890706f56bcbf758befd5f784fd3d",
+  "DisplayName": "劉仁傑 小G",
+  "MessageType": "text",
+  "MessageText": "有更新了，還是一樣",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "646956057792873100",
+      "quoteToken": "x6WUaMgm6h6JcL4lplr_yegEBi8MYdMqc86WRD7GiV2Nkazg8UsmtZi-tf41xgGgYQ96WXGdQKq_B77A_afyUj4yU0yVg0-YoexiTXfQGNMd2KnF9DfmwT4cIQUyTs0Yyqr__yXZBgsjZajKJJOP8g",
+      "markAsReadToken": "ElyrrM1mgC0Ow68eGQ3mq9PYGxVzS1umEH83dPfjk6qn9d9JR69QgLDShI-Tgd6Y1fVkPi1huISd5uoB6OfzB0d4MDu1ly0iPAQ8hfUAN3pDdo0ZmK5jdCxo31w1bOZZejC3_5H_rws3X0FA5QleOTHKGAXl2NQVb82i56zFqQFggB_cZ8Qz0oMbz4R_xBqEJHOvyBenutML6Q9Cc0nnMw",
+      "text": "有更新了，還是一樣"
+    },
+    "webhookEventId": "01MAXWVTSQKPWF5BX4PDWJ34VA",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1798447164197,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U495890706f56bcbf758befd5f784fd3d"
+    },
+    "replyToken": "fb973b361e2e4943afad0f6b57cef906",
+    "mode": "active"
+  }
+}
