@@ -1,0 +1,37 @@
+{
+  "EventId": "01MAXRKNZ24WAGEWVWA6J7G4MN",
+  "MessageId": "646948572453667565",
+  "Timestamp": "2026-12-28T07:25:02.504Z",
+  "ReceivedTime": "2026-12-28T07:25:04.823Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "林郁翔 Alan",
+  "MessageType": "text",
+  "MessageText": "2026/12/28 計分規則定義紀錄：\n1. 績效評核認列：\nPA9、MS2，第一期不列入計算\n2. SR3 條件\n條件一：日出、日沒一個小時內的維修案件\n條件二：案件原因為台電案件\n兩個都符合才納入該評分項目\n3. MS1 分母，母體抽樣數量（一萬的 3% + 超過部分的 1%）+ 現場抽查數量\n4. MS2 硬體若由市府提供的設備不歸於廠商，但若由廠商提供則規責於廠商。\n5. MS2 後續在和資訊室和路燈隊開會，提出試營運的資料討論如何界定故障分級。",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "646948572453667565",
+      "quoteToken": "QGiQzM-CQsaF0tjfmMShL0Q1QDAEnKseHMWw-uqryEMymYmnZTP2ZNYeeTzu9abVlT6WCzt11OqvoZx8s3jzdBFRyXOZE6cFrD7O0NHh5jI4Oyq3U1arK44HAWVW9gdX1ixByafD5mHqlv1EAM4nDA",
+      "markAsReadToken": "9WQsoIdMKcBFLZY78xLQPwWozIrMb9anpN9KQhjVm8u4SCuZ6EkgTGzuhGdL-Pgf6zg_wnzPufL38PTbhj_102gYQV9llnhMNug8yECVWUAkhUKucmkgWsGyKhcwAKydS5QoLtoP_3YpVpAtgg75hCAhoU1bTVnbpRQ7eELQLttIt1yNR5NvmZ-CsX9D-RYEk_7lctim75-QT9Tx9xIqog",
+      "text": "2026/12/28 計分規則定義紀錄：\n1. 績效評核認列：\nPA9、MS2，第一期不列入計算\n2. SR3 條件\n條件一：日出、日沒一個小時內的維修案件\n條件二：案件原因為台電案件\n兩個都符合才納入該評分項目\n3. MS1 分母，母體抽樣數量（一萬的 3% + 超過部分的 1%）+ 現場抽查數量\n4. MS2 硬體若由市府提供的設備不歸於廠商，但若由廠商提供則規責於廠商。\n5. MS2 後續在和資訊室和路燈隊開會，提出試營運的資料討論如何界定故障分級。"
+    },
+    "webhookEventId": "01MAXRKNZ24WAGEWVWA6J7G4MN",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1798442702504,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "cf9cd29f54254008b04d6dc850b12f29",
+    "mode": "active"
+  }
+}
