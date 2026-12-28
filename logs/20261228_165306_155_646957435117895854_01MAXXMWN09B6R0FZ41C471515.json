@@ -1,0 +1,37 @@
+{
+  "EventId": "01MAXXMWN09B6R0FZ41C471515",
+  "MessageId": "646957435117895854",
+  "Timestamp": "2026-12-28T08:53:05.227Z",
+  "ReceivedTime": "2026-12-28T08:53:06.155Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "林郁翔 Alan",
+  "MessageType": "text",
+  "MessageText": "另外目前有其他工班師傅有遇到同樣的狀況嗎？\n需確認網路為用戶端還是伺服器的問題",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "646957435117895854",
+      "quoteToken": "jaavYkwA-RBVDiTYocwA9bzFvXSmomwvlbPqk0yAlkQeudGASLDwmhOOTK1df1I9wuCOMPQWKntxydTkqolFusZtOoeXvpkqm06-Okdg9FOaBEzrtyVX4oUPvimmgToiWsXpPd0Y-LozBIlS-uHtQw",
+      "markAsReadToken": "6AfnExWSWDuC7MGDgz4CKtpAXtvQpvsSxVHfKLSOc3fV4vbNcESfUn6LiLHyq8U8ljX5d-_iQuE9RIo7pgeDz7czjwW2Ec3y4OeF_zNDQc781SIeZu3iwBIpvLE9kept8YScRS9aLCgXe8ANbdFFfMqjl-NLL83mvVLOuNDAD3LrH8j4YKOPGHORAQpCDXTrKQNgiV6Preu6bCuj5l1qeA",
+      "text": "另外目前有其他工班師傅有遇到同樣的狀況嗎？\n需確認網路為用戶端還是伺服器的問題"
+    },
+    "webhookEventId": "01MAXXMWN09B6R0FZ41C471515",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1798447985227,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "65f4bde6390c456887920a73ee5d12c6",
+    "mode": "active"
+  }
+}
