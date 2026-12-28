@@ -1,0 +1,37 @@
+{
+  "EventId": "01MAXXJQCNAMRR2TX7Z5X4PPA9",
+  "MessageId": "646957315362128403",
+  "Timestamp": "2026-12-28T08:51:53.883Z",
+  "ReceivedTime": "2026-12-28T08:51:55.097Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "林郁翔 Alan",
+  "MessageType": "text",
+  "MessageText": "那這個問題和先前回報的 timeout 錯誤可能不太一樣\n請問能提供帳號和操作時間給我嗎？",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "646957315362128403",
+      "quoteToken": "wcSpZMdzWcxV2rcAihe3CZ4w578QA_hQTIRBR576zTPdAeVIW-RxFEXAIhuXkqepM2yCC3OdZWwiVfY3YXyR4xHYvbzDyiZpR4mCcKmVf43E-ilyAgEQ8fNdRw-QZVRV0gKSfU2szKhyG44sNaoieQ",
+      "markAsReadToken": "bn8GbeJzr2_6UfyPQ344T-k2rjkwyOStgxX8cGW6SCrTC3J_XaH_FFmhU97JOculyCw-DY0opUqlL6uebluiTp9u1i_u6Mcx1ZlsnF8YNsBbGe7acteKbvXxo0Aj9gOran-oXqVHCHUufXZTkCW3qIhfEEWi5PxxMRvRnsisAPEmLsMXs3oA87xcLEsSQq2i0jkkqOSSLUi0E9cU4qqk4Q",
+      "text": "那這個問題和先前回報的 timeout 錯誤可能不太一樣\n請問能提供帳號和操作時間給我嗎？"
+    },
+    "webhookEventId": "01MAXXJQCNAMRR2TX7Z5X4PPA9",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1798447913883,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "ba34b430f84f42749b8f2e969b8db442",
+    "mode": "active"
+  }
+}
