@@ -1,0 +1,46 @@
+{
+  "EventId": "01MAXRTNZV9WMWV4JCPHC8ZDGV",
+  "MessageId": "646948957506764835",
+  "Timestamp": "2026-12-28T07:28:52.008Z",
+  "ReceivedTime": "2026-12-28T07:28:53.816Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "林郁翔 Alan",
+  "MessageType": "text",
+  "MessageText": "@All Android 及 iOS 換裝 App 更版，調整內容如下，iOS 系統需要等待審核，明天才能更新，再麻煩工班同仁進行更版。\n\n-新增燈具時導致送出失敗",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "646948957506764835",
+      "quoteToken": "ImZgKbHml3Zotc59WtSCKn_mmbNrt2hUQHnwCt6QGhexa7fACXZY49elAtGM4vlKTv_jP2hxwi_0pWt1F4AJZk4Ub9UdFgXCZm1V3U9rsvCEYg7LaimOO-tLnJ1MxqgdeZHs1e6RuUNqm1lMyXJxHg",
+      "markAsReadToken": "fihjl3hQzdvML6aySIaDAeLfupRConQ3h8YFsGA-41mRTcrleOFLyzhE8sF67Ok_Xv-xUa9302XOGYjLGpG40FzmXpG3KYKPOD8vaQ114XNPYepKo3raMqyjOhhkjliwq_WuQLWtmy8VevPP2CuIlfzs5baifh6BdoMGqJH_G5UZRJ7iAke-tXr8KyAAKaFCz8atd0Do6OHD_pqaYFD28g",
+      "text": "@All Android 及 iOS 換裝 App 更版，調整內容如下，iOS 系統需要等待審核，明天才能更新，再麻煩工班同仁進行更版。\n\n-新增燈具時導致送出失敗",
+      "mention": {
+        "mentionees": [
+          {
+            "index": 0,
+            "length": 4,
+            "type": "all"
+          }
+        ]
+      }
+    },
+    "webhookEventId": "01MAXRTNZV9WMWV4JCPHC8ZDGV",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1798442932008,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "83b9cac10c5e4c20988696d46359cfd4",
+    "mode": "active"
+  }
+}
