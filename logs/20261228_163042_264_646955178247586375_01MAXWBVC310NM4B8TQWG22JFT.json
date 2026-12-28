@@ -1,0 +1,37 @@
+{
+  "EventId": "01MAXWBVC310NM4B8TQWG22JFT",
+  "MessageId": "646955178247586375",
+  "Timestamp": "2026-12-28T08:30:40.002Z",
+  "ReceivedTime": "2026-12-28T08:30:42.264Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U495890706f56bcbf758befd5f784fd3d",
+  "DisplayName": "劉仁傑 小G",
+  "MessageType": "text",
+  "MessageText": "請問Android儲存並送審時常會顯示timeout，有時候要重新上傳幾次才會成功，更新後也會改善嗎？謝謝",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "646955178247586375",
+      "quoteToken": "nIqSYGPyhtXhnNovgJgPIWcakXdIbKDGu6cNswv9RVq0XqTHYAs0sVPd6lFKTLAtgg5DuiDocZOExkN4CkjlJqSHNUb5jJFu1MuUGPHAd6O1mM8Hdd88Ekxs1Ttr1-JEYIs0XIzDc52bZZ1eGi_B3Q",
+      "markAsReadToken": "_YS2KtvllEQD-xwvpnCHX7T7qTbuO1tBLQXRt7WE4uKbk3LZjX6gJuP8F7mePhY3OuysuAe83i2dXGZnYXMvPP81JDrnt4YbHbnuRGI-XfbReo1G-O6d_vOUhZwNVOehpYpYdNlZQN8TMrnHGVrekeTQLoblaZ1QjSwbm4ZIxOH1d7mZmg_2SuSXHGChrCKTgJoP1kOXQhzbLwTyqZ1zcw",
+      "text": "請問Android儲存並送審時常會顯示timeout，有時候要重新上傳幾次才會成功，更新後也會改善嗎？謝謝"
+    },
+    "webhookEventId": "01MAXWBVC310NM4B8TQWG22JFT",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1798446640002,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U495890706f56bcbf758befd5f784fd3d"
+    },
+    "replyToken": "977aa8481550462d99f9b008ff8852c5",
+    "mode": "active"
+  }
+}
