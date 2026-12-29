@@ -1,0 +1,37 @@
+{
+  "EventId": "01MAZR4NP28D87J12BFAXMRCQ7",
+  "MessageId": "647060336796762540",
+  "Timestamp": "2026-12-29T01:55:19.365Z",
+  "ReceivedTime": "2026-12-29T01:55:22.346Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U2d0c972fe80e1c475e0664d66ccea46c",
+  "DisplayName": "Chiuan",
+  "MessageType": "text",
+  "MessageText": "請問一下 ios的今天目前還是1.0.6.（7）嗎",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "647060336796762540",
+      "quoteToken": "xZLz8nsvwZVfMqO60OfP-hBw_rw2VHbmpEZmWJHF6OvNGVPZUzeHDy2OEEFPb7xbALx1uEItqOxLG5N7Qo5EMi0vrpZgkNyuIRjUujvwFrBc2aPXH5regsFMmwmPvuVLUHgOr_1QP1pxxI9iVu1Ksw",
+      "markAsReadToken": "kQ4fGwYdi4ikDBEpHDpyW7ng1Od8KGLYenlb-qbbfr7TvW929A4mgUB7v9ProEOE1mufZ1KW9LFXXVAm7nZ3Gs0qefQfzvshr9FxQjXmdZoa7QUERImeJB5czg7evenTIlFAYGqOR7W7Yg1ClVey78UVHVPdQnWX2h5uC9snahmvtGpM9PFyTxHHcyNe0BE48FXrAcct01HjQmEvWGf7eA",
+      "text": "請問一下 ios的今天目前還是1.0.6.（7）嗎"
+    },
+    "webhookEventId": "01MAZR4NP28D87J12BFAXMRCQ7",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1798509319365,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U2d0c972fe80e1c475e0664d66ccea46c"
+    },
+    "replyToken": "681b61ae5d9b45e2ae097b3bc81ceb5d",
+    "mode": "active"
+  }
+}
