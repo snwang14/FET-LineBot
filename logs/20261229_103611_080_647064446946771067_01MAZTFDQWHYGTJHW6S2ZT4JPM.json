@@ -1,0 +1,37 @@
+{
+  "EventId": "01MAZTFDQWHYGTJHW6S2ZT4JPM",
+  "MessageId": "647064446946771067",
+  "Timestamp": "2026-12-29T02:36:09.169Z",
+  "ReceivedTime": "2026-12-29T02:36:11.080Z",
+  "SourceType": "group",
+  "GroupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+  "GroupName": "換裝APP報修小組",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "林郁翔 Alan",
+  "MessageType": "text",
+  "MessageText": "應該晚一點就可以更新了，要等更版的審核通過",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "647064446946771067",
+      "quoteToken": "xxbnmgwsttU1wlcPv6M5nG60ASf8D9kkJcw771sFWTLRxWbjM9CnleCymjUgLmBAumPFViCmuGVTi6D7WuY9OcIHZVS8WT6zIzgty2axuPmuEoOcs_5g7_Ky0d7hPsf5VaB0ltOBBomeIZFnKLHf0w",
+      "markAsReadToken": "5q8OTp8-LFB9vEf4ikTEXIEAOU8wwNNpCtCN6LECEz6eDNeHraD1jQ9gj4SEKupNeCMbKm5nBnF1CiSp8gU7hiJmP6JYY4YQwMnHJ1G7j1aznmSCvF5QhT7E70pH2GrIx00qooGjm30mx0fcOgNA2cRvC69ssCB932eC_DtVKd50LGnHTPc1B1G40jRPfFAeNWcLnecMYsxbUwSX53aFMA",
+      "text": "應該晚一點就可以更新了，要等更版的審核通過"
+    },
+    "webhookEventId": "01MAZTFDQWHYGTJHW6S2ZT4JPM",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1798511769169,
+    "source": {
+      "type": "group",
+      "groupId": "C2c549064704ebbb6cb2f1bdd3d393017",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "42f7e8fdeb2c46e3a2bfea75d8607005",
+    "mode": "active"
+  }
+}
