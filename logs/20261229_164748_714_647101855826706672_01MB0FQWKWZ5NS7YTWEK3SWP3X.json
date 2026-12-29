@@ -1,0 +1,37 @@
+{
+  "EventId": "01MB0FQWKWZ5NS7YTWEK3SWP3X",
+  "MessageId": "647101855826706672",
+  "Timestamp": "2026-12-29T08:47:46.576Z",
+  "ReceivedTime": "2026-12-29T08:47:48.714Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "林郁翔 Alan",
+  "MessageType": "text",
+  "MessageText": "收到",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "647101855826706672",
+      "quoteToken": "ArEdqvh0Agx-M72d40Nh-Lh4vy_-OptJcxoCNWHf0chEoI1NSaDxR4DRZCyYaWxUm1jJJmrxNyoKEh6W3dya_al0pjVgaNuQVDoNu3JP6Umnb0Idl--Gl0Vw4fVUd4yXjrzKKBCBgn6mbaq47iqk3A",
+      "markAsReadToken": "xXk3UxmAnvTo9rvtzHnrCXGUw3wrpgHS7if5Hl29PqUznS-8fKQVkHRG4alEOvc68fVtBTnXCHvwXm6YmFM-wIp8k9V3YOHQ18sjuhPjosBI73G4puIGJ_17ZhJUdn9IXe5Bpc8v_bdxrnNYI_Q2xX8rm9GawM89WWth0yKQ7klYpzSao8nlxPdLKat_2srZx0c7ytyYX3eVWKk4Dph-gw",
+      "text": "收到"
+    },
+    "webhookEventId": "01MB0FQWKWZ5NS7YTWEK3SWP3X",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1798534066576,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "32c42252bc82406b90ab54e9c5a1d40c",
+    "mode": "active"
+  }
+}
