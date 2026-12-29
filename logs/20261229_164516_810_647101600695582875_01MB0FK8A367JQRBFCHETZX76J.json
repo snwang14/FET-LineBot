@@ -1,0 +1,69 @@
+{
+  "EventId": "01MB0FK8A367JQRBFCHETZX76J",
+  "MessageId": "647101600695582875",
+  "Timestamp": "2026-12-29T08:45:14.439Z",
+  "ReceivedTime": "2026-12-29T08:45:16.810Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "U031a5e5b45aef4f97c4f7e38e28ed6e7",
+  "DisplayName": "胖仙女",
+  "MessageType": "text",
+  "MessageText": "@Andy @Julia Lee 佩玲 @Michelle Pan @林郁翔 Alan \n明天下午機關例會取消哦",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "647101600695582875",
+      "quoteToken": "Ush0qLvu6-tmy-I_SMi-32jzAHZgEJjiwKy-7kcpGwgUxV6vn3-9z1ZgxEmj36DJr2atd_ugoZIKwCzJG2k79A7ywsnWiAJK-O7zDzWokA7_pfeC8MUMl29O57K11EY3HgD8ruIfWPfQuI12ODgxdQ",
+      "markAsReadToken": "JDbfrjF3dBoUmVaaYmfLdT-iTB4ia_q9Xt3ELnX1cNnjXhdTp6Gw3l_7ayCWK7ZVv-vgje2hEvuP9bV7gb5hT0ql21X0dzzcQHYIPJRJl415hTttDvODMwe_B8p_prNlzV9SV-46OOiTPLINMY5QCvMULU7s4-UN_En48ykV3c9odNlCvXK1k8FGokzpOSqjRD_ayINk4in4bg2_fY_eng",
+      "text": "@Andy @Julia Lee 佩玲 @Michelle Pan @林郁翔 Alan \n明天下午機關例會取消哦",
+      "mention": {
+        "mentionees": [
+          {
+            "index": 0,
+            "length": 5,
+            "userId": "Ueb641723e67562103c0ef055e5237fc4",
+            "type": "user",
+            "isSelf": false
+          },
+          {
+            "index": 6,
+            "length": 13,
+            "userId": "U50057cf4d487cf366b7c7016f04c8e4d",
+            "type": "user",
+            "isSelf": false
+          },
+          {
+            "index": 20,
+            "length": 13,
+            "userId": "Ud91ad07f8e981417cb5a4a17c0bb79a9",
+            "type": "user",
+            "isSelf": false
+          },
+          {
+            "index": 34,
+            "length": 9,
+            "userId": "U4d9f54836b8d13fec6ac621b41794b6e",
+            "type": "user",
+            "isSelf": false
+          }
+        ]
+      }
+    },
+    "webhookEventId": "01MB0FK8A367JQRBFCHETZX76J",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1798533914439,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "U031a5e5b45aef4f97c4f7e38e28ed6e7"
+    },
+    "replyToken": "0af776f5134145cc90f7e1be68705985",
+    "mode": "active"
+  }
+}
