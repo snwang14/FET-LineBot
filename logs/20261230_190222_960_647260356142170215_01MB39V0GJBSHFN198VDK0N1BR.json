@@ -1,0 +1,39 @@
+{
+  "EventId": "01MB39V0GJBSHFN198VDK0N1BR",
+  "MessageId": "647260356142170215",
+  "Timestamp": "2026-12-30T11:02:20.451Z",
+  "ReceivedTime": "2026-12-30T11:02:22.960Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "Ub29a1d196821aa08fd5bf7fcc90c396d",
+  "DisplayName": "Nick Chiang",
+  "MessageType": "image",
+  "MessageText": "",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "image",
+      "id": "647260356142170215",
+      "quoteToken": "sCNCac0Xb7xEUr88WDt0eh4nWg2B_oPDyyqb200g1KsKTOEvmSlUiztLDBs3EvM_EqzYyxchapXTR213UIJdwqEUc-M9HBScEgfPAKsbR87J7yMjK-BCOsG95qDCrhdtNG4fFJn2A4N_kSRRvWimQA",
+      "markAsReadToken": "l4_vzVkxJ_PWqQgQPYThJ3j1GUrGz-ktkmtUDqF2Nica5IemppbU_akg32v584v1VBQCCcuXJ1Q0Y5Nxn7Y6TWcKnulDQxGT2hjessMweExAyczxcfkpbjPqdAU1AX6ivRIrfV6qhI9H430o3GhkTFAgn36-pVK4J5mwk3miX6mxAMHqHBIDs5SjDIEpIdIB1-f422Mqe1dS1a4xYhK69w",
+      "contentProvider": {
+        "type": "line"
+      }
+    },
+    "webhookEventId": "01MB39V0GJBSHFN198VDK0N1BR",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1798628540451,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "Ub29a1d196821aa08fd5bf7fcc90c396d"
+    },
+    "replyToken": "04ca13e9ce1842cb86244774dba48d80",
+    "mode": "active"
+  }
+}
