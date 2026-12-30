@@ -1,0 +1,37 @@
+{
+  "EventId": "01MB3A5D944SYPZYGJ403AXEXQ",
+  "MessageId": "647260928664666776",
+  "Timestamp": "2026-12-30T11:08:01.316Z",
+  "ReceivedTime": "2026-12-30T11:08:02.785Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "林郁翔 Alan",
+  "MessageType": "text",
+  "MessageText": "億光那邊我會再協調",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "647260928664666776",
+      "quoteToken": "K3yZf3W_MDCFZ8ZPb5OabR7F550EFFa0fDf4xlHv8rKRQW4jt0p9Wr1DvhM-POnDbAZwP-yjjeljY8tFDTfr_AIaq6qePuqwFxa0yrjUZM5-Mfg0bQSfyX7p0Lg94pEvttCr1m467JPB4UBAob0kFw",
+      "markAsReadToken": "oUg1YQlicYeoHKcq5c1rw7BTUf_3UI9pZa2NIU2Zn0ttTd6pHasK4MaNyigYoPdntZMWX5n4xaXaDnRBMnZ3GgJJeKT6wsA1qh2gq-Q1UA2RwURAzbTNpF7NGYzv10kmy0c9y6go_lgtP7sHMDFwQfKKIjIyNSINucaKjjwb1FvGcGewNHDkPaBs_dEnICkG2RT3EA06iGe1jFvKtR6q8w",
+      "text": "億光那邊我會再協調"
+    },
+    "webhookEventId": "01MB3A5D944SYPZYGJ403AXEXQ",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1798628881316,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "0156190b08614f4797b102fb84064e0a",
+    "mode": "active"
+  }
+}
