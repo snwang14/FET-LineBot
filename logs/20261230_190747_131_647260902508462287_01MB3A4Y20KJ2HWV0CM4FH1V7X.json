@@ -1,0 +1,37 @@
+{
+  "EventId": "01MB3A4Y20KJ2HWV0CM4FH1V7X",
+  "MessageId": "647260902508462287",
+  "Timestamp": "2026-12-30T11:07:45.914Z",
+  "ReceivedTime": "2026-12-30T11:07:47.131Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "林郁翔 Alan",
+  "MessageType": "text",
+  "MessageText": "不會，如果方便的話也可以先跟我說方便的時間\n更版大約會停機 40-60 分鐘",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "647260902508462287",
+      "quoteToken": "qQ1_qMEV5Ye_A0bKE3YCHh_5eso6Vf2W3EgO_jPknvG1EWnvi4lHKcaZmmcNhfLh8LVlA3F_sSLQ4-q2P-9UJxxGlgfh9nvpyzvuGCDx8-6nrH1E2XlknMqW61MmhNtGA95FdLOUR8-ojpXcsgcocA",
+      "markAsReadToken": "AGhXXj6gyM_9QlKNUM1pMaWwMxhO3dC7JVgZnRnZf9mIG683osBhgu9UoKDTv0x-QjIFVWSNruG-OKTSVWkois73FVmei2sHrVZesuDJZEUzYyRWpQs1MhYFC9BGBuuxcppQyVswEmKA0fL1bKsVqKhsKKuCKMIpXiwLu8XFPITLOZSxjiIaGHJd2xONNbOdhVDy_jggLaAyZakZMf1v4g",
+      "text": "不會，如果方便的話也可以先跟我說方便的時間\n更版大約會停機 40-60 分鐘"
+    },
+    "webhookEventId": "01MB3A4Y20KJ2HWV0CM4FH1V7X",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1798628865914,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "391665ed78ab44fd880b0dce66938e3c",
+    "mode": "active"
+  }
+}
