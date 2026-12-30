@@ -1,0 +1,37 @@
+{
+  "EventId": "01MB2FQ2FKH9RN81KKMZS0VJ34",
+  "MessageId": "647214400562528989",
+  "Timestamp": "2026-12-30T03:25:48.406Z",
+  "ReceivedTime": "2026-12-30T03:25:49.891Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "U031a5e5b45aef4f97c4f7e38e28ed6e7",
+  "DisplayName": "胖仙女",
+  "MessageType": "text",
+  "MessageText": "開會事由：召開115年12月份「臺北市路燈換裝暨維護案(北區、 南區)」專案管理與承攬廠商月會 \n開會時間：115年12月31日(星期四)下午2時 \n開會地點：臺北市政府工務局公園路燈工程管理處第三會議室\n主持人：技嘉電機工業技師事務所王來福技師 \n聯絡人及電話：楊傳倬專案經理(02)8292-5574\n",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "647214400562528989",
+      "quoteToken": "leQl225ZAaXXV7fldm7neM3VFvFA_HX5E4P1N0SFhX1U34V6kQGMdjUG1Wn9-9Js_8CKb4Xw91CgPFfZynfmQvvqLrBLYyAbD1yGpoQr_sPub2yTyERwOiEt6AKMGggBrWxz0nGuDcG-lyW98znqlg",
+      "markAsReadToken": "PgGs8Aqyv1wP8Dr4PoAV-dTeB77jPzCUy54GZ9Io-BaMMBeMcEPRhUZmCV5itAU7U0Ps3nRb05PN_KGXbTO05y7OIa8uBtFqVl7FtMMki2Vls6m-GLFyJe4XoS-ituAvf0OV28A_jJN8d--6As4NwFcoxQfjuh4zaW9zaiDzaIdjPhU9Rl3tiiw-fkYHyZ3h2_ED3v8XChoTbrsRYulk0A",
+      "text": "開會事由：召開115年12月份「臺北市路燈換裝暨維護案(北區、 南區)」專案管理與承攬廠商月會 \n開會時間：115年12月31日(星期四)下午2時 \n開會地點：臺北市政府工務局公園路燈工程管理處第三會議室\n主持人：技嘉電機工業技師事務所王來福技師 \n聯絡人及電話：楊傳倬專案經理(02)8292-5574\n"
+    },
+    "webhookEventId": "01MB2FQ2FKH9RN81KKMZS0VJ34",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1798601148406,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "U031a5e5b45aef4f97c4f7e38e28ed6e7"
+    },
+    "replyToken": "fff18e043c6143af832ce8fc132e0a1e",
+    "mode": "active"
+  }
+}
