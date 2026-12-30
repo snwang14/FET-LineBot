@@ -1,0 +1,49 @@
+{
+  "EventId": "01MB39WN7REPNK6TZJEH2RJFJ4",
+  "MessageId": "647260447795315229",
+  "Timestamp": "2026-12-30T11:03:14.892Z",
+  "ReceivedTime": "2026-12-30T11:03:15.960Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "Ub29a1d196821aa08fd5bf7fcc90c396d",
+  "DisplayName": "Nick Chiang",
+  "MessageType": "text",
+  "MessageText": "@林郁翔 Alan  \nHi\n北區燈具抽測序號異動 後續請協助更新 謝謝",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "647260447795315229",
+      "quotedMessageId": "647260356142170215",
+      "quoteToken": "7qmhDl-_3-nDD8Xi6JqCtrf6lZDsFDBFR_Ydy-CBiKxIPdYpXVhtxjVMEk-jbEBT_lusKSkx-4cIRtisclTj6Mjnve3s720-XbX7qJd0B7TkHq6U_VJfiyR1E0eiBZz6g5FFquk76q015iCN1a_iTw",
+      "markAsReadToken": "5VpjfMTiOilvGptdn5ovHTs_J56krVmV16HSd54DMZWnTxFXFK4vrKA-LZBU4tww0DP8D7ryEWhwpg-a6B5P-dfxxzWCoqjjfOkxn0BpGgSjHRJtYpLWfPmr_mO_JpJkkQGJVhJQe-Zcg8FPzdQqaVIcv-DA3xP4iYHUNCzdAeGTfn3_-26gvBFcQeyZKaZ2Tj4pkyc9AipdcUJwSANerw",
+      "text": "@林郁翔 Alan  \nHi\n北區燈具抽測序號異動 後續請協助更新 謝謝",
+      "mention": {
+        "mentionees": [
+          {
+            "index": 0,
+            "length": 9,
+            "userId": "U4d9f54836b8d13fec6ac621b41794b6e",
+            "type": "user",
+            "isSelf": false
+          }
+        ]
+      }
+    },
+    "webhookEventId": "01MB39WN7REPNK6TZJEH2RJFJ4",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1798628594892,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "Ub29a1d196821aa08fd5bf7fcc90c396d"
+    },
+    "replyToken": "f6146962402e45c2b8922c0cf99885b9",
+    "mode": "active"
+  }
+}
