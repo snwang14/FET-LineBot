@@ -1,0 +1,37 @@
+{
+  "EventId": "01MB3A27N52ANDD8VKE1ZTAEHB",
+  "MessageId": "647260753695080658",
+  "Timestamp": "2026-12-30T11:06:17.132Z",
+  "ReceivedTime": "2026-12-30T11:06:19.298Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "林郁翔 Alan",
+  "MessageType": "text",
+  "MessageText": "收到\n明天會跟遠傳和億光協調下週更版時間\n更完版就可以自行調整了，包含這段時間工班誤換的點位也可以",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "647260753695080658",
+      "quoteToken": "lj5xAXpGsByFUVmflKmVSqFl_bI4SCwUUFfHr8k3Au6Kx_gHxTzjU7TQ599KLc-otLMd2TmBbzhp84LyL2LGSZnz7bOO80-gKbiq64aoI0gBx1-WlCmxZFxvMvirYmdwgKwSRbSeYtrVbIlDTlIgTQ",
+      "markAsReadToken": "zcRV1YgM4jbmSJF-g30LCFhFaKgPXFqqTjtHZLJr0jKfgMz2mbDlUcXZaDjV5Y9qW1m9l3Rk5uGC_pQ3k6GW3b5Ek6TfUMvflmbAWrls_x4u0vmjgEnWFfsH-sUU7d1R5hJvosWXVWOXerZk93SZEfDnislhkwRW_k66zhYoanB11_Ti9Eq8agidzzL5RLevz9QCaOdO0TxlzxIJpcACIA",
+      "text": "收到\n明天會跟遠傳和億光協調下週更版時間\n更完版就可以自行調整了，包含這段時間工班誤換的點位也可以"
+    },
+    "webhookEventId": "01MB3A27N52ANDD8VKE1ZTAEHB",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1798628777132,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "3944c4c8d0ac49faac117ce4cf38fea2",
+    "mode": "active"
+  }
+}
