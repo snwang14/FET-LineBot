@@ -1,0 +1,37 @@
+{
+  "EventId": "01MB5CJ86RPV5QS8AMHZXFNQN3",
+  "MessageId": "647377742866415957",
+  "Timestamp": "2026-12-31T06:28:28.001Z",
+  "ReceivedTime": "2026-12-31T06:28:29.589Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "林郁翔 Alan",
+  "MessageType": "text",
+  "MessageText": "下周更板預計會有這些功能調整跟上線\n\n調整項目：\n1. 換裝管理須調整為同一點位通過自主審核後可以新增另一筆換裝單。\n\n預計更版功能：\n1. 契約管理\n2. 資產清冊（五個清冊）\n3. 點位管理\n4. 換裝管理 - 報竣、結案流程\n5. PDF 檔案匯出功能\n6. 用電申請\n7. 資產異動",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "647377742866415957",
+      "quoteToken": "-dNYw3q6vpg2KmDDAPLR2YYcLtMd1kJQAtd-nbHv4JYq_m_ZaL6ynHii-L4ungjVRLZhwlntWqEZyGC8WDTVdcIIc6bkzY_VUXJMLX3-q5Ev32bk37S2zQQmcOupvEDkyWkf7dkk8fa8NgErA-GNwQ",
+      "markAsReadToken": "665hXzZx55jATq-a2PNEdMBNVk1OLXegA1pJF0prGOfb3UF-RIoClc7Z2BpCOZPfhqW435-1CWYTCJgzWr9viPZ3_TBf0-L88m7rEFScuKaeT5R9_gbzesk8Ojb0vuuvoyGVqZrIow7e3Jr80loUhqBiDdfphXAlkiSQJ9aNYCdap53uhiX6iE1d_8zTAODxx_b7xeV0DKjKy0vbqoki7Q",
+      "text": "下周更板預計會有這些功能調整跟上線\n\n調整項目：\n1. 換裝管理須調整為同一點位通過自主審核後可以新增另一筆換裝單。\n\n預計更版功能：\n1. 契約管理\n2. 資產清冊（五個清冊）\n3. 點位管理\n4. 換裝管理 - 報竣、結案流程\n5. PDF 檔案匯出功能\n6. 用電申請\n7. 資產異動"
+    },
+    "webhookEventId": "01MB5CJ86RPV5QS8AMHZXFNQN3",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1798698508001,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "2913d41d6f89404ca74322d19f1c7436",
+    "mode": "active"
+  }
+}
