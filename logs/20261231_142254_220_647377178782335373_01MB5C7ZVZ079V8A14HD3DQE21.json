@@ -1,0 +1,37 @@
+{
+  "EventId": "01MB5C7ZVZ079V8A14HD3DQE21",
+  "MessageId": "647377178782335373",
+  "Timestamp": "2026-12-31T06:22:51.839Z",
+  "ReceivedTime": "2026-12-31T06:22:54.220Z",
+  "SourceType": "group",
+  "GroupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+  "GroupName": "北市路燈遠傳x思納捷(系統)",
+  "RoomId": "",
+  "UserId": "U4d9f54836b8d13fec6ac621b41794b6e",
+  "DisplayName": "林郁翔 Alan",
+  "MessageType": "text",
+  "MessageText": "目前億光回覆停機時間可以在 2027/01/05 17:00 後",
+  "IsRedelivery": false,
+  "RawEvent": {
+    "type": "message",
+    "message": {
+      "type": "text",
+      "id": "647377178782335373",
+      "quoteToken": "U5Jl4hC-LAosH8AmDTlKtS-jX1BA2MLye4N1l1AUZdLUJ563a3FCtJwQKrtAt5k9EGlpvo1eAILPGpLHf7eJ35pfK90JK9mOUFfdKbFN_myHjvBOPTwaRxlFOzaP88M5YE2ssW_DsLQ2Zz0G99tPYw",
+      "markAsReadToken": "M_CQ-iiim6-6WdEM1-v9OXpTI1ib2rNvbs7QtFOCo3VnqRmrhGd41utlmstAcBc63QN3Tb7iYnODj8i-pMI3Yo6JyTdBQ6mWjDZ0zfnf5BGGFWp1QWDwGmcDz_kLjC-7MbvyQNBuLMeeC6bU4TYKsquIoqTI6oTKqQil21Jkx4hPJn47bc_rYED4-69TjdyYSbFV3YN771GiMhQ-ebZarQ",
+      "text": "目前億光回覆停機時間可以在 2027/01/05 17:00 後"
+    },
+    "webhookEventId": "01MB5C7ZVZ079V8A14HD3DQE21",
+    "deliveryContext": {
+      "isRedelivery": false
+    },
+    "timestamp": 1798698171839,
+    "source": {
+      "type": "group",
+      "groupId": "Cfec5c4c8dd0e73b6fd430ca93880222e",
+      "userId": "U4d9f54836b8d13fec6ac621b41794b6e"
+    },
+    "replyToken": "0824ea8dc2fc4cdab4defbf3c4c626d0",
+    "mode": "active"
+  }
+}
